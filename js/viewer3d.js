@@ -85,25 +85,33 @@ export class GunsmithViewer3D {
 
   _initScene() {
     const width = Math.max(320, this.container.clientWidth || window.innerWidth);
-    const height = Math.max(260, this.container.clientHeight || window.innerHeight);
+    const height = Math.max(220, this.container.clientHeight || window.innerHeight);
+    const isMobile = window.matchMedia('(pointer: coarse)').matches || window.innerHeight <= 560;
 
     this.scene = new THREE.Scene();
 
     this.camera = new THREE.PerspectiveCamera(35, width / height, 0.05, 100);
-    this.camera.position.set(...SLOT_CAMERA_TARGETS.default.pos);
+    if (window.innerHeight <= 560) {
+      this.camera.position.set(0.0, 0.55, 4.45);
+    } else {
+      this.camera.position.set(...SLOT_CAMERA_TARGETS.default.pos);
+    }
 
     this.renderer = new THREE.WebGLRenderer({
-      antialias: true,
+      antialias: !isMobile || (window.devicePixelRatio || 1) < 2,
       alpha: true,
       powerPreference: 'high-performance'
     });
     this.renderer.setSize(width, height);
-    this.renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
-    this.renderer.shadowMap.enabled = true;
-    this.renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+    this.renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, isMobile ? 1.5 : 2));
+    this.renderer.shadowMap.enabled = !isMobile;
+    if (!isMobile) {
+      this.renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+    }
     this.renderer.toneMapping = THREE.ACESFilmicToneMapping;
     this.renderer.toneMappingExposure = 1.28;
     this.renderer.outputColorSpace = THREE.SRGBColorSpace;
+    this.renderer.domElement.style.touchAction = 'none';
 
     this.container.innerHTML = '';
     this.container.appendChild(this.renderer.domElement);
@@ -116,12 +124,16 @@ export class GunsmithViewer3D {
 
     this.controls = new OrbitControls(this.camera, this.renderer.domElement);
     this.controls.enableDamping = true;
-    this.controls.dampingFactor = 0.075;
+    this.controls.dampingFactor = 0.08;
     this.controls.minDistance = 1.4;
     this.controls.maxDistance = 8.5;
     this.controls.maxPolarAngle = Math.PI * 0.78;
     this.controls.minPolarAngle = Math.PI * 0.10;
-    this.controls.target.set(...SLOT_CAMERA_TARGETS.default.target);
+    if (window.innerHeight <= 560) {
+      this.controls.target.set(0.0, 0.02, 0);
+    } else {
+      this.controls.target.set(...SLOT_CAMERA_TARGETS.default.target);
+    }
 
     this.controls.addEventListener('start', () => {
       this.isTransitioningCamera = false;
@@ -323,9 +335,14 @@ export class GunsmithViewer3D {
 
   focusSlot(slot) {
     if (slot === 'default' || !this.slotAnchors[slot]) {
-      const preset = SLOT_CAMERA_TARGETS.default;
-      this.desiredCameraPos.set(...preset.pos);
-      this.desiredTarget.set(...preset.target);
+      if (window.innerHeight <= 560) {
+        this.desiredCameraPos.set(0.0, 0.55, 4.45);
+        this.desiredTarget.set(0.0, 0.02, 0);
+      } else {
+        const preset = SLOT_CAMERA_TARGETS.default;
+        this.desiredCameraPos.set(...preset.pos);
+        this.desiredTarget.set(...preset.target);
+      }
     } else {
       const a = this.slotAnchors[slot];
       this.desiredTarget.set(a.x, a.y, a.z);
@@ -641,6 +658,8 @@ export class GunsmithViewer3D {
 
   _projectAnchors() {
     if (!this.onAnchorsProjected || !this.renderer) return;
+    // Skip expensive 2D callout DOM projection on compact mobile landscape (uses docked Bottom Slot Strip)
+    if (window.innerHeight <= 560) return;
     const width = this.container.clientWidth;
     const height = this.container.clientHeight;
     if (width <= 0 || height <= 0) return;

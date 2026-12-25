@@ -94,6 +94,7 @@ const calloutSvgEls = {};
 const els = {
   btnEnterLandscape: document.getElementById('btnEnterLandscape'),
   btnOpenArmory: document.getElementById('btnOpenArmory'),
+  btnMobileModeCycle: document.getElementById('btnMobileModeCycle'),
   currentWeaponName: document.getElementById('currentWeaponName'),
   weaponClassBadge: document.getElementById('weaponClassBadge'),
   verifiedBadge: document.getElementById('verifiedBadge'),
@@ -102,6 +103,24 @@ const els = {
   btnSaveLoad: document.getElementById('btnSaveLoad'),
   btnCredits: document.getElementById('btnCredits'),
   btnShareUrl: document.getElementById('btnShareUrl'),
+  btnMobileVerdictPill: document.getElementById('btnMobileVerdictPill'),
+  mobVerdictLabel: document.getElementById('mobVerdictLabel'),
+  btnMobileStatsToggle: document.getElementById('btnMobileStatsToggle'),
+
+  mobileVerdictPopover: document.getElementById('mobileVerdictPopover'),
+  mobPopTitle: document.getElementById('mobPopTitle'),
+  mobPopDetails: document.getElementById('mobPopDetails'),
+  btnCloseMobVerdict: document.getElementById('btnCloseMobVerdict'),
+  btnMobApplyPerfect: document.getElementById('btnMobApplyPerfect'),
+  btnMobClear: document.getElementById('btnMobClear'),
+  btnMobShare: document.getElementById('btnMobShare'),
+
+  mobileQuick3d: document.getElementById('mobileQuick3d'),
+  btnMobFire: document.getElementById('btnMobFire'),
+  btnMobReset: document.getElementById('btnMobReset'),
+  mobileSlotStrip: document.getElementById('mobileSlotStrip'),
+  mobSlotCount: document.getElementById('mobSlotCount'),
+  mobSlotChips: document.getElementById('mobSlotChips'),
 
   verdictBanner: document.getElementById('verdictBanner'),
   verdictGradeBadge: document.getElementById('verdictGradeBadge'),
@@ -140,10 +159,6 @@ const els = {
   calMeshList: document.getElementById('calMeshList'),
   btnCopyCalJson: document.getElementById('btnCopyCalJson'),
 
-  mobileTelemetryPill: document.getElementById('mobileTelemetryPill'),
-  mobTelGrade: document.getElementById('mobTelGrade'),
-  mobTelTtk: document.getElementById('mobTelTtk'),
-  mobTelAds: document.getElementById('mobTelAds'),
   btnCollapseTelemetry: document.getElementById('btnCollapseTelemetry'),
 
   telemetryHud: document.getElementById('telemetryHud'),
@@ -433,12 +448,40 @@ function handleAnchorsProjected(projected, width, height) {
   }
 }
 
+const SHORT_SLOT_LABELS = {
+  muzzle: 'Muzzle',
+  barrel: 'Barrel',
+  optic: 'Optic',
+  stock: 'Stock',
+  laser: 'Laser',
+  underbarrel: 'Underbarrel',
+  ammunition: 'Ammo',
+  rear_grip: 'Grip',
+  perk: 'Perk'
+};
+
+function renderMobileSlotStrip() {
+  const count = getEquippedCount(state.equipped);
+  els.mobSlotCount.textContent = `${count}/${MAX_ATTACHMENTS}`;
+  els.mobSlotChips.innerHTML = '';
+  for (const slot of ATTACHMENT_SLOTS) {
+    const isEq = Boolean(state.equipped[slot]);
+    const btn = document.createElement('button');
+    btn.className = `mob-slot-chip ${isEq ? 'equipped' : ''}`;
+    btn.innerHTML = `${isEq ? '<span class="mob-slot-dot"></span>' : ''}<span>${SHORT_SLOT_LABELS[slot] || SLOT_LABELS[slot]}</span>`;
+    btn.addEventListener('click', () => openSlotTray(slot));
+    els.mobSlotChips.appendChild(btn);
+  }
+}
+
 /* Bottom Attachment Carousel Tray */
 function openSlotTray(slot) {
   state.activeSlot = slot;
   state.hoverPreview = null;
   els.attachmentTray.classList.add('open');
   els.attachmentTray.setAttribute('aria-hidden', 'false');
+  els.mobileSlotStrip.classList.add('hidden');
+  els.mobileVerdictPopover.classList.add('hidden');
   renderAttachmentTray();
   updateCalloutContent();
   viewer3d?.focusSlot(slot);
@@ -449,6 +492,9 @@ function closeSlotTray() {
   state.hoverPreview = null;
   els.attachmentTray.classList.remove('open');
   els.attachmentTray.setAttribute('aria-hidden', 'true');
+  if (state.activeView === 'gunsmith') {
+    els.mobileSlotStrip.classList.remove('hidden');
+  }
   updateCalloutContent();
   renderTelemetryAndVerdict();
   viewer3d?.resetCamera();
@@ -579,10 +625,16 @@ function renderTelemetryAndVerdict() {
   const refBal = computeBallisticsAtDistance(weapon, refStats, mode, state.distanceMeters, state.hitbox);
   const builtBal = computeBallisticsAtDistance(weapon, built, mode, state.distanceMeters, state.hitbox);
 
-  // Update Mobile Landscape Collapsed Pill
-  els.mobTelGrade.textContent = verdict.isPerfect ? '★ PERFECT' : `${verdict.grade} ${verdict.score}%`;
-  els.mobTelTtk.textContent = `${builtBal.effectiveTtkMs}ms`;
-  els.mobTelAds.textContent = `${built.adsTimeMs}ms`;
+  // Update Mobile Topbar Verdict Pill & Popover
+  els.btnMobileVerdictPill.classList.toggle('is-perfect', verdict.isPerfect);
+  els.mobVerdictLabel.textContent = verdict.isPerfect ? '★ PERFECT' : `${verdict.grade.replace('-TIER', '')} ${verdict.score}%`;
+  els.mobPopTitle.textContent = verdict.isPerfect
+    ? `★ PERFECT BUILD (${mode.shortLabel})`
+    : `${verdict.grade} (${verdict.score}%) vs. Perfect`;
+  els.mobPopDetails.innerHTML = verdict.isPerfect
+    ? `<span>${verdict.summary}</span>`
+    : verdict.tradeoffs.map((t) => `<span class="tradeoff-pill ${t.good ? 'good' : 'bad'}">${t.text}</span>`).join('');
+  els.btnMobApplyPerfect.classList.toggle('hidden', verdict.isPerfect);
 
   const ttkDiff = builtBal.effectiveTtkMs - refBal.effectiveTtkMs;
   const adsDiff = built.adsTimeMs - refStats.adsTimeMs;
@@ -958,7 +1010,12 @@ function switchView(viewId) {
   els.gunsmithLeftHud.classList.toggle('hidden', !isGunsmith);
   els.telemetryHud.classList.toggle('hidden', !isGunsmith);
   els.verdictBanner.classList.toggle('hidden', !isGunsmith);
-  els.mobileTelemetryPill.classList.toggle('hidden', !isGunsmith);
+  els.mobileQuick3d.classList.toggle('hidden', !isGunsmith);
+  els.mobileSlotStrip.classList.toggle('hidden', !isGunsmith || Boolean(state.activeSlot));
+  els.mobileVerdictPopover.classList.add('hidden');
+  els.telemetryHud.classList.remove('mobile-expanded');
+  els.btnMobileStatsToggle.classList.remove('active');
+  els.btnMobileStatsToggle.setAttribute('aria-expanded', 'false');
 
   if (!isGunsmith) els.attachmentTray.classList.remove('open');
   else if (state.activeSlot) els.attachmentTray.classList.add('open');
@@ -1051,10 +1108,12 @@ function renderAll() {
   els.slotCounterText.textContent = `${count} / ${MAX_ATTACHMENTS}`;
   els.slotPips.querySelectorAll('.pip').forEach((pip, idx) => pip.classList.toggle('filled', idx < count));
   els.modeQuickTag.textContent = mode.label;
+  els.btnMobileModeCycle.textContent = mode.shortLabel;
   els.silencedTag.classList.toggle('hidden', !statsResult.silenced);
   if (count < MAX_ATTACHMENTS) els.limitWarning.classList.add('hidden');
 
   updateCalloutContent();
+  renderMobileSlotStrip();
   renderTtkChart(weapon, refStats, statsResult.built, mode);
 
   viewer3d?.updateWeapon(weapon, state.equipped);
@@ -1132,16 +1191,55 @@ function bindEvents() {
     }
   });
 
-  // Mobile Landscape Telemetry Collapsible Toggle
-  els.mobileTelemetryPill.addEventListener('click', () => {
-    const exp = els.telemetryHud.classList.toggle('mobile-expanded');
-    els.mobileTelemetryPill.setAttribute('aria-expanded', String(exp));
-    els.mobileTelemetryPill.classList.toggle('pill-hidden', exp);
+  // Mobile Landscape Controls
+  els.btnMobileModeCycle.addEventListener('click', () => {
+    const idx = state.modes.findIndex((m) => m.id === state.currentModeId);
+    const next = state.modes[(idx + 1) % state.modes.length];
+    if (!next) return;
+    state.currentModeId = next.id;
+    state.distanceMeters = next.defaultRange;
+    syncDistanceSliders();
+    renderAll();
+    if (state.activeView === 'optimizer') runAndRenderOptimizer();
+    showToast(`Mode: ${next.label}`);
   });
+
+  els.btnMobileStatsToggle.addEventListener('click', () => {
+    els.mobileVerdictPopover.classList.add('hidden');
+    const exp = els.telemetryHud.classList.toggle('mobile-expanded');
+    els.btnMobileStatsToggle.classList.toggle('active', exp);
+    els.btnMobileStatsToggle.setAttribute('aria-expanded', String(exp));
+  });
+
   els.btnCollapseTelemetry.addEventListener('click', () => {
     els.telemetryHud.classList.remove('mobile-expanded');
-    els.mobileTelemetryPill.setAttribute('aria-expanded', 'false');
-    els.mobileTelemetryPill.classList.remove('pill-hidden');
+    els.btnMobileStatsToggle.classList.remove('active');
+    els.btnMobileStatsToggle.setAttribute('aria-expanded', 'false');
+  });
+
+  els.btnMobileVerdictPill.addEventListener('click', () => {
+    els.telemetryHud.classList.remove('mobile-expanded');
+    els.btnMobileStatsToggle.classList.remove('active');
+    els.mobileVerdictPopover.classList.toggle('hidden');
+  });
+  els.btnCloseMobVerdict.addEventListener('click', () => els.mobileVerdictPopover.classList.add('hidden'));
+  els.btnMobApplyPerfect.addEventListener('click', () => {
+    els.btnApplyPerfect.click();
+    els.mobileVerdictPopover.classList.add('hidden');
+  });
+  els.btnMobClear.addEventListener('click', () => {
+    els.btnClearBuild.click();
+    els.mobileVerdictPopover.classList.add('hidden');
+  });
+  els.btnMobShare.addEventListener('click', () => {
+    els.btnShareUrl.click();
+    els.mobileVerdictPopover.classList.add('hidden');
+  });
+
+  els.btnMobFire.addEventListener('click', () => viewer3d?.triggerTestFire());
+  els.btnMobReset.addEventListener('click', () => {
+    closeSlotTray();
+    viewer3d?.resetCamera();
   });
 
   // View Pill Nav

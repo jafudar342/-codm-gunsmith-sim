@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
   <title>CODM Gunsmith Armory — 2D/3D Simulator</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -46,6 +46,7 @@
           <span id="weaponClassBadge" class="class-badge">ASSAULT RIFLE</span>
           <span class="pill-caret">▾</span>
         </button>
+        <button id="btnMobileModeCycle" class="mobile-only-flex mob-mode-pill" title="Switch Game Mode">MP</button>
         <div id="verifiedBadge" class="badge-unverified hidden" title="">
           <span class="badge-dot"></span>
           <span>Unverified</span>
@@ -53,20 +54,26 @@
       </div>
 
       <nav class="stage-pill-nav" role="tablist" aria-label="Simulator Views">
-        <button class="pill-tab active" data-view="gunsmith" role="tab">GUNSMITH 3D</button>
-        <button class="pill-tab" data-view="range2d" role="tab">2D RANGE</button>
-        <button class="pill-tab" data-view="ttklab" role="tab">TTK LAB</button>
-        <button class="pill-tab" data-view="optimizer" role="tab">OPTIMIZER</button>
-        <button class="pill-tab" data-view="metaintel" role="tab">META INTEL</button>
+        <button class="pill-tab active" data-view="gunsmith" role="tab"><span class="tab-long">GUNSMITH 3D</span><span class="tab-short">3D</span></button>
+        <button class="pill-tab" data-view="range2d" role="tab"><span class="tab-long">2D RANGE</span><span class="tab-short">2D</span></button>
+        <button class="pill-tab" data-view="ttklab" role="tab"><span class="tab-long">TTK LAB</span><span class="tab-short">TTK</span></button>
+        <button class="pill-tab" data-view="optimizer" role="tab"><span class="tab-long">OPTIMIZER</span><span class="tab-short">OPT</span></button>
+        <button class="pill-tab" data-view="metaintel" role="tab"><span class="tab-long">META INTEL</span><span class="tab-short">META</span></button>
       </nav>
 
       <div class="topbar-right">
-        <div id="modeSwitcher" class="mode-switcher" role="group" aria-label="Game Mode"></div>
-        <div class="topbar-divider"></div>
-        <button id="btnClearBuild" class="hud-btn hud-btn-ghost" title="Clear all attachments">Clear</button>
-        <button id="btnSaveLoad" class="hud-btn hud-btn-secondary">Builds</button>
-        <button id="btnCredits" class="hud-btn hud-btn-ghost" title="3D Model Credits">Credits</button>
-        <button id="btnShareUrl" class="hud-btn hud-btn-gold">Share</button>
+        <div id="modeSwitcher" class="mode-switcher desktop-only" role="group" aria-label="Game Mode"></div>
+        <div class="topbar-divider desktop-only"></div>
+        <button id="btnClearBuild" class="hud-btn hud-btn-ghost desktop-only" title="Clear all attachments">Clear</button>
+        <button id="btnSaveLoad" class="hud-btn hud-btn-secondary desktop-only">Builds</button>
+        <button id="btnCredits" class="hud-btn hud-btn-ghost desktop-only" title="3D Model Credits">Credits</button>
+        <button id="btnShareUrl" class="hud-btn hud-btn-gold desktop-only">Share</button>
+
+        <!-- Mobile Landscape Compact Right Controls -->
+        <button id="btnMobileVerdictPill" class="mobile-only-flex mob-verdict-pill" title="Build Verdict & Perfect Build">
+          <span id="mobVerdictLabel">B 78%</span>
+        </button>
+        <button id="btnMobileStatsToggle" class="mobile-only-flex mob-stats-btn" aria-expanded="false">STATS</button>
       </div>
     </header>
 
@@ -156,16 +163,31 @@
       </div>
     </div>
 
-    <!-- Mobile Landscape Collapsed Telemetry Pill -->
-    <button id="mobileTelemetryPill" class="mobile-telemetry-pill glass-panel" aria-expanded="false">
-      <span id="mobTelGrade" class="mono-gold">★</span>
-      <span class="pill-sep">|</span>
-      <span id="mobTelTtk" class="mono">205ms</span>
-      <span class="pill-sep">|</span>
-      <span id="mobTelAds" class="mono-cyan">265ms</span>
-      <span class="pill-sep">|</span>
-      <span class="micro-label">STATS ▸</span>
-    </button>
+    <!-- Mobile Landscape Compact Verdict Popover -->
+    <div id="mobileVerdictPopover" class="mob-verdict-popover glass-panel corner-ticks hidden" role="dialog" aria-label="Build Verdict">
+      <div class="mob-pop-head">
+        <span id="mobPopTitle" class="verdict-title">COMPARING VS. PERFECT BUILD</span>
+        <button id="btnCloseMobVerdict" class="icon-btn" aria-label="Close">&times;</button>
+      </div>
+      <div id="mobPopDetails" class="verdict-details"></div>
+      <div class="mob-pop-actions">
+        <button id="btnMobApplyPerfect" class="hud-btn hud-btn-gold" style="flex:1">★ APPLY PERFECT BUILD</button>
+        <button id="btnMobClear" class="hud-btn hud-btn-ghost">Clear</button>
+        <button id="btnMobShare" class="hud-btn hud-btn-secondary">Share</button>
+      </div>
+    </div>
+
+    <!-- Mobile Landscape Floating Quick 3D Icon Buttons -->
+    <div id="mobileQuick3d" class="mob-quick-3d">
+      <button id="btnMobFire" class="mob-icon-btn mob-icon-fire" title="Test Fire">▶ Fire</button>
+      <button id="btnMobReset" class="mob-icon-btn" title="Reset Camera">⟲ Reset</button>
+    </div>
+
+    <!-- Mobile Landscape Docked Bottom 9-Slot Strip (44px) -->
+    <div id="mobileSlotStrip" class="mob-slot-strip glass-panel" role="toolbar" aria-label="Attachment Slots">
+      <div id="mobSlotCount" class="mob-slot-count mono-gold">0/5</div>
+      <div id="mobSlotChips" class="mob-slot-chips"></div>
+    </div>
 
     <!-- Floating Compact Right Telemetry HUD (Gunsmith 3D view) -->
     <aside id="telemetryHud" class="telemetry-hud glass-panel corner-ticks">
@@ -241,11 +263,11 @@
 
     <!-- Spacious Overlay View: 2D Firing Range -->
     <section id="overlayRange2d" class="stage-overlay hidden">
-      <div class="overlay-card glass-panel corner-ticks">
-        <div class="overlay-toolbar">
+      <div class="overlay-card glass-panel corner-ticks overlay-range-layout">
+        <div class="overlay-toolbar range-toolbar">
           <div class="toolbar-group">
             <h2 class="overlay-title">2D BALLISTICS FIRING RANGE</h2>
-            <span class="micro-label">HOLD-CLICK / TOUCH TARGET TO FIRE</span>
+            <span class="micro-label desktop-only">HOLD-CLICK / TOUCH TARGET TO FIRE</span>
           </div>
           <div class="toolbar-group">
             <label for="rangeDistanceSlider" class="micro-label">DISTANCE</label>
@@ -259,34 +281,35 @@
           </div>
         </div>
 
-        <div class="range-hud-strip">
-          <div class="hp-bar-wrap">
-            <div class="hp-bar-labels">
-              <span class="micro-label">TARGET ARMOR / HP</span>
-              <span id="rangeHpText" class="mono-gold">100 / 100</span>
+        <div class="range-main-split">
+          <div class="canvas-2d-wrap">
+            <canvas id="range2dCanvas"></canvas>
+          </div>
+          <div class="range-hud-strip">
+            <div class="hp-bar-wrap">
+              <div class="hp-bar-labels">
+                <span class="micro-label">TARGET ARMOR / HP</span>
+                <span id="rangeHpText" class="mono-gold">100 / 100</span>
+              </div>
+              <div class="hp-bar-track">
+                <div id="rangeHpFill" class="hp-bar-fill" style="width: 100%"></div>
+              </div>
             </div>
-            <div class="hp-bar-track">
-              <div id="rangeHpFill" class="hp-bar-fill" style="width: 100%"></div>
+            <div class="range-mini-stats">
+              <div><span class="micro-label">MAG</span><strong id="rangeMagText" class="mono">30/30</strong></div>
+              <div><span class="micro-label">SHOTS</span><strong id="rangeShotsText" class="mono">0</strong></div>
+              <div><span class="micro-label">ACCURACY</span><strong id="rangeAccText" class="mono">0%</strong></div>
+              <div><span class="micro-label">LAST ZONE</span><strong id="rangeZoneText" class="mono">—</strong></div>
             </div>
           </div>
-          <div class="range-mini-stats">
-            <div><span class="micro-label">MAG</span><strong id="rangeMagText" class="mono">30/30</strong></div>
-            <div><span class="micro-label">SHOTS</span><strong id="rangeShotsText" class="mono">0</strong></div>
-            <div><span class="micro-label">ACCURACY</span><strong id="rangeAccText" class="mono">0%</strong></div>
-            <div><span class="micro-label">LAST ZONE</span><strong id="rangeZoneText" class="mono">—</strong></div>
-          </div>
-        </div>
-
-        <div class="canvas-2d-wrap">
-          <canvas id="range2dCanvas"></canvas>
         </div>
       </div>
     </section>
 
     <!-- Spacious Overlay View: TTK & Damage Lab -->
     <section id="overlayTtkLab" class="stage-overlay hidden">
-      <div class="overlay-card glass-panel corner-ticks">
-        <div class="overlay-toolbar">
+      <div class="overlay-card glass-panel corner-ticks overlay-ttk-layout">
+        <div class="overlay-toolbar ttk-toolbar">
           <div class="toolbar-group">
             <h2 class="overlay-title">TTK &amp; DAMAGE LAB</h2>
             <span id="ttkModeTag" class="mini-tag mini-tag-gold">MP 100 HP</span>
@@ -301,10 +324,12 @@
             </select>
           </div>
         </div>
-        <div class="chart-canvas-wrap">
-          <canvas id="ttkChartCanvas"></canvas>
+        <div class="ttk-main-split">
+          <div class="chart-canvas-wrap">
+            <canvas id="ttkChartCanvas"></canvas>
+          </div>
+          <div id="dropoffSummary" class="dropoff-summary"></div>
         </div>
-        <div id="dropoffSummary" class="dropoff-summary"></div>
       </div>
     </section>
 
