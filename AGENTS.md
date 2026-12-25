@@ -16,3 +16,9 @@
 
 ## Verification
 - After edits, start a local static server, open the app in the browser tool, confirm zero console errors, test switching between MP and BR 300 HP, and verify attachment limit enforcement.
+
+## Security & Auto-Deploy Workflow
+- **Zero Secret or PII Leaks:** NEVER print, echo, log, embed, or commit `Sketchfabapi.txt`, `.env`, API tokens, credentials, personal email addresses (only `@users.noreply.github.com` is permitted), phone numbers, or hardcoded local Windows paths (`C:\Users\...`).
+- **Pre-Commit Secret & Path Scan:** Before every `git commit`, scan all staged changes (`git diff --cached`) to verify no token strings, forbidden files, private emails, or local user paths are included.
+- **Autonomous Push & Deploy Verification:** After browser verification passes, automatically stage, commit, and `git push` verified changes to `origin/main`, then confirm the GitHub Pages deployment succeeds without errors.
+
