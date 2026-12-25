@@ -15,6 +15,8 @@ import {
 import { OPTIMIZER_GOALS, optimizeBuilds, evaluateBuildVerdict } from './optimizer.js';
 import { GunsmithViewer3D } from './viewer3d.js';
 import { FiringRange2D } from './simulator2d.js';
+import { RangeAudioEngine } from './audioEngine.js';
+import { LiveTargetRange } from './liveRange.js';
 
 const STORAGE_KEY = 'codm_gunsmith_saved_builds_v1';
 const SVG_NS = 'http://www.w3.org/2000/svg';
@@ -80,11 +82,17 @@ const state = {
   armoryClass: 'ALL',
   armoryTier: 'ALL',
   armorySearch: '',
-  metaIntelMode: 'mp'
+  metaIntelMode: 'mp',
+  rangeSubMode: 'free', // 'free' | 'drill' | 'spray'
+  rangeBehavior: 'static', // 'static' | 'strafe' | 'peek' | 'popup'
+  rangeTestBuild: 'yours', // 'yours' | 'perfect'
+  rangeSensitivity: 1.0
 };
 
 let viewer3d = null;
 let range2d = null;
+let liveRange = null;
+let audioEngine = null;
 let ttkChart = null;
 let toastTimer = null;
 
@@ -183,6 +191,34 @@ const els = {
   trayCarousel: document.getElementById('trayCarousel'),
 
   overlayRange2d: document.getElementById('overlayRange2d'),
+  liveRangeContainer: document.getElementById('liveRangeContainer'),
+  liveRangeCanvas: document.getElementById('liveRangeCanvas'),
+  sprayLabContainer: document.getElementById('sprayLabContainer'),
+  rangeBehaviorNav: document.getElementById('rangeBehaviorNav'),
+  btnStartDrill: document.getElementById('btnStartDrill'),
+  btnFpsLock: document.getElementById('btnFpsLock'),
+  btnRangeMute: document.getElementById('btnRangeMute'),
+  btnLiveReset: document.getElementById('btnLiveReset'),
+  liveTimerPill: document.getElementById('liveTimerPill'),
+  liveTimerVal: document.getElementById('liveTimerVal'),
+  liveElimsVal: document.getElementById('liveElimsVal'),
+  liveAccVal: document.getElementById('liveAccVal'),
+  liveHsVal: document.getElementById('liveHsVal'),
+  liveTtkVal: document.getElementById('liveTtkVal'),
+  liveStreakVal: document.getElementById('liveStreakVal'),
+  livePbCell: document.getElementById('livePbCell'),
+  livePbVal: document.getElementById('livePbVal'),
+  mobSensSlider: document.getElementById('mobSensSlider'),
+  mobSensVal: document.getElementById('mobSensVal'),
+  btnTouchAds: document.getElementById('btnTouchAds'),
+  btnTouchReload: document.getElementById('btnTouchReload'),
+  btnTouchFire: document.getElementById('btnTouchFire'),
+  btnTouchOneTap: document.getElementById('btnTouchOneTap'),
+  drillSummaryCard: document.getElementById('drillSummaryCard'),
+  drillPbBadge: document.getElementById('drillPbBadge'),
+  drillSummaryGrid: document.getElementById('drillSummaryGrid'),
+  btnDrillAgain: document.getElementById('btnDrillAgain'),
+  btnDrillClose: document.getElementById('btnDrillClose'),
   rangeDistanceSlider: document.getElementById('rangeDistanceSlider'),
   rangeDistanceValue: document.getElementById('rangeDistanceValue'),
   chkCompareOverlay: document.getElementById('chkCompareOverlay'),
@@ -1025,8 +1061,17 @@ function switchView(viewId) {
   els.overlayOptimizer.classList.toggle('hidden', viewId !== 'optimizer');
   els.overlayMetaIntel.classList.toggle('hidden', viewId !== 'metaintel');
 
-  if (viewId === 'range2d') requestAnimationFrame(() => range2d?.resize());
-  else if (viewId === 'ttklab') requestAnimationFrame(() => ttkChart?.resize());
+  if (viewId === 'range2d') {
+    const isSpray = state.rangeSubMode === 'spray';
+    liveRange?.setActive(!isSpray);
+    requestAnimationFrame(() => {
+      if (isSpray) range2d?.resize();
+      else liveRange?.resize();
+    });
+  } else {
+    liveRange?.setActive(false);
+  }
+  if (viewId === 'ttklab') requestAnimationFrame(() => ttkChart?.resize());
   else if (viewId === 'optimizer') runAndRenderOptimizer();
   else if (viewId === 'metaintel') renderMetaIntel();
 }
@@ -1089,7 +1134,7 @@ function renderAll() {
   const mode = getCurrentMode();
   if (!weapon || !mode) return;
 
-  const { statsResult, refStats } = renderTelemetryAndVerdict();
+  const { verdict, statsResult, refStats } = renderTelemetryAndVerdict();
   const count = statsResult.equippedCount;
 
   els.currentWeaponName.textContent = weapon.name;
@@ -1124,6 +1169,22 @@ function renderAll() {
     mode,
     distanceMeters: state.distanceMeters,
     compareOverlay: state.compareOverlay
+  });
+
+  // Sync Live Target Practice with either YOUR BUILD or PERFECT BUILD
+  const usePerfect = state.rangeTestBuild === 'perfect';
+  const activeEq = usePerfect ? verdict.refBuild.equipped : state.equipped;
+  const activeStatsRes = usePerfect ? computeWeaponStats(weapon, activeEq) : statsResult;
+  const opticAtt = weapon.attachments?.optic?.find((a) => a.id === activeEq.optic);
+  liveRange?.setConfig({
+    weapon,
+    stats: activeStatsRes.built,
+    mode,
+    opticVisual: opticAtt?.visualType || null,
+    silenced: activeStatsRes.silenced,
+    subMode: state.rangeSubMode === 'drill' ? 'drill' : 'free',
+    behavior: state.rangeBehavior,
+    sensitivity: state.rangeSensitivity
   });
 }
 
@@ -1446,7 +1507,117 @@ function bindEvents() {
   els.hudDistanceSlider.addEventListener('input', onDistanceChange);
   els.rangeDistanceSlider.addEventListener('input', onDistanceChange);
 
-  // 2D Range & Chart
+  // 2D Range & Live Target Practice Controls
+  document.querySelectorAll('[data-range-submode]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      state.rangeSubMode = btn.dataset.rangeSubmode;
+      document.querySelectorAll('[data-range-submode]').forEach((b) => b.classList.toggle('active', b === btn));
+      const isSpray = state.rangeSubMode === 'spray';
+      const isDrill = state.rangeSubMode === 'drill';
+      els.liveRangeContainer.classList.toggle('hidden', isSpray);
+      els.sprayLabContainer.classList.toggle('hidden', !isSpray);
+      els.rangeBehaviorNav.classList.toggle('hidden', isSpray);
+      els.btnStartDrill.classList.toggle('hidden', !isDrill);
+      els.liveTimerPill.classList.toggle('hidden', !isDrill);
+      els.livePbCell.classList.toggle('hidden', !isDrill);
+      els.drillSummaryCard.classList.add('hidden');
+
+      if (isDrill) {
+        liveRange?.startDrill();
+      } else {
+        liveRange?.stopDrill();
+      }
+      liveRange?.setActive(!isSpray && state.activeView === 'range2d');
+      renderAll();
+      requestAnimationFrame(() => (isSpray ? range2d?.resize() : liveRange?.resize()));
+    });
+  });
+
+  document.querySelectorAll('[data-behavior]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      state.rangeBehavior = btn.dataset.behavior;
+      document.querySelectorAll('[data-behavior]').forEach((b) => b.classList.toggle('active', b === btn));
+      renderAll();
+    });
+  });
+
+  document.querySelectorAll('[data-range-build]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      state.rangeTestBuild = btn.dataset.rangeBuild;
+      document.querySelectorAll('[data-range-build]').forEach((b) => b.classList.toggle('active', b === btn));
+      renderAll();
+      showToast(state.rangeTestBuild === 'perfect' ? 'Testing ★ Perfect Meta Build' : 'Testing Your Custom Build');
+    });
+  });
+
+  els.btnStartDrill.addEventListener('click', () => {
+    els.drillSummaryCard.classList.add('hidden');
+    liveRange?.startDrill();
+  });
+  els.btnDrillAgain.addEventListener('click', () => {
+    els.drillSummaryCard.classList.add('hidden');
+    liveRange?.startDrill();
+  });
+  els.btnDrillClose.addEventListener('click', () => els.drillSummaryCard.classList.add('hidden'));
+  els.btnLiveReset.addEventListener('click', () => {
+    els.drillSummaryCard.classList.add('hidden');
+    if (state.rangeSubMode === 'drill') liveRange?.startDrill();
+    else liveRange?.resetRange();
+  });
+  els.btnFpsLock.addEventListener('click', () => liveRange?.requestPointerLock());
+  els.btnRangeMute.addEventListener('click', () => {
+    const nextMuted = !audioEngine.isMuted();
+    audioEngine.setMuted(nextMuted);
+    els.btnRangeMute.textContent = nextMuted ? '🔇' : '🔊';
+  });
+
+  // Desktop keyboard shortcuts when in Live Range
+  window.addEventListener('keydown', (e) => {
+    if (state.activeView !== 'range2d' || state.rangeSubMode === 'spray') return;
+    if (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA') return;
+    if (e.key === 'Shift') liveRange?.setAdsHeld(true);
+    if (e.key === 'r' || e.key === 'R') liveRange?.triggerReload();
+  });
+  window.addEventListener('keyup', (e) => {
+    if (e.key === 'Shift') liveRange?.setAdsHeld(false);
+  });
+
+  // Mobile Multi-Touch Range Buttons (separate pointerIds from canvas aim drag)
+  els.mobSensSlider.addEventListener('input', (e) => {
+    state.rangeSensitivity = Number(e.target.value);
+    els.mobSensVal.textContent = `${state.rangeSensitivity.toFixed(1)}x`;
+    renderAll();
+  });
+  const bindHoldBtn = (el, onDown, onUp) => {
+    el.addEventListener('pointerdown', (e) => {
+      e.preventDefault();
+      e.stopPropagation();
+      el.classList.add('pressed');
+      el.setPointerCapture?.(e.pointerId);
+      onDown();
+    });
+    const up = (e) => {
+      e.preventDefault();
+      el.classList.remove('pressed');
+      onUp();
+    };
+    el.addEventListener('pointerup', up);
+    el.addEventListener('pointercancel', up);
+  };
+  bindHoldBtn(els.btnTouchFire, () => liveRange?.setFiring(true), () => liveRange?.setFiring(false));
+  bindHoldBtn(els.btnTouchOneTap, () => liveRange?.setOneTapFire(true), () => liveRange?.setOneTapFire(false));
+  els.btnTouchAds.addEventListener('pointerdown', (e) => {
+    e.preventDefault();
+    e.stopPropagation();
+    const isOn = liveRange?.toggleAds();
+    els.btnTouchAds.classList.toggle('active', Boolean(isOn));
+  });
+  els.btnTouchReload.addEventListener('pointerdown', (e) => {
+    e.preventDefault();
+    e.stopPropagation();
+    liveRange?.triggerReload();
+  });
+
   els.chkCompareOverlay.addEventListener('change', (e) => {
     state.compareOverlay = e.target.checked;
     renderAll();
@@ -1593,6 +1764,30 @@ async function init() {
       });
     });
     viewer3d.setAttachmentManifest(state.attachmentModelsManifest);
+
+    audioEngine = new RangeAudioEngine();
+    liveRange = new LiveTargetRange(els.liveRangeCanvas, audioEngine, {
+      onHudUpdate: (h) => {
+        els.liveTimerVal.textContent = `${h.drillTimeLeft.toFixed(1)}s`;
+        els.liveElimsVal.textContent = String(h.elims);
+        els.liveAccVal.textContent = `${h.accuracy}%`;
+        els.liveHsVal.textContent = `${h.hsPct}%`;
+        els.liveTtkVal.textContent = `${h.avgTtk}ms`;
+        els.liveStreakVal.textContent = String(h.bestStreak);
+        els.livePbVal.textContent = h.pb ? `${h.pb.elims}` : '—';
+        els.btnFpsLock.classList.toggle('active', Boolean(h.pointerLocked));
+      },
+      onDrillComplete: (sum) => {
+        els.drillPbBadge.classList.toggle('hidden', !sum.isNewPb);
+        els.drillSummaryGrid.innerHTML = `
+          <div class="drill-stat-box"><div class="micro-label">ELIMINATIONS</div><div class="mono-gold" style="font-size:18px">${sum.elims}</div></div>
+          <div class="drill-stat-box"><div class="micro-label">ACCURACY</div><div class="mono" style="font-size:18px">${sum.accuracy}%</div></div>
+          <div class="drill-stat-box"><div class="micro-label">HEADSHOT %</div><div class="mono-cyan" style="font-size:18px">${sum.hsPct}%</div></div>
+          <div class="drill-stat-box"><div class="micro-label">AVG REAL TTK</div><div class="mono" style="font-size:18px">${sum.avgTtk}ms</div></div>
+        `;
+        els.drillSummaryCard.classList.remove('hidden');
+      }
+    });
 
     range2d = new FiringRange2D(els.range2dCanvas, (tel) => {
       els.rangeHpText.textContent = `${tel.hpRemaining} / ${tel.targetHp}`;

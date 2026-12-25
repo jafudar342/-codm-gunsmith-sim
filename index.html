@@ -261,45 +261,122 @@
       <div id="trayCarousel" class="tray-carousel"></div>
     </section>
 
-    <!-- Spacious Overlay View: 2D Firing Range -->
+    <!-- Spacious Overlay View: 2D Firing Range (Live Target Practice + 60s Drill + Spray Lab) -->
     <section id="overlayRange2d" class="stage-overlay hidden">
       <div class="overlay-card glass-panel corner-ticks overlay-range-layout">
-        <div class="overlay-toolbar range-toolbar">
+        <div class="overlay-toolbar range-top-bar">
           <div class="toolbar-group">
-            <h2 class="overlay-title">2D BALLISTICS FIRING RANGE</h2>
-            <span class="micro-label desktop-only">HOLD-CLICK / TOUCH TARGET TO FIRE</span>
+            <div class="ref-seg" id="rangeSubModeNav" role="tablist" aria-label="Range Sub-Modes">
+              <button class="ref-btn active" data-range-submode="free">FREE RANGE</button>
+              <button class="ref-btn" data-range-submode="drill">60s DRILL</button>
+              <button class="ref-btn" data-range-submode="spray">SPRAY LAB</button>
+            </div>
+            <div class="ref-seg" id="rangeBehaviorNav" role="group" aria-label="Target Behavior">
+              <button class="ref-btn active" data-behavior="static">STATIC</button>
+              <button class="ref-btn" data-behavior="strafe">STRAFE</button>
+              <button class="ref-btn" data-behavior="peek">FAST PEEK</button>
+              <button class="ref-btn" data-behavior="popup">POP-UP</button>
+            </div>
           </div>
+
           <div class="toolbar-group">
-            <label for="rangeDistanceSlider" class="micro-label">DISTANCE</label>
-            <input id="rangeDistanceSlider" type="range" min="5" max="80" step="1" value="20" class="tac-range" />
-            <span id="rangeDistanceValue" class="mono-gold">20m</span>
-            <label class="toggle-check">
-              <input type="checkbox" id="chkCompareOverlay" />
-              <span id="lblCompareOverlay">Compare vs. Perfect</span>
-            </label>
-            <button id="btnResetTarget" class="hud-btn hud-btn-secondary">Reset Target</button>
+            <div class="ref-seg" id="rangeBuildToggle" role="group" aria-label="Test Build Toggle">
+              <button class="ref-btn active" data-range-build="yours">YOUR BUILD</button>
+              <button class="ref-btn" data-range-build="perfect">PERFECT</button>
+            </div>
+            <button id="btnStartDrill" class="hud-btn hud-btn-gold hidden">START 60s</button>
+            <button id="btnFpsLock" class="hud-btn hud-btn-ghost desktop-only" title="Lock Mouse for FPS Recoil Control">FPS LOCK</button>
+            <button id="btnRangeMute" class="hud-btn hud-btn-ghost" title="Toggle Sound">🔊</button>
+            <button id="btnLiveReset" class="hud-btn hud-btn-secondary">Reset</button>
           </div>
         </div>
 
-        <div class="range-main-split">
-          <div class="canvas-2d-wrap">
-            <canvas id="range2dCanvas"></canvas>
+        <!-- Live Target Practice & 60s Drill Playfield -->
+        <div id="liveRangeContainer" class="live-range-wrap">
+          <canvas id="liveRangeCanvas"></canvas>
+
+          <!-- Compact Floating Scoreboard Strip -->
+          <div id="liveScoreStrip" class="live-score-strip">
+            <div id="liveTimerPill" class="score-cell hidden"><span class="micro-label">TIME</span><strong id="liveTimerVal" class="mono-gold">60.0s</strong></div>
+            <div class="score-cell"><span class="micro-label">ELIMS</span><strong id="liveElimsVal" class="mono">0</strong></div>
+            <div class="score-cell"><span class="micro-label">ACC</span><strong id="liveAccVal" class="mono">0%</strong></div>
+            <div class="score-cell"><span class="micro-label">HS%</span><strong id="liveHsVal" class="mono-cyan">0%</strong></div>
+            <div class="score-cell"><span class="micro-label">AVG TTK</span><strong id="liveTtkVal" class="mono">0ms</strong></div>
+            <div class="score-cell"><span class="micro-label">STREAK</span><strong id="liveStreakVal" class="mono-gold">0</strong></div>
+            <div id="livePbCell" class="score-cell hidden"><span class="micro-label">PB</span><strong id="livePbVal" class="mono-gold">—</strong></div>
           </div>
-          <div class="range-hud-strip">
-            <div class="hp-bar-wrap">
-              <div class="hp-bar-labels">
-                <span class="micro-label">TARGET ARMOR / HP</span>
-                <span id="rangeHpText" class="mono-gold">100 / 100</span>
-              </div>
-              <div class="hp-bar-track">
-                <div id="rangeHpFill" class="hp-bar-fill" style="width: 100%"></div>
+
+          <!-- Desktop Controls Hint -->
+          <div class="live-desktop-hint desktop-only">
+            LMB Hold: Fire · RMB / Shift: ADS · R: Reload · FPS Lock: True Recoil Pull-Down (ESC to release)
+          </div>
+
+          <!-- Mobile Landscape Multi-Touch CODM Controls -->
+          <div id="mobileRangeControls" class="mob-range-controls">
+            <div class="mob-sens-pill glass-panel">
+              <span class="micro-label">SENS</span>
+              <input id="mobSensSlider" type="range" min="0.5" max="2.0" step="0.1" value="1.0" class="tac-range" style="width:68px" />
+              <span id="mobSensVal" class="mono-gold">1.0x</span>
+            </div>
+
+            <div class="mob-thumb-pad">
+              <button id="btnTouchAds" class="thumb-btn thumb-ads">ADS</button>
+              <button id="btnTouchReload" class="thumb-btn thumb-reload">R</button>
+              <button id="btnTouchFire" class="thumb-btn thumb-fire">FIRE</button>
+              <button id="btnTouchOneTap" class="thumb-btn thumb-onetap">1-TAP<br/>ADS</button>
+            </div>
+          </div>
+
+          <!-- 60s Drill End-of-Round Summary Card -->
+          <div id="drillSummaryCard" class="drill-summary-backdrop hidden">
+            <div class="drill-summary-card glass-panel corner-ticks">
+              <div class="micro-label">60-SECOND DRILL COMPLETE</div>
+              <h3 class="overlay-title" style="margin:4px 0 8px">COMBAT PERFORMANCE REPORT</h3>
+              <div id="drillPbBadge" class="mini-tag mini-tag-gold hidden" style="margin-bottom:8px">★ NEW PERSONAL BEST!</div>
+              <div id="drillSummaryGrid" class="drill-summary-grid"></div>
+              <div class="mob-pop-actions" style="margin-top:12px">
+                <button id="btnDrillAgain" class="hud-btn hud-btn-gold" style="flex:1">PLAY AGAIN</button>
+                <button id="btnDrillClose" class="hud-btn hud-btn-ghost">CLOSE</button>
               </div>
             </div>
-            <div class="range-mini-stats">
-              <div><span class="micro-label">MAG</span><strong id="rangeMagText" class="mono">30/30</strong></div>
-              <div><span class="micro-label">SHOTS</span><strong id="rangeShotsText" class="mono">0</strong></div>
-              <div><span class="micro-label">ACCURACY</span><strong id="rangeAccText" class="mono">0%</strong></div>
-              <div><span class="micro-label">LAST ZONE</span><strong id="rangeZoneText" class="mono">—</strong></div>
+          </div>
+        </div>
+
+        <!-- Static Spray Lab (Existing Recoil/BSA Base vs. Built Analyzer) -->
+        <div id="sprayLabContainer" class="spray-lab-wrap hidden">
+          <div class="overlay-toolbar spray-subbar">
+            <div class="toolbar-group">
+              <label for="rangeDistanceSlider" class="micro-label">DISTANCE</label>
+              <input id="rangeDistanceSlider" type="range" min="5" max="80" step="1" value="20" class="tac-range" />
+              <span id="rangeDistanceValue" class="mono-gold">20m</span>
+              <label class="toggle-check">
+                <input type="checkbox" id="chkCompareOverlay" />
+                <span id="lblCompareOverlay">Compare vs. Perfect</span>
+              </label>
+              <button id="btnResetTarget" class="hud-btn hud-btn-secondary">Reset Target</button>
+            </div>
+          </div>
+
+          <div class="range-main-split">
+            <div class="canvas-2d-wrap">
+              <canvas id="range2dCanvas"></canvas>
+            </div>
+            <div class="range-hud-strip">
+              <div class="hp-bar-wrap">
+                <div class="hp-bar-labels">
+                  <span class="micro-label">TARGET ARMOR / HP</span>
+                  <span id="rangeHpText" class="mono-gold">100 / 100</span>
+                </div>
+                <div class="hp-bar-track">
+                  <div id="rangeHpFill" class="hp-bar-fill" style="width: 100%"></div>
+                </div>
+              </div>
+              <div class="range-mini-stats">
+                <div><span class="micro-label">MAG</span><strong id="rangeMagText" class="mono">30/30</strong></div>
+                <div><span class="micro-label">SHOTS</span><strong id="rangeShotsText" class="mono">0</strong></div>
+                <div><span class="micro-label">ACCURACY</span><strong id="rangeAccText" class="mono">0%</strong></div>
+                <div><span class="micro-label">LAST ZONE</span><strong id="rangeZoneText" class="mono">—</strong></div>
+              </div>
             </div>
           </div>
         </div>
