@@ -1,0 +1,362 @@
+{
+  "id": "3linerifle",
+  "name": "3-Line Rifle",
+  "class": "Sniper",
+  "archetype": "SNIPER",
+  "ecosystem": "vanguard",
+  "fireMode": "bolt-action",
+  "mpTier": "S",
+  "brTier": "S",
+  "verified": false,
+  "verifiedBuild": true,
+  "attachmentsSource": "verified",
+  "patchVersion": "Season 11 (Dec 2026) \u2014 Verified Attachments & Builds (Estimated Stats)",
+  "baseStats": {
+    "rpm": 50,
+    "adsTimeMs": 405,
+    "sprintToFireMs": 250,
+    "reloadTimeMs": 2900,
+    "magSize": 5,
+    "movementSpeedMs": 5.8,
+    "adsMovementSpeedMs": 2.2,
+    "bulletSpeedMs": 1220,
+    "adsSpreadScore": 0.04,
+    "hipfireSpreadScore": 5.4,
+    "verticalRecoil": 2.35,
+    "horizontalRecoil": 0.42,
+    "hitFlinch": 1.55
+  },
+  "damageRanges": [
+    {
+      "maxMeters": 999,
+      "damage": 94
+    }
+  ],
+  "hitboxMultipliers": {
+    "head": 3.6,
+    "upperChest": 1.5,
+    "lowerChest": 1.25,
+    "arms": 1.15,
+    "legs": 0.9
+  },
+  "attachments": {
+    "muzzle": [
+      {
+        "id": "3lr_muz_quick",
+        "name": "Quicksilver Silencer",
+        "visualType": "suppressor_short",
+        "pros": [
+          "Silenced",
+          "-4% ADS Time"
+        ],
+        "cons": [
+          "-6% Bullet Speed"
+        ],
+        "modifiers": {
+          "adsTimePct": -4,
+          "bulletSpeedPct": -6,
+          "silenced": true
+        }
+      },
+      {
+        "id": "3lr_muz_maxim",
+        "name": "Maxim Silencer",
+        "visualType": "suppressor_long",
+        "pros": [
+          "Silenced",
+          "+14% Bullet Speed",
+          "-10% Vertical Recoil"
+        ],
+        "cons": [
+          "+5% ADS Time"
+        ],
+        "modifiers": {
+          "bulletSpeedPct": 14,
+          "verticalRecoilPct": -10,
+          "adsTimePct": 5,
+          "silenced": true
+        }
+      }
+    ],
+    "barrel": [
+      {
+        "id": "3lr_bar_514",
+        "name": "Empress 514mm F01",
+        "visualType": "barrel_short",
+        "pros": [
+          "-14% ADS Time",
+          "+4% Movement Speed"
+        ],
+        "cons": [
+          "+10% Hit Flinch"
+        ],
+        "modifiers": {
+          "adsTimePct": -14,
+          "movementSpeedPct": 4,
+          "hitFlinchPct": 10
+        }
+      },
+      {
+        "id": "3lr_bar_700",
+        "name": "Empress 700mm TN02",
+        "visualType": "barrel_long",
+        "pros": [
+          "+28% Bullet Speed",
+          "-20% Hit Flinch",
+          "+10% Damage"
+        ],
+        "cons": [
+          "+12% ADS Time",
+          "-3% Movement Speed"
+        ],
+        "modifiers": {
+          "bulletSpeedPct": 28,
+          "hitFlinchPct": -20,
+          "damagePct": 10,
+          "adsTimePct": 12,
+          "movementSpeedPct": -3
+        }
+      }
+    ],
+    "optic": [
+      {
+        "id": "3lr_opt_default",
+        "name": "Default Sniper Scope",
+        "visualType": "optic_sniper",
+        "pros": [
+          "Crisp 8x Ballistic Scope"
+        ],
+        "cons": [],
+        "modifiers": {}
+      }
+    ],
+    "stock": [
+      {
+        "id": "3lr_stk_kov",
+        "name": "Kovalevskaya S01",
+        "visualType": "stock_skeleton",
+        "pros": [
+          "-14% ADS Time",
+          "-10% Sprint-to-Fire"
+        ],
+        "cons": [
+          "+14% Hit Flinch"
+        ],
+        "modifiers": {
+          "adsTimePct": -14,
+          "sprintToFirePct": -10,
+          "hitFlinchPct": 14
+        }
+      },
+      {
+        "id": "3lr_stk_zac",
+        "name": "ZAC Custom MZ",
+        "visualType": "stock_heavy",
+        "pros": [
+          "-26% Hit Flinch",
+          "-16% Vertical Recoil"
+        ],
+        "cons": [
+          "+8% ADS Time"
+        ],
+        "modifiers": {
+          "hitFlinchPct": -26,
+          "verticalRecoilPct": -16,
+          "adsTimePct": 8
+        }
+      }
+    ],
+    "perk": [
+      {
+        "id": "3lr_prk_fmj",
+        "name": "FMJ",
+        "visualType": "none",
+        "pros": [
+          "Wallbang Penetration",
+          "+8% Bullet Speed"
+        ],
+        "cons": [],
+        "modifiers": {
+          "bulletSpeedPct": 8
+        }
+      }
+    ],
+    "laser": [
+      {
+        "id": "3lr_las_tac",
+        "name": "Tactical Laser",
+        "visualType": "laser_green",
+        "pros": [
+          "-8% ADS Time",
+          "-10% ADS Spread"
+        ],
+        "cons": [
+          "Visible ADS Laser"
+        ],
+        "modifiers": {
+          "adsTimePct": -8,
+          "adsSpreadPct": -10
+        }
+      }
+    ],
+    "underbarrel": [],
+    "ammunition": [
+      {
+        "id": "3lr_mag_5fast",
+        "name": "5 Round Fast Mag",
+        "visualType": "mag_standard",
+        "pros": [
+          "5 Round Fast Reload",
+          "-18% Reload Time",
+          "-4% ADS Time"
+        ],
+        "cons": [],
+        "modifiers": {
+          "magSizeSet": 5,
+          "reloadTimePct": -18,
+          "adsTimePct": -4
+        }
+      },
+      {
+        "id": "3lr_mag_20",
+        "name": ".30-06 20 Round Mags",
+        "visualType": "mag_extended",
+        "pros": [
+          "20 Round Capacity",
+          "+10% Bullet Speed"
+        ],
+        "cons": [
+          "+8% ADS Time",
+          "+10% Reload Time"
+        ],
+        "modifiers": {
+          "magSizeSet": 20,
+          "bulletSpeedPct": 10,
+          "adsTimePct": 8,
+          "reloadTimePct": 10
+        }
+      }
+    ],
+    "rear_grip": [
+      {
+        "id": "3lr_grp_smle",
+        "name": "SMLE Pistol Grip",
+        "visualType": "grip_tape",
+        "pros": [
+          "-8% ADS Time",
+          "-14% Sprint-to-Fire"
+        ],
+        "cons": [
+          "+8% Hit Flinch"
+        ],
+        "modifiers": {
+          "adsTimePct": -8,
+          "sprintToFirePct": -14,
+          "hitFlinchPct": 8
+        }
+      }
+    ]
+  },
+  "perfectBuilds": {
+    "MP": {
+      "verified": true,
+      "equipped": {
+        "muzzle": "3lr_muz_quick",
+        "barrel": "3lr_bar_514",
+        "stock": "3lr_stk_kov",
+        "perk": "3lr_prk_fmj",
+        "ammunition": "3lr_mag_5fast"
+      },
+      "why": "S-Tier MP 3-Line Rifle: Quicksilver Silencer + Empress 514mm F01 + Kovalevskaya S01 blazing quickscope ADS."
+    },
+    "BR_250": {
+      "verified": true,
+      "equipped": {
+        "muzzle": "3lr_muz_maxim",
+        "barrel": "3lr_bar_700",
+        "stock": "3lr_stk_zac",
+        "perk": "3lr_prk_fmj",
+        "ammunition": "3lr_mag_20"
+      },
+      "why": "20-round .30-06 high-velocity BR sniper with near-zero flinch."
+    },
+    "BR_300": {
+      "verified": true,
+      "equipped": {
+        "muzzle": "3lr_muz_maxim",
+        "barrel": "3lr_bar_700",
+        "stock": "3lr_stk_zac",
+        "perk": "3lr_prk_fmj",
+        "ammunition": "3lr_mag_20"
+      },
+      "why": "Peak 1-shot headshot velocity + 20-round mag for sustained BR 300 HP sniping."
+    }
+  },
+  "modelUrl": "./assets/models/dlq33.glb",
+  "modelTransform": {
+    "rotationDeg": [
+      0,
+      0,
+      0
+    ],
+    "scale": 0.94,
+    "offset": [
+      -0.14,
+      0,
+      0
+    ]
+  },
+  "modelSockets": {
+    "muzzle": [
+      1.36,
+      0.14,
+      0
+    ],
+    "barrel": [
+      0.92,
+      0.14,
+      0
+    ],
+    "optic": [
+      -0.18,
+      0.38,
+      0
+    ],
+    "stock": [
+      -1.12,
+      0.04,
+      0
+    ],
+    "perk": [
+      -0.36,
+      0.1,
+      0.12
+    ],
+    "laser": [
+      0.52,
+      0.18,
+      0.12
+    ],
+    "underbarrel": [
+      0.42,
+      -0.04,
+      0
+    ],
+    "ammunition": [
+      -0.12,
+      -0.26,
+      0
+    ],
+    "rear_grip": [
+      -0.64,
+      -0.24,
+      0
+    ]
+  },
+  "modelCredit": {
+    "title": "Sniper M2000 Intervention Cheytac",
+    "author": "Romain DI CORATO",
+    "url": "https://sketchfab.com/3d-models/none-76c578516bb54e13859c8737473a2310",
+    "license": "CC Attribution"
+  }
+}

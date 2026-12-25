@@ -18,17 +18,17 @@ FEED_FILE = ROOT / "data" / "meta_feed.json"
 
 SEED_META = {
     "season": "Season 11 (Dec 2026)",
-    "summary": "Fast-handling ARs (BP50, Type 19, DR-H, XM4, Oden), high-mobility SMGs (USS 9, Switchblade X9, Fennec), and quickscope/high-velocity snipers (LW3-Tundra, DL Q33) lead Ranked MP & BR.",
+    "summary": "Verified Season 11 S-Tier roster: Lachmann-556, ISO Hemlock, RAM-7, BP50, Type 19, BAL-27 (ARs); USS 9, Static HV, VMP, FSS Hurricane (SMGs); Type 63 (Marksman); and 3-Line Rifle / LW3-Tundra (Snipers).",
     "balanceHighlights": [
-        { "weaponId": "bp50", "weaponName": "BP50", "change": "Meta Watch", "note": "Top-tier fire rate & flex versatility across MP and BR 300 HP." },
-        { "weaponId": "uss9", "weaponName": "USS 9", "change": "Dominant", "note": "3-tap close-mid consistency with AR-like effective range in MP." },
-        { "weaponId": "type19", "weaponName": "Type 19", "change": "S-Tier", "note": "Zero-recoil flex AR dominating both Ranked MP and BR 300 HP beams." },
-        { "weaponId": "lw3tundra", "weaponName": "LW3-Tundra", "change": "S-Tier", "note": "Fastest lethal quickscope chassis alongside classic DL Q33." },
-        { "weaponId": "mg42", "weaponName": "MG42", "change": "S-Tier", "note": "1150+ RPM suppression powerhouse in both MP anchor roles and BR." },
-        { "weaponId": "type63", "weaponName": "Type 63", "change": "S-Tier", "note": "Elite 2-tap / 1-tap headshot DMR rivaling SKS in skilled hands." }
+        { "weaponId": "lachmann556", "weaponName": "Lachmann-556", "change": "S-Tier", "note": "Polarfire-S + Lachmann Nova zero-recoil laser dominating Ranked MP & BR." },
+        { "weaponId": "isohemlock", "weaponName": "ISO Hemlock", "change": "S-Tier", "note": "Consistent 3/4-tap beam with Fielder-T50 & ISO Stockless MOD mobility." },
+        { "weaponId": "statichv", "weaponName": "Static HV", "change": "S-Tier", "note": "50-round high-velocity SMG tearing through close-mid MP lobbies." },
+        { "weaponId": "uss9", "weaponName": "USS 9", "change": "Dominant", "note": ".41 AE 32-Round 3-tap consistency with AR-like effective range in MP." },
+        { "weaponId": "vmp", "weaponName": "VMP", "change": "S-Tier", "note": "Rapid Fire + 52-rd Fast Extended Mag shreds CQC engagements." },
+        { "weaponId": "3linerifle", "weaponName": "3-Line Rifle", "change": "S-Tier", "note": "Fastest lethal Vanguard sniper in MP and 20-round .30-06 beast in BR." }
     ],
-    "mpMetaTop": ["bp50", "uss9", "type19", "drh", "xm4", "oden", "lw3tundra", "mg42", "type63", "qq9", "fennec", "by15"],
-    "brMetaTop": ["ak117", "m13", "bp50", "type19", "oden", "ak47", "mg42", "bruenmk9", "fennec", "hs0405", "dlq33", "lw3tundra"]
+    "mpMetaTop": ["lachmann556", "isohemlock", "uss9", "statichv", "vmp", "ram7", "type63", "3linerifle", "bal27", "fsshurricane", "bp50", "lw3tundra"],
+    "brMetaTop": ["lachmann556", "isohemlock", "ram7", "ak117", "m13", "bp50", "type19", "mg42", "fsshurricane", "3linerifle", "dlq33", "lw3tundra"]
 }
 
 

@@ -50,6 +50,27 @@
   "attachments": {
     "muzzle": [
       {
+        "id": "fss_muz_polarfire",
+        "name": "Polarfire-S",
+        "visualType": "suppressor_long",
+        "pros": [
+          "Silenced",
+          "+24% Damage Range",
+          "+22% Bullet Speed",
+          "-10% Horizontal Recoil"
+        ],
+        "cons": [
+          "+8% ADS Time"
+        ],
+        "modifiers": {
+          "rangePct": 24,
+          "bulletSpeedPct": 22,
+          "horizontalRecoilPct": -10,
+          "adsTimePct": 8,
+          "silenced": true
+        }
+      },
+      {
         "id": "fss_muz_silentfire",
         "name": "Silentfire XG6",
         "visualType": "suppressor_long",
@@ -114,7 +135,7 @@
       },
       {
         "id": "fss_bar_coldforge",
-        "name": "FTac Coldforge 16\"",
+        "name": "FTac Coldforge 16\" Barrel",
         "visualType": "barrel_long",
         "pros": [
           "+30% Damage Range",
@@ -152,6 +173,27 @@
     ],
     "stock": [
       {
+        "id": "fss_stk_demo",
+        "name": "Demo Quicksilver Stock",
+        "visualType": "stock_none",
+        "pros": [
+          "-14% ADS Time",
+          "+5% Movement Speed",
+          "+12% ADS Strafe"
+        ],
+        "cons": [
+          "+14% Vertical Recoil",
+          "+12% Hit Flinch"
+        ],
+        "modifiers": {
+          "adsTimePct": -14,
+          "movementSpeedPct": 5,
+          "adsMovementSpeedPct": 12,
+          "verticalRecoilPct": 14,
+          "hitFlinchPct": 12
+        }
+      },
+      {
         "id": "fss_stk_torrent",
         "name": "Torrent Span-9",
         "visualType": "stock_skeleton",
@@ -168,25 +210,6 @@
           "adsMovementSpeedPct": 12,
           "sprintToFirePct": -8,
           "verticalRecoilPct": 8
-        }
-      },
-      {
-        "id": "fss_stk_demo",
-        "name": "Demo Quicksilver Collapsed",
-        "visualType": "stock_none",
-        "pros": [
-          "-14% ADS Time",
-          "+5% Movement Speed"
-        ],
-        "cons": [
-          "+14% Vertical Recoil",
-          "+12% Hit Flinch"
-        ],
-        "modifiers": {
-          "adsTimePct": -14,
-          "movementSpeedPct": 5,
-          "verticalRecoilPct": 14,
-          "hitFlinchPct": 12
         }
       }
     ],
@@ -219,6 +242,22 @@
         "modifiers": {
           "adsTimePct": -9,
           "adsSpreadPct": -12
+        }
+      },
+      {
+        "id": "fss_las_schlager",
+        "name": "Schlager PEQ Box IV",
+        "visualType": "laser_cyan",
+        "pros": [
+          "-10% ADS Time",
+          "-14% ADS Spread"
+        ],
+        "cons": [
+          "Visible ADS Laser"
+        ],
+        "modifiers": {
+          "adsTimePct": -10,
+          "adsSpreadPct": -14
         }
       },
       {
@@ -288,6 +327,23 @@
     ],
     "rear_grip": [
       {
+        "id": "fss_grp_exf",
+        "name": "EXF Backdraft Grip",
+        "visualType": "grip_tape",
+        "pros": [
+          "-14% ADS Spread",
+          "-10% Hit Flinch"
+        ],
+        "cons": [
+          "-3% ADS Strafe"
+        ],
+        "modifiers": {
+          "adsSpreadPct": -14,
+          "hitFlinchPct": -10,
+          "adsMovementSpeedPct": -3
+        }
+      },
+      {
         "id": "fss_grp_xten",
         "name": "XTEN Grip",
         "visualType": "grip_tape",
@@ -327,29 +383,29 @@
     "MP": {
       "verified": true,
       "equipped": {
-        "barrel": "fss_bar_x7",
-        "stock": "fss_stk_torrent",
+        "muzzle": "fss_muz_polarfire",
+        "barrel": "fss_bar_coldforge",
+        "stock": "fss_stk_demo",
         "laser": "fss_las_peq",
-        "underbarrel": "fss_ub_sharkfin",
-        "rear_grip": "fss_grp_xten"
+        "rear_grip": "fss_grp_exf"
       },
-      "why": "Integrated FSS-X7 silence + Torrent Span-9 strafe + XTEN & SZ 1MW PEQ snap with zero BSA penalty."
+      "why": "Season 11 MP FSS Hurricane: Polarfire-S + FTac Coldforge 16\" range paired with Demo Quicksilver snap and EXF Backdraft BSA."
     },
     "BR_250": {
       "verified": true,
       "equipped": {
-        "muzzle": "fss_muz_silentfire",
+        "muzzle": "fss_muz_polarfire",
         "barrel": "fss_bar_coldforge",
         "laser": "fss_las_vlk",
         "underbarrel": "fss_ub_edge47",
         "rear_grip": "fss_grp_phantom"
       },
-      "why": "Extended Coldforge range + Silentfire XG6 velocity with 50-rd base mag for BR 250 HP."
+      "why": "Extended Coldforge range + Polarfire-S velocity with 50-rd base mag for BR 250 HP."
     },
     "BR_300": {
       "verified": true,
       "equipped": {
-        "muzzle": "fss_muz_silentfire",
+        "muzzle": "fss_muz_polarfire",
         "barrel": "fss_bar_coldforge",
         "laser": "fss_las_vlk",
         "underbarrel": "fss_ub_edge47",

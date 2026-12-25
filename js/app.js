@@ -259,6 +259,7 @@ const els = {
 
   armoryModal: document.getElementById('armoryModal'),
   btnCloseArmory: document.getElementById('btnCloseArmory'),
+  btnArmoryVerifiedOnly: document.getElementById('btnArmoryVerifiedOnly'),
   armoryCountTag: document.getElementById('armoryCountTag'),
   armoryClassTabs: document.getElementById('armoryClassTabs'),
   armorySearchInput: document.getElementById('armorySearchInput'),
@@ -1777,6 +1778,10 @@ async function init() {
 
     for (const ov of indexData.weapons || []) {
       state.weaponOverridesIndex[ov.id] = ov;
+    }
+    const verifiedCount = Object.values(state.weaponOverridesIndex).filter((v) => v.verifiedBuild).length;
+    if (els.btnArmoryVerifiedOnly) {
+      els.btnArmoryVerifiedOnly.textContent = `VERIFIED ONLY (${verifiedCount})`;
     }
 
     const shared = parseHashState();

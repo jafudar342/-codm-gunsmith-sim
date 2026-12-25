@@ -50,24 +50,85 @@
   "attachments": {
     "muzzle": [
       {
-        "id": "bal_muz_silent",
-        "name": "Silentfire XG6",
+        "id": "bal_muz_gauge9",
+        "name": "Gauge-9 Mono",
         "visualType": "suppressor_long",
         "pros": [
           "Silenced",
-          "+20% Damage Range"
+          "+24% Damage Range",
+          "+20% Bullet Speed"
         ],
         "cons": [
           "+8% ADS Time"
         ],
         "modifiers": {
-          "rangePct": 20,
+          "rangePct": 24,
+          "bulletSpeedPct": 20,
           "adsTimePct": 8,
+          "silenced": true
+        }
+      },
+      {
+        "id": "bal_muz_vt7",
+        "name": "VT-7 Spiritfire Suppressor",
+        "visualType": "suppressor_long",
+        "pros": [
+          "Silenced",
+          "+22% Damage Range",
+          "-10% Vertical Recoil",
+          "+18% Bullet Speed"
+        ],
+        "cons": [
+          "+10% ADS Time"
+        ],
+        "modifiers": {
+          "rangePct": 22,
+          "verticalRecoilPct": -10,
+          "bulletSpeedPct": 18,
+          "adsTimePct": 10,
+          "silenced": true
+        }
+      },
+      {
+        "id": "bal_muz_silent",
+        "name": "Silentfire XG6",
+        "visualType": "suppressor_short",
+        "pros": [
+          "Silenced",
+          "+18% Damage Range"
+        ],
+        "cons": [
+          "+7% ADS Time"
+        ],
+        "modifiers": {
+          "rangePct": 18,
+          "adsTimePct": 7,
           "silenced": true
         }
       }
     ],
     "barrel": [
+      {
+        "id": "bal_bar_crown",
+        "name": "Crown-H3 Barrel",
+        "visualType": "barrel_long",
+        "pros": [
+          "+30% Damage Range",
+          "+26% Bullet Speed",
+          "-14% Vertical Recoil"
+        ],
+        "cons": [
+          "+12% ADS Time",
+          "-3% Movement Speed"
+        ],
+        "modifiers": {
+          "rangePct": 30,
+          "bulletSpeedPct": 26,
+          "verticalRecoilPct": -14,
+          "adsTimePct": 12,
+          "movementSpeedPct": -3
+        }
+      },
       {
         "id": "bal_bar_prowl",
         "name": "Prowl-IV Barrel",
@@ -92,27 +153,6 @@
         "conflictsWith": [
           "muzzle"
         ]
-      },
-      {
-        "id": "bal_bar_crown",
-        "name": "Crown-H3 Barrel",
-        "visualType": "barrel_long",
-        "pros": [
-          "+30% Damage Range",
-          "+26% Bullet Speed",
-          "-14% Vertical Recoil"
-        ],
-        "cons": [
-          "+14% ADS Time",
-          "-4% Movement Speed"
-        ],
-        "modifiers": {
-          "rangePct": 30,
-          "bulletSpeedPct": 26,
-          "verticalRecoilPct": -14,
-          "adsTimePct": 14,
-          "movementSpeedPct": -4
-        }
       }
     ],
     "optic": [
@@ -152,20 +192,22 @@
         }
       },
       {
-        "id": "bal_stk_ardent",
-        "name": "Ardent Tac Stock",
+        "id": "bal_stk_sandbar",
+        "name": "Sandbar Heavy Stock",
         "visualType": "stock_heavy",
         "pros": [
-          "-14% Vertical Recoil",
-          "-16% Hit Flinch"
+          "-16% Vertical Recoil",
+          "-18% Hit Flinch",
+          "-10% Horizontal Recoil"
         ],
         "cons": [
-          "+7% ADS Time"
+          "+8% ADS Time"
         ],
         "modifiers": {
-          "verticalRecoilPct": -14,
-          "hitFlinchPct": -16,
-          "adsTimePct": 7
+          "verticalRecoilPct": -16,
+          "hitFlinchPct": -18,
+          "horizontalRecoilPct": -10,
+          "adsTimePct": 8
         }
       }
     ],
@@ -203,6 +245,38 @@
     ],
     "underbarrel": [
       {
+        "id": "bal_ub_chewk",
+        "name": "Chewk Angled Grip",
+        "visualType": "grip_angled",
+        "pros": [
+          "-14% Horizontal Recoil",
+          "-12% ADS Spread",
+          "-6% ADS Time"
+        ],
+        "cons": [],
+        "modifiers": {
+          "horizontalRecoilPct": -14,
+          "adsSpreadPct": -12,
+          "adsTimePct": -6
+        }
+      },
+      {
+        "id": "bal_ub_paracord",
+        "name": "Paracord Grip",
+        "visualType": "grip_angled",
+        "pros": [
+          "-12% Horizontal Recoil",
+          "+8% ADS Strafe",
+          "-10% Sprint-to-Fire"
+        ],
+        "cons": [],
+        "modifiers": {
+          "horizontalRecoilPct": -12,
+          "adsMovementSpeedPct": 8,
+          "sprintToFirePct": -10
+        }
+      },
+      {
         "id": "bal_ub_sharkfin",
         "name": "FSS Sharkfin 90",
         "visualType": "grip_angled",
@@ -237,7 +311,7 @@
     "ammunition": [
       {
         "id": "bal_mag_60",
-        "name": "60 Round Mag",
+        "name": "60 Round Reload",
         "visualType": "mag_extended",
         "pros": [
           "60 Round Capacity"
@@ -254,6 +328,23 @@
       }
     ],
     "rear_grip": [
+      {
+        "id": "bal_grp_tidal",
+        "name": "Tidal Tac Grip",
+        "visualType": "grip_tape",
+        "pros": [
+          "-14% ADS Spread",
+          "-10% Vertical Recoil"
+        ],
+        "cons": [
+          "-3% ADS Strafe"
+        ],
+        "modifiers": {
+          "adsSpreadPct": -14,
+          "verticalRecoilPct": -10,
+          "adsMovementSpeedPct": -3
+        }
+      },
       {
         "id": "bal_grp_channel",
         "name": "Channel-M Grip",
@@ -277,35 +368,35 @@
     "MP": {
       "verified": true,
       "equipped": {
-        "barrel": "bal_bar_prowl",
-        "stock": "bal_stk_clarent",
-        "laser": "bal_las_razor",
-        "underbarrel": "bal_ub_sharkfin",
-        "rear_grip": "bal_grp_channel"
+        "muzzle": "bal_muz_gauge9",
+        "barrel": "bal_bar_crown",
+        "underbarrel": "bal_ub_chewk",
+        "ammunition": "bal_mag_60",
+        "rear_grip": "bal_grp_tidal"
       },
-      "why": "Silenced Prowl-IV Barrel + Clarent Light Stock mobility + SL Razorhawk & Sharkfin 90 laser-tight BSA."
+      "why": "Season 11 MP BAL-27: Gauge-9 Mono + Crown-H3 Barrel + Chewk Angled Grip + 60 Round Reload + Tidal Tac Grip."
     },
     "BR_250": {
       "verified": true,
       "equipped": {
-        "barrel": "bal_bar_prowl",
-        "stock": "bal_stk_ardent",
-        "underbarrel": "bal_ub_edge",
+        "muzzle": "bal_muz_vt7",
+        "barrel": "bal_bar_crown",
+        "stock": "bal_stk_sandbar",
         "ammunition": "bal_mag_60",
-        "rear_grip": "bal_grp_channel"
+        "rear_grip": "bal_grp_tidal"
       },
-      "why": "60-round beam with integrated suppression and heavy recoil control for BR."
+      "why": "VT-7 Spiritfire + Crown-H3 + Sandbar Heavy Stock 60-round beam for BR."
     },
     "BR_300": {
       "verified": true,
       "equipped": {
-        "barrel": "bal_bar_prowl",
-        "stock": "bal_stk_ardent",
-        "underbarrel": "bal_ub_edge",
+        "muzzle": "bal_muz_vt7",
+        "barrel": "bal_bar_crown",
+        "stock": "bal_stk_sandbar",
         "ammunition": "bal_mag_60",
-        "rear_grip": "bal_grp_channel"
+        "rear_grip": "bal_grp_tidal"
       },
-      "why": "60-round Kinetic Overcharger melter with minimal recoil and tight BSA."
+      "why": "Zero-recoil 60-round Kinetic Overcharger laser beam."
     }
   },
   "modelUrl": "./assets/models/archetypes/bullpup.glb",

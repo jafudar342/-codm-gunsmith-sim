@@ -257,25 +257,27 @@ def build_verified_15():
             "hitboxMultipliers": {"head": 1.4, "upperChest": 1.1, "lowerChest": 1.0, "arms": 1.0, "legs": 0.9},
             "attachments": {
                 "muzzle": [
+                    att("fss_muz_polarfire", "Polarfire-S", "suppressor_long", ["Silenced", "+24% Damage Range", "+22% Bullet Speed", "-10% Horizontal Recoil"], ["+8% ADS Time"], {"rangePct": 24, "bulletSpeedPct": 22, "horizontalRecoilPct": -10, "adsTimePct": 8, "silenced": True}),
                     att("fss_muz_silentfire", "Silentfire XG6", "suppressor_long", ["Silenced", "+20% Damage Range", "+15% Bullet Speed"], ["+8% ADS Time"], {"rangePct": 20, "bulletSpeedPct": 15, "adsTimePct": 8, "silenced": True}),
                     att("fss_muz_xten", "XTEN Ported 290", "muzzle_brake", ["-16% Vertical Recoil", "-8% Horizontal Recoil"], ["+6% ADS Time"], {"verticalRecoilPct": -16, "horizontalRecoilPct": -8, "adsTimePct": 6})
                 ],
                 "barrel": [
                     att("fss_bar_x7", "FSS-X7 Barrel", "barrel_silenced", ["Integrated Suppressor", "+18% Damage Range", "-10% Vertical Recoil", "+15% Bullet Speed"], ["+6% ADS Time", "Locks Muzzle Slot"], {"rangePct": 18, "verticalRecoilPct": -10, "bulletSpeedPct": 15, "adsTimePct": 6, "silenced": True}, conflicts=["muzzle"]),
-                    att("fss_bar_coldforge", "FTac Coldforge 16\"", "barrel_long", ["+30% Damage Range", "+25% Bullet Speed", "-12% Vertical Recoil"], ["+12% ADS Time", "-3% Movement Speed"], {"rangePct": 30, "bulletSpeedPct": 25, "verticalRecoilPct": -12, "adsTimePct": 12, "movementSpeedPct": -3})
+                    att("fss_bar_coldforge", "FTac Coldforge 16\" Barrel", "barrel_long", ["+30% Damage Range", "+25% Bullet Speed", "-12% Vertical Recoil"], ["+12% ADS Time", "-3% Movement Speed"], {"rangePct": 30, "bulletSpeedPct": 25, "verticalRecoilPct": -12, "adsTimePct": 12, "movementSpeedPct": -3})
                 ],
                 "optic": [
                     att("fss_opt_cronen", "Cronen Mini Pro", "optic_reddot", ["Clean 1x Reflex Sight"], ["+2% ADS Time"], {"adsTimePct": 2})
                 ],
                 "stock": [
-                    att("fss_stk_torrent", "Torrent Span-9", "stock_skeleton", ["-10% ADS Time", "+12% ADS Strafe", "-8% Sprint-to-Fire"], ["+8% Vertical Recoil"], {"adsTimePct": -10, "adsMovementSpeedPct": 12, "sprintToFirePct": -8, "verticalRecoilPct": 8}),
-                    att("fss_stk_demo", "Demo Quicksilver Collapsed", "stock_none", ["-14% ADS Time", "+5% Movement Speed"], ["+14% Vertical Recoil", "+12% Hit Flinch"], {"adsTimePct": -14, "movementSpeedPct": 5, "verticalRecoilPct": 14, "hitFlinchPct": 12})
+                    att("fss_stk_demo", "Demo Quicksilver Stock", "stock_none", ["-14% ADS Time", "+5% Movement Speed", "+12% ADS Strafe"], ["+14% Vertical Recoil", "+12% Hit Flinch"], {"adsTimePct": -14, "movementSpeedPct": 5, "adsMovementSpeedPct": 12, "verticalRecoilPct": 14, "hitFlinchPct": 12}),
+                    att("fss_stk_torrent", "Torrent Span-9", "stock_skeleton", ["-10% ADS Time", "+12% ADS Strafe", "-8% Sprint-to-Fire"], ["+8% Vertical Recoil"], {"adsTimePct": -10, "adsMovementSpeedPct": 12, "sprintToFirePct": -8, "verticalRecoilPct": 8})
                 ],
                 "perk": [
                     att("fss_prk_sleight", "Sleight of Hand", "none", ["-18% Reload Time"], [], {"reloadTimePct": -18})
                 ],
                 "laser": [
                     att("fss_las_peq", "SZ 1MW PEQ", "laser_green", ["-9% ADS Time", "-12% ADS Spread"], ["Visible ADS Laser"], {"adsTimePct": -9, "adsSpreadPct": -12}),
+                    att("fss_las_schlager", "Schlager PEQ Box IV", "laser_cyan", ["-10% ADS Time", "-14% ADS Spread"], ["Visible ADS Laser"], {"adsTimePct": -10, "adsSpreadPct": -14}),
                     att("fss_las_vlk", "VLK LZR 7mW", "laser_red", ["-16% Sprint-to-Fire", "-20% Hipfire Spread"], ["Visible Laser"], {"sprintToFirePct": -16, "hipfireSpreadPct": -20})
                 ],
                 "underbarrel": [
@@ -286,14 +288,15 @@ def build_verified_15():
                     att("fss_mag_fast", "50 Round Fast Reload", "mag_standard", ["-16% Reload Time"], [], {"magSizeSet": 50, "reloadTimePct": -16})
                 ],
                 "rear_grip": [
+                    att("fss_grp_exf", "EXF Backdraft Grip", "grip_tape", ["-14% ADS Spread", "-10% Hit Flinch"], ["-3% ADS Strafe"], {"adsSpreadPct": -14, "hitFlinchPct": -10, "adsMovementSpeedPct": -3}),
                     att("fss_grp_xten", "XTEN Grip", "grip_tape", ["-8% ADS Time", "-14% Sprint-to-Fire"], ["+6% Vertical Recoil"], {"adsTimePct": -8, "sprintToFirePct": -14, "verticalRecoilPct": 6}),
                     att("fss_grp_phantom", "Phantom Grip", "grip_tape", ["-12% ADS Spread", "-8% Horizontal Recoil"], ["-4% ADS Strafe"], {"adsSpreadPct": -12, "horizontalRecoilPct": -8, "adsMovementSpeedPct": -4})
                 ]
             },
             "perfectBuilds": {
-                "MP": {"verified": True, "equipped": {"barrel": "fss_bar_x7", "stock": "fss_stk_torrent", "laser": "fss_las_peq", "underbarrel": "fss_ub_sharkfin", "rear_grip": "fss_grp_xten"}, "why": "Integrated FSS-X7 silence + Torrent Span-9 strafe + XTEN & SZ 1MW PEQ snap with zero BSA penalty."},
-                "BR_250": {"verified": True, "equipped": {"muzzle": "fss_muz_silentfire", "barrel": "fss_bar_coldforge", "laser": "fss_las_vlk", "underbarrel": "fss_ub_edge47", "rear_grip": "fss_grp_phantom"}, "why": "Extended Coldforge range + Silentfire XG6 velocity with 50-rd base mag for BR 250 HP."},
-                "BR_300": {"verified": True, "equipped": {"muzzle": "fss_muz_silentfire", "barrel": "fss_bar_coldforge", "laser": "fss_las_vlk", "underbarrel": "fss_ub_edge47", "rear_grip": "fss_grp_phantom"}, "why": "Max range, recoil stability, and 50-rd mag capacity for 300 HP Kinetic duels."}
+                "MP": {"verified": True, "equipped": {"muzzle": "fss_muz_polarfire", "barrel": "fss_bar_coldforge", "stock": "fss_stk_demo", "laser": "fss_las_peq", "rear_grip": "fss_grp_exf"}, "why": "Season 11 MP FSS Hurricane: Polarfire-S + FTac Coldforge 16\" range paired with Demo Quicksilver snap and EXF Backdraft BSA."},
+                "BR_250": {"verified": True, "equipped": {"muzzle": "fss_muz_polarfire", "barrel": "fss_bar_coldforge", "laser": "fss_las_vlk", "underbarrel": "fss_ub_edge47", "rear_grip": "fss_grp_phantom"}, "why": "Extended Coldforge range + Polarfire-S velocity with 50-rd base mag for BR 250 HP."},
+                "BR_300": {"verified": True, "equipped": {"muzzle": "fss_muz_polarfire", "barrel": "fss_bar_coldforge", "laser": "fss_las_vlk", "underbarrel": "fss_ub_edge47", "rear_grip": "fss_grp_phantom"}, "why": "Max range, recoil stability, and 50-rd mag capacity for 300 HP Kinetic duels."}
             }
         },
         # 2. BAL-27 (MWIII ecosystem)
@@ -307,18 +310,20 @@ def build_verified_15():
             "hitboxMultipliers": {"head": 1.45, "upperChest": 1.1, "lowerChest": 1.0, "arms": 1.0, "legs": 0.9},
             "attachments": {
                 "muzzle": [
-                    att("bal_muz_silent", "Silentfire XG6", "suppressor_long", ["Silenced", "+20% Damage Range"], ["+8% ADS Time"], {"rangePct": 20, "adsTimePct": 8, "silenced": True})
+                    att("bal_muz_gauge9", "Gauge-9 Mono", "suppressor_long", ["Silenced", "+24% Damage Range", "+20% Bullet Speed"], ["+8% ADS Time"], {"rangePct": 24, "bulletSpeedPct": 20, "adsTimePct": 8, "silenced": True}),
+                    att("bal_muz_vt7", "VT-7 Spiritfire Suppressor", "suppressor_long", ["Silenced", "+22% Damage Range", "-10% Vertical Recoil", "+18% Bullet Speed"], ["+10% ADS Time"], {"rangePct": 22, "verticalRecoilPct": -10, "bulletSpeedPct": 18, "adsTimePct": 10, "silenced": True}),
+                    att("bal_muz_silent", "Silentfire XG6", "suppressor_short", ["Silenced", "+18% Damage Range"], ["+7% ADS Time"], {"rangePct": 18, "adsTimePct": 7, "silenced": True})
                 ],
                 "barrel": [
-                    att("bal_bar_prowl", "Prowl-IV Barrel", "barrel_silenced", ["Integrated Suppressor", "+22% Damage Range", "+20% Bullet Speed", "-10% Vertical Recoil"], ["+8% ADS Time", "Locks Muzzle Slot"], {"rangePct": 22, "bulletSpeedPct": 20, "verticalRecoilPct": -10, "adsTimePct": 8, "silenced": True}, conflicts=["muzzle"]),
-                    att("bal_bar_crown", "Crown-H3 Barrel", "barrel_long", ["+30% Damage Range", "+26% Bullet Speed", "-14% Vertical Recoil"], ["+14% ADS Time", "-4% Movement Speed"], {"rangePct": 30, "bulletSpeedPct": 26, "verticalRecoilPct": -14, "adsTimePct": 14, "movementSpeedPct": -4})
+                    att("bal_bar_crown", "Crown-H3 Barrel", "barrel_long", ["+30% Damage Range", "+26% Bullet Speed", "-14% Vertical Recoil"], ["+12% ADS Time", "-3% Movement Speed"], {"rangePct": 30, "bulletSpeedPct": 26, "verticalRecoilPct": -14, "adsTimePct": 12, "movementSpeedPct": -3}),
+                    att("bal_bar_prowl", "Prowl-IV Barrel", "barrel_silenced", ["Integrated Suppressor", "+22% Damage Range", "+20% Bullet Speed", "-10% Vertical Recoil"], ["+8% ADS Time", "Locks Muzzle Slot"], {"rangePct": 22, "bulletSpeedPct": 20, "verticalRecoilPct": -10, "adsTimePct": 8, "silenced": True}, conflicts=["muzzle"])
                 ],
                 "optic": [
                     att("bal_opt_cronen", "Cronen Mini Pro", "optic_reddot", ["Clean 1x Sight"], ["+2% ADS Time"], {"adsTimePct": 2})
                 ],
                 "stock": [
                     att("bal_stk_clarent", "Clarent Light Stock", "stock_skeleton", ["-12% ADS Time", "+14% ADS Strafe", "+4% Movement Speed"], ["+10% Vertical Recoil"], {"adsTimePct": -12, "adsMovementSpeedPct": 14, "movementSpeedPct": 4, "verticalRecoilPct": 10}),
-                    att("bal_stk_ardent", "Ardent Tac Stock", "stock_heavy", ["-14% Vertical Recoil", "-16% Hit Flinch"], ["+7% ADS Time"], {"verticalRecoilPct": -14, "hitFlinchPct": -16, "adsTimePct": 7})
+                    att("bal_stk_sandbar", "Sandbar Heavy Stock", "stock_heavy", ["-16% Vertical Recoil", "-18% Hit Flinch", "-10% Horizontal Recoil"], ["+8% ADS Time"], {"verticalRecoilPct": -16, "hitFlinchPct": -18, "horizontalRecoilPct": -10, "adsTimePct": 8})
                 ],
                 "perk": [
                     att("bal_prk_sleight", "Sleight of Hand", "none", ["-18% Reload Time"], [], {"reloadTimePct": -18})
@@ -327,20 +332,23 @@ def build_verified_15():
                     att("bal_las_razor", "SL Razorhawk Laser Light", "laser_green", ["-10% ADS Time", "-12% ADS Spread"], ["Visible ADS Laser"], {"adsTimePct": -10, "adsSpreadPct": -12})
                 ],
                 "underbarrel": [
+                    att("bal_ub_chewk", "Chewk Angled Grip", "grip_angled", ["-14% Horizontal Recoil", "-12% ADS Spread", "-6% ADS Time"], [], {"horizontalRecoilPct": -14, "adsSpreadPct": -12, "adsTimePct": -6}),
+                    att("bal_ub_paracord", "Paracord Grip", "grip_angled", ["-12% Horizontal Recoil", "+8% ADS Strafe", "-10% Sprint-to-Fire"], [], {"horizontalRecoilPct": -12, "adsMovementSpeedPct": 8, "sprintToFirePct": -10}),
                     att("bal_ub_sharkfin", "FSS Sharkfin 90", "grip_angled", ["-14% ADS Spread", "-10% Hit Flinch"], [], {"adsSpreadPct": -14, "hitFlinchPct": -10}),
                     att("bal_ub_edge", "Edge-47 Grip", "grip_vertical", ["-15% Vertical Recoil", "-12% Horizontal Recoil"], ["+7% ADS Time"], {"verticalRecoilPct": -15, "horizontalRecoilPct": -12, "adsTimePct": 7})
                 ],
                 "ammunition": [
-                    att("bal_mag_60", "60 Round Mag", "mag_extended", ["60 Round Capacity"], ["+7% ADS Time", "+10% Reload Time"], {"magSizeSet": 60, "adsTimePct": 7, "reloadTimePct": 10})
+                    att("bal_mag_60", "60 Round Reload", "mag_extended", ["60 Round Capacity"], ["+7% ADS Time", "+10% Reload Time"], {"magSizeSet": 60, "adsTimePct": 7, "reloadTimePct": 10})
                 ],
                 "rear_grip": [
+                    att("bal_grp_tidal", "Tidal Tac Grip", "grip_tape", ["-14% ADS Spread", "-10% Vertical Recoil"], ["-3% ADS Strafe"], {"adsSpreadPct": -14, "verticalRecoilPct": -10, "adsMovementSpeedPct": -3}),
                     att("bal_grp_channel", "Channel-M Grip", "grip_tape", ["-12% ADS Spread", "-8% Vertical Recoil"], ["-3% ADS Strafe"], {"adsSpreadPct": -12, "verticalRecoilPct": -8, "adsMovementSpeedPct": -3})
                 ]
             },
             "perfectBuilds": {
-                "MP": {"verified": True, "equipped": {"barrel": "bal_bar_prowl", "stock": "bal_stk_clarent", "laser": "bal_las_razor", "underbarrel": "bal_ub_sharkfin", "rear_grip": "bal_grp_channel"}, "why": "Silenced Prowl-IV Barrel + Clarent Light Stock mobility + SL Razorhawk & Sharkfin 90 laser-tight BSA."},
-                "BR_250": {"verified": True, "equipped": {"barrel": "bal_bar_prowl", "stock": "bal_stk_ardent", "underbarrel": "bal_ub_edge", "ammunition": "bal_mag_60", "rear_grip": "bal_grp_channel"}, "why": "60-round beam with integrated suppression and heavy recoil control for BR."},
-                "BR_300": {"verified": True, "equipped": {"barrel": "bal_bar_prowl", "stock": "bal_stk_ardent", "underbarrel": "bal_ub_edge", "ammunition": "bal_mag_60", "rear_grip": "bal_grp_channel"}, "why": "60-round Kinetic Overcharger melter with minimal recoil and tight BSA."}
+                "MP": {"verified": True, "equipped": {"muzzle": "bal_muz_gauge9", "barrel": "bal_bar_crown", "underbarrel": "bal_ub_chewk", "ammunition": "bal_mag_60", "rear_grip": "bal_grp_tidal"}, "why": "Season 11 MP BAL-27: Gauge-9 Mono + Crown-H3 Barrel + Chewk Angled Grip + 60 Round Reload + Tidal Tac Grip."},
+                "BR_250": {"verified": True, "equipped": {"muzzle": "bal_muz_vt7", "barrel": "bal_bar_crown", "stock": "bal_stk_sandbar", "ammunition": "bal_mag_60", "rear_grip": "bal_grp_tidal"}, "why": "VT-7 Spiritfire + Crown-H3 + Sandbar Heavy Stock 60-round beam for BR."},
+                "BR_300": {"verified": True, "equipped": {"muzzle": "bal_muz_vt7", "barrel": "bal_bar_crown", "stock": "bal_stk_sandbar", "ammunition": "bal_mag_60", "rear_grip": "bal_grp_tidal"}, "why": "Zero-recoil 60-round Kinetic Overcharger laser beam."}
             }
         },
         # 3. Switchblade X9 (classic_codm)
@@ -642,9 +650,15 @@ def build_verified_15():
             "hitboxMultipliers": {"head": 1.45, "upperChest": 1.15, "lowerChest": 1.0, "arms": 1.0, "legs": 0.9},
             "attachments": {
                 "muzzle": [att("uss_muz_mono", "Monolithic Suppressor", "suppressor_long", ["Silenced", "+25% Damage Range"], ["+8% ADS Time"], {"rangePct": 25, "adsTimePct": 8, "silenced": True})],
-                "barrel": [att("uss_bar_carbine", "FSS Carbine Pro", "barrel_long", ["+32% Damage Range", "+28% Bullet Speed", "-12% Vertical Recoil", "-10% ADS Spread"], ["+10% ADS Time", "-3% Movement Speed"], {"rangePct": 32, "bulletSpeedPct": 28, "verticalRecoilPct": -12, "adsSpreadPct": -10, "adsTimePct": 10, "movementSpeedPct": -3})],
+                "barrel": [
+                    att("uss_bar_carbine", "FSS Carbine Pro", "barrel_long", ["+32% Damage Range", "+28% Bullet Speed", "-12% Vertical Recoil", "-10% ADS Spread"], ["+10% ADS Time", "-3% Movement Speed"], {"rangePct": 32, "bulletSpeedPct": 28, "verticalRecoilPct": -12, "adsSpreadPct": -10, "adsTimePct": 10, "movementSpeedPct": -3}),
+                    att("uss_bar_firstresp", "First Responder", "barrel_short", ["+18% Damage Range", "-6% ADS Time", "+3% Movement Speed"], ["+6% Vertical Recoil"], {"rangePct": 18, "adsTimePct": -6, "movementSpeedPct": 3, "verticalRecoilPct": 6})
+                ],
                 "optic": [att("uss_opt_reddot", "Classic Red Dot Sight", "optic_reddot", ["Clean 1x Sight"], ["+2% ADS Time"], {"adsTimePct": 2})],
-                "stock": [att("uss_stk_ultra", "Ultralight Hollow", "stock_skeleton", ["-12% ADS Time", "+14% ADS Strafe", "+4% Movement Speed"], ["+10% Hit Flinch"], {"adsTimePct": -12, "adsMovementSpeedPct": 14, "movementSpeedPct": 4, "hitFlinchPct": 10})],
+                "stock": [
+                    att("uss_stk_none", "No Stock", "stock_none", ["-14% ADS Time", "+5% Movement Speed", "+14% ADS Strafe"], ["+14% Vertical Recoil", "+12% Hit Flinch"], {"adsTimePct": -14, "movementSpeedPct": 5, "adsMovementSpeedPct": 14, "verticalRecoilPct": 14, "hitFlinchPct": 12}),
+                    att("uss_stk_ultra", "Ultralight Hollow", "stock_skeleton", ["-12% ADS Time", "+14% ADS Strafe", "+4% Movement Speed"], ["+10% Hit Flinch"], {"adsTimePct": -12, "adsMovementSpeedPct": 14, "movementSpeedPct": 4, "hitFlinchPct": 10})
+                ],
                 "perk": [att("uss_prk_sleight", "Sleight of Hand", "none", ["-18% Reload Time"], [], {"reloadTimePct": -18})],
                 "laser": [att("uss_las_owc", "OWC Laser - Tactical", "laser_green", ["-8% ADS Time", "-12% ADS Spread"], ["Visible ADS Laser"], {"adsTimePct": -8, "adsSpreadPct": -12})],
                 "underbarrel": [att("uss_ub_merc", "Merc Foregrip", "grip_vertical", ["-18% Hipfire Spread", "-12% Vertical Recoil"], ["+6% ADS Time"], {"hipfireSpreadPct": -18, "verticalRecoilPct": -12, "adsTimePct": 6})],
@@ -654,7 +668,7 @@ def build_verified_15():
                 "rear_grip": [att("uss_grp_gran", "Granulated Grip Tape", "grip_tape", ["-14% ADS Spread"], ["-4% ADS Strafe"], {"adsSpreadPct": -14, "adsMovementSpeedPct": -4})]
             },
             "perfectBuilds": {
-                "MP": {"verified": True, "equipped": {"muzzle": "uss_muz_mono", "barrel": "uss_bar_carbine", "stock": "uss_stk_ultra", "ammunition": "uss_mag_41ae", "rear_grip": "uss_grp_gran"}, "why": "Dominant Season 11 USS 9: .41 AE 32-Round 3-tap range + FSS Carbine Pro + Ultralight Hollow strafe."},
+                "MP": {"verified": True, "equipped": {"muzzle": "uss_muz_mono", "barrel": "uss_bar_carbine", "stock": "uss_stk_none", "ammunition": "uss_mag_41ae", "rear_grip": "uss_grp_gran"}, "why": "Dominant Season 11 USS 9: Monolithic + FSS Carbine Pro + No Stock mobility + .41 AE 32-Round 3-tap range."},
                 "BR_250": {"verified": True, "equipped": {"muzzle": "uss_muz_mono", "barrel": "uss_bar_carbine", "underbarrel": "uss_ub_merc", "ammunition": "uss_mag_41ae", "rear_grip": "uss_grp_gran"}, "why": "AR-like mid-range .41 AE lethality with Merc hipfire backup for BR."},
                 "BR_300": {"verified": True, "equipped": {"muzzle": "uss_muz_mono", "barrel": "uss_bar_carbine", "underbarrel": "uss_ub_merc", "ammunition": "uss_mag_41ae", "rear_grip": "uss_grp_gran"}, "why": "Top BR hybrid SMG shredding 300 HP Kinetic targets from 0–40m."}
             }
@@ -805,6 +819,292 @@ def build_verified_15():
                 "MP": {"verified": True, "equipped": {"muzzle": "mg42_muz_booster", "barrel": "mg42_bar_vdd682", "stock": "mg42_stk_krausnick", "ammunition": "mg42_mag_arisaka", "rear_grip": "mg42_grp_stip"}, "why": "S-Tier MG42: Recoil Booster + VDD 682mm 31M + 6.5 Arisaka 125-rd zero-recoil laser + Krausnick S91MG agility."},
                 "BR_250": {"verified": True, "equipped": {"muzzle": "mg42_muz_maxim", "barrel": "mg42_bar_vdd682", "stock": "mg42_stk_vdd64m", "ammunition": "mg42_mag_arisaka", "rear_grip": "mg42_grp_stip"}, "why": "Suppressed 125-round zero-recoil laser beam for BR squad wipes."},
                 "BR_300": {"verified": True, "equipped": {"muzzle": "mg42_muz_maxim", "barrel": "mg42_bar_vdd682", "stock": "mg42_stk_vdd64m", "ammunition": "mg42_mag_arisaka", "rear_grip": "mg42_grp_stip"}, "why": "Maximum stability and 125-round Arisaka Drum DPS for 300 HP Kinetic Overcharger."}
+            }
+        },
+        # 16. Lachmann-556 (MWII ecosystem, S-Tier MP & BR)
+        {
+            "id": "lachmann556", "name": "Lachmann-556", "class": "Assault Rifle", "archetype": "AR", "ecosystem": "mw2_mw3",
+            "fireMode": "full-auto", "mpTier": "S", "brTier": "S", "verified": False, "verifiedBuild": True,
+            "attachmentsSource": "verified", "patchVersion": "Season 11 (Dec 2026) — Verified Attachments & Builds (Estimated Stats)",
+            "modelKey": "m13",
+            "baseStats": {"rpm": 725, "adsTimeMs": 255, "sprintToFireMs": 142, "reloadTimeMs": 2100, "magSize": 30, "movementSpeedMs": 6.42, "adsMovementSpeedMs": 3.32, "bulletSpeedMs": 690, "adsSpreadScore": 0.37, "hipfireSpreadScore": 2.75, "verticalRecoil": 0.92, "horizontalRecoil": 0.80, "hitFlinch": 0.78},
+            "damageRanges": [{"maxMeters": 22, "damage": 28}, {"maxMeters": 38, "damage": 24}, {"maxMeters": 999, "damage": 20}],
+            "hitboxMultipliers": {"head": 1.48, "upperChest": 1.15, "lowerChest": 1.0, "arms": 1.0, "legs": 0.9},
+            "attachments": {
+                "muzzle": [
+                    att("l556_muz_polarfire", "Polarfire-S", "suppressor_long", ["Silenced", "-12% Horizontal Recoil", "+30% Damage Range", "+30% Bullet Speed"], ["+9% ADS Time"], {"horizontalRecoilPct": -12, "rangePct": 30, "bulletSpeedPct": 30, "adsTimePct": 9, "silenced": True})
+                ],
+                "barrel": [
+                    att("l556_bar_nova", "Lachmann Nova Barrel", "barrel_long", ["-16% Horizontal Recoil", "-12% Vertical Recoil", "+20% Bullet Speed", "+25% Damage Range"], ["+10% ADS Time", "-3% Movement Speed"], {"horizontalRecoilPct": -16, "verticalRecoilPct": -12, "bulletSpeedPct": 20, "rangePct": 25, "adsTimePct": 10, "movementSpeedPct": -3}),
+                    att("l556_bar_rapp", "15.9\" Lachmann RAPP Barrel", "barrel_long", ["+32% Damage Range", "+30% Bullet Speed", "-14% Vertical Recoil", "-12% ADS Spread"], ["+14% ADS Time", "-4% Movement Speed"], {"rangePct": 32, "bulletSpeedPct": 30, "verticalRecoilPct": -14, "adsSpreadPct": -12, "adsTimePct": 14, "movementSpeedPct": -4}),
+                    att("l556_bar_lach12", "Lach-12 Barrel", "barrel_short", ["-12% ADS Time", "+4% Movement Speed"], ["-14% Damage Range", "+10% Vertical Recoil"], {"adsTimePct": -12, "movementSpeedPct": 4, "rangePct": -14, "verticalRecoilPct": 10})
+                ],
+                "optic": [
+                    att("l556_opt_reddot", "Classic Red Dot Sight", "optic_reddot", ["Clean 1x Sight"], ["+2% ADS Time"], {"adsTimePct": 2}),
+                    att("l556_opt_holo", "Holographic Sight 1", "optic_holo", ["1.5x Sight", "-4% ADS Spread"], ["+4% ADS Time"], {"adsSpreadPct": -4, "adsTimePct": 4})
+                ],
+                "stock": [
+                    att("l556_stk_ftmobile", "FT Mobile Stock", "stock_skeleton", ["-10% ADS Time", "+3% Movement Speed", "+12% ADS Strafe"], ["+8% Hit Flinch"], {"adsTimePct": -10, "movementSpeedPct": 3, "adsMovementSpeedPct": 12, "hitFlinchPct": 8}),
+                    att("l556_stk_g79", "LM-S Factory G79 Stock", "stock_heavy", ["-14% Vertical Recoil", "-16% Hit Flinch"], ["+7% ADS Time"], {"verticalRecoilPct": -14, "hitFlinchPct": -16, "adsTimePct": 7})
+                ],
+                "perk": [
+                    att("l556_prk_sleight", "Sleight of Hand", "none", ["-18% Reload Time"], [], {"reloadTimePct": -18}),
+                    att("l556_prk_fmj", "FMJ", "none", ["Wallbang Penetration", "+6% Bullet Speed"], [], {"bulletSpeedPct": 6})
+                ],
+                "laser": [
+                    att("l556_las_corio", "Corio LAZ-44 V3", "laser_green", ["-9% ADS Time", "-14% ADS Spread"], ["Visible ADS Laser"], {"adsTimePct": -9, "adsSpreadPct": -14}),
+                    att("l556_las_peq", "SZ 1MW PEQ", "laser_cyan", ["-8% ADS Time", "-10% ADS Spread"], ["Visible ADS Laser"], {"adsTimePct": -8, "adsSpreadPct": -10})
+                ],
+                "underbarrel": [
+                    att("l556_ub_ripper", "FTAC Ripper", "grip_vertical", ["-6% ADS Spread", "-4% Hipfire Spread", "-8% Vertical Recoil"], ["+4% ADS Time"], {"adsSpreadPct": -6, "hipfireSpreadPct": -4, "verticalRecoilPct": -8, "adsTimePct": 4}),
+                    att("l556_ub_bruen", "Bruen Warrior Grip", "grip_vertical", ["-14% Hipfire Spread", "-12% Vertical Recoil", "-10% Horizontal Recoil"], ["+6% ADS Time"], {"hipfireSpreadPct": -14, "verticalRecoilPct": -12, "horizontalRecoilPct": -10, "adsTimePct": 6}),
+                    att("l556_ub_bipod", "Cornerstone Bipod", "grip_bipod", ["-18% Vertical Recoil", "-14% Hit Flinch"], ["+6% ADS Time"], {"verticalRecoilPct": -18, "hitFlinchPct": -14, "adsTimePct": 6})
+                ],
+                "ammunition": [
+                    att("l556_mag_40", "40 Round Mag", "mag_extended", ["40 Round Capacity"], ["+4% ADS Time", "+6% Reload Time"], {"magSizeSet": 40, "adsTimePct": 4, "reloadTimePct": 6}),
+                    att("l556_mag_60", "60 Round Reload", "mag_drum", ["60 Round Capacity"], ["+8% ADS Time", "+12% Reload Time", "-3% Movement Speed"], {"magSizeSet": 60, "adsTimePct": 8, "reloadTimePct": 12, "movementSpeedPct": -3})
+                ],
+                "rear_grip": [
+                    att("l556_grp_szero", "S-Grip Zero", "grip_tape", ["-10% ADS Spread", "-30% Hit Flinch"], ["-3% ADS Strafe"], {"adsSpreadPct": -10, "hitFlinchPct": -30, "adsMovementSpeedPct": -3})
+                ]
+            },
+            "perfectBuilds": {
+                "MP": {"verified": True, "equipped": {"muzzle": "l556_muz_polarfire", "barrel": "l556_bar_nova", "stock": "l556_stk_ftmobile", "underbarrel": "l556_ub_ripper", "rear_grip": "l556_grp_szero"}, "why": "S-Tier Lachmann-556: Polarfire-S + Lachmann Nova zero horizontal recoil + FT Mobile Stock + S-Grip Zero -30% flinch."},
+                "BR_250": {"verified": True, "equipped": {"muzzle": "l556_muz_polarfire", "barrel": "l556_bar_rapp", "optic": "l556_opt_reddot", "laser": "l556_las_corio", "ammunition": "l556_mag_60"}, "why": "60-round 15.9\" RAPP beam with +60% bullet velocity and Corio LAZ-44 BSA for BR."},
+                "BR_300": {"verified": True, "equipped": {"muzzle": "l556_muz_polarfire", "barrel": "l556_bar_rapp", "optic": "l556_opt_reddot", "laser": "l556_las_corio", "ammunition": "l556_mag_60"}, "why": "Long-range 60-round Kinetic Overcharger laser beam with maximum bullet velocity."}
+            }
+        },
+        # 17. ISO Hemlock (MWII ecosystem, S-Tier MP/BR)
+        {
+            "id": "isohemlock", "name": "ISO Hemlock", "class": "Assault Rifle", "archetype": "AR", "ecosystem": "mw2_mw3",
+            "fireMode": "full-auto", "mpTier": "S", "brTier": "S", "verified": False, "verifiedBuild": True,
+            "attachmentsSource": "verified", "patchVersion": "Season 11 (Dec 2026) — Verified Attachments & Builds (Estimated Stats)",
+            "modelKey": "m13",
+            "baseStats": {"rpm": 625, "adsTimeMs": 262, "sprintToFireMs": 146, "reloadTimeMs": 2150, "magSize": 30, "movementSpeedMs": 6.38, "adsMovementSpeedMs": 3.25, "bulletSpeedMs": 710, "adsSpreadScore": 0.35, "hipfireSpreadScore": 2.80, "verticalRecoil": 0.88, "horizontalRecoil": 0.76, "hitFlinch": 0.76},
+            "damageRanges": [{"maxMeters": 24, "damage": 30}, {"maxMeters": 42, "damage": 26}, {"maxMeters": 999, "damage": 22}],
+            "hitboxMultipliers": {"head": 1.48, "upperChest": 1.15, "lowerChest": 1.0, "arms": 1.0, "legs": 0.9},
+            "attachments": {
+                "muzzle": [
+                    att("ih_muz_polarfire", "Polarfire-S", "suppressor_long", ["Silenced", "+28% Damage Range", "+26% Bullet Speed", "-10% Horizontal Recoil"], ["+8% ADS Time"], {"rangePct": 28, "bulletSpeedPct": 26, "horizontalRecoilPct": -10, "adsTimePct": 8, "silenced": True}),
+                    att("ih_muz_husher", "Husher-65 Silencer", "suppressor_long", ["Silenced", "+22% Damage Range", "-12% Vertical Recoil"], ["+7% ADS Time"], {"rangePct": 22, "verticalRecoilPct": -12, "adsTimePct": 7, "silenced": True})
+                ],
+                "barrel": [
+                    att("ih_bar_fielder", "Fielder-T50", "barrel_long", ["+30% Damage Range", "+28% Bullet Speed", "-14% Vertical Recoil", "-12% ADS Spread"], ["+12% ADS Time", "-3% Movement Speed"], {"rangePct": 30, "bulletSpeedPct": 28, "verticalRecoilPct": -14, "adsSpreadPct": -12, "adsTimePct": 12, "movementSpeedPct": -3}),
+                    att("ih_bar_lr3056", "LR-30/56", "barrel_long", ["+34% Damage Range", "+32% Bullet Speed", "-16% Horizontal Recoil"], ["+14% ADS Time", "-4% Movement Speed"], {"rangePct": 34, "bulletSpeedPct": 32, "horizontalRecoilPct": -16, "adsTimePct": 14, "movementSpeedPct": -4}),
+                    att("ih_bar_rcq7", "RCQ-7", "barrel_short", ["-12% ADS Time", "+4% Movement Speed"], ["-14% Damage Range", "+10% Vertical Recoil"], {"adsTimePct": -12, "movementSpeedPct": 4, "rangePct": -14, "verticalRecoilPct": 10})
+                ],
+                "optic": [att("ih_opt_reddot", "Classic Red Dot Sight", "optic_reddot", ["Clean 1x Sight"], ["+2% ADS Time"], {"adsTimePct": 2})],
+                "stock": [att("ih_stk_stockless", "ISO Stockless MOD", "stock_none", ["-14% ADS Time", "+5% Movement Speed", "+14% ADS Strafe"], ["+12% Vertical Recoil", "+12% Hit Flinch"], {"adsTimePct": -14, "movementSpeedPct": 5, "adsMovementSpeedPct": 14, "verticalRecoilPct": 12, "hitFlinchPct": 12})],
+                "perk": [att("ih_prk_sleight", "Sleight of Hand", "none", ["-18% Reload Time"], [], {"reloadTimePct": -18})],
+                "laser": [att("ih_las_corio", "Corio LAZ-44 V3", "laser_green", ["-10% ADS Time", "-14% ADS Spread"], ["Visible ADS Laser"], {"adsTimePct": -10, "adsSpreadPct": -14})],
+                "underbarrel": [att("ih_ub_sharkfin", "FSS Sharkfin 90", "grip_angled", ["-14% ADS Spread", "-12% Hit Flinch"], [], {"adsSpreadPct": -14, "hitFlinchPct": -12})],
+                "ammunition": [att("ih_mag_45", "45 Round Mags", "mag_extended", ["45 Round Capacity"], ["+5% ADS Time", "+8% Reload Time"], {"magSizeSet": 45, "adsTimePct": 5, "reloadTimePct": 8})],
+                "rear_grip": [att("ih_grp_phantom", "Phantom Grip", "grip_tape", ["-12% ADS Spread", "-8% Vertical Recoil"], ["-3% ADS Strafe"], {"adsSpreadPct": -12, "verticalRecoilPct": -8, "adsMovementSpeedPct": -3})]
+            },
+            "perfectBuilds": {
+                "MP": {"verified": True, "equipped": {"muzzle": "ih_muz_polarfire", "barrel": "ih_bar_fielder", "stock": "ih_stk_stockless", "laser": "ih_las_corio", "ammunition": "ih_mag_45"}, "why": "S-Tier MP ISO Hemlock: Polarfire-S + Fielder-T50 range + ISO Stockless MOD agility + 45 Round Mags."},
+                "BR_250": {"verified": True, "equipped": {"muzzle": "ih_muz_husher", "barrel": "ih_bar_lr3056", "laser": "ih_las_corio", "underbarrel": "ih_ub_sharkfin", "ammunition": "ih_mag_45"}, "why": "Laser-accurate LR-30/56 + Husher-65 BR mid-long range beam."},
+                "BR_300": {"verified": True, "equipped": {"muzzle": "ih_muz_husher", "barrel": "ih_bar_lr3056", "laser": "ih_las_corio", "underbarrel": "ih_ub_sharkfin", "ammunition": "ih_mag_45"}, "why": "Pinpoint BSA and low recoil to beam 300 HP Kinetic targets effortlessly."}
+            }
+        },
+        # 18. Static HV (MWIII ecosystem, base mag 50, S-Tier MP)
+        {
+            "id": "statichv", "name": "Static HV", "class": "SMG", "archetype": "SMG", "ecosystem": "mw2_mw3",
+            "fireMode": "full-auto", "mpTier": "S", "brTier": "A", "verified": False, "verifiedBuild": True,
+            "attachmentsSource": "verified", "patchVersion": "Season 11 (Dec 2026) — Verified Attachments & Builds (Estimated Stats)",
+            "modelKey": "p90",
+            "baseStats": {"rpm": 940, "adsTimeMs": 202, "sprintToFireMs": 112, "reloadTimeMs": 2050, "magSize": 50, "movementSpeedMs": 6.88, "adsMovementSpeedMs": 4.15, "bulletSpeedMs": 530, "adsSpreadScore": 0.46, "hipfireSpreadScore": 2.05, "verticalRecoil": 1.04, "horizontalRecoil": 0.90, "hitFlinch": 0.78},
+            "damageRanges": [{"maxMeters": 14, "damage": 25}, {"maxMeters": 24, "damage": 21}, {"maxMeters": 999, "damage": 17}],
+            "hitboxMultipliers": {"head": 1.38, "upperChest": 1.12, "lowerChest": 1.0, "arms": 1.0, "legs": 0.88},
+            "attachments": {
+                "muzzle": [att("shv_muz_polarfire", "Polarfire-S", "suppressor_long", ["Silenced", "+24% Damage Range", "+22% Bullet Speed"], ["+8% ADS Time"], {"rangePct": 24, "bulletSpeedPct": 22, "adsTimePct": 8, "silenced": True})],
+                "barrel": [
+                    att("shv_bar_garrote", "Garrote-8 Long Barrel", "barrel_long", ["+28% Damage Range", "+24% Bullet Speed", "-10% Vertical Recoil"], ["+10% ADS Time", "-2% Movement Speed"], {"rangePct": 28, "bulletSpeedPct": 24, "verticalRecoilPct": -10, "adsTimePct": 10, "movementSpeedPct": -2}),
+                    att("shv_bar_supesil", "Supe-SIL Suppressed Barrel", "barrel_silenced", ["Integrated Suppressor", "+20% Damage Range", "-10% Vertical Recoil", "+16% Bullet Speed"], ["+7% ADS Time", "Locks Muzzle Slot"], {"rangePct": 20, "verticalRecoilPct": -10, "bulletSpeedPct": 16, "adsTimePct": 7, "silenced": True}, conflicts=["muzzle"]),
+                    att("shv_bar_auger", "Auger 840 Light Barrel", "barrel_short", ["-12% ADS Time", "+4% Movement Speed"], ["-12% Damage Range", "+8% Vertical Recoil"], {"adsTimePct": -12, "movementSpeedPct": 4, "rangePct": -12, "verticalRecoilPct": 8})
+                ],
+                "optic": [att("shv_opt_reddot", "Classic Red Dot Sight", "optic_reddot", ["Clean 1x Sight"], ["+2% ADS Time"], {"adsTimePct": 2})],
+                "stock": [
+                    att("shv_stk_none", "No Stock", "stock_none", ["-14% ADS Time", "+5% Movement Speed", "+14% ADS Strafe"], ["+14% Vertical Recoil", "+12% Hit Flinch"], {"adsTimePct": -14, "movementSpeedPct": 5, "adsMovementSpeedPct": 14, "verticalRecoilPct": 14, "hitFlinchPct": 12}),
+                    att("shv_stk_hive", "SL Tac Hive V.4 Stock", "stock_heavy", ["-14% Vertical Recoil", "-12% Horizontal Recoil", "-16% Hit Flinch"], ["+6% ADS Time"], {"verticalRecoilPct": -14, "horizontalRecoilPct": -12, "hitFlinchPct": -16, "adsTimePct": 6})
+                ],
+                "perk": [
+                    att("shv_prk_akimbo", "Akimbo", "none", ["Dual Wield +40% Fire Output"], ["+45% Hipfire Spread"], {"rpmPct": 40, "hipfireSpreadPct": 45}),
+                    att("shv_prk_sleight", "Sleight of Hand", "none", ["-18% Reload Time"], [], {"reloadTimePct": -18})
+                ],
+                "laser": [att("shv_las_kimura", "Kimura RYL33 Laser Light", "laser_green", ["-10% ADS Time", "-14% ADS Spread", "-14% Sprint-to-Fire"], ["Visible Laser"], {"adsTimePct": -10, "adsSpreadPct": -14, "sprintToFirePct": -14})],
+                "underbarrel": [
+                    att("shv_ub_ripper56", "FTAC Ripper 56", "grip_vertical", ["-12% Vertical Recoil", "-12% ADS Spread", "-10% Horizontal Recoil"], ["+6% ADS Time"], {"verticalRecoilPct": -12, "adsSpreadPct": -12, "horizontalRecoilPct": -10, "adsTimePct": 6}),
+                    att("shv_ub_paracord", "Paracord Grip", "grip_angled", ["-14% Horizontal Recoil", "+8% ADS Strafe", "-10% Sprint-to-Fire"], [], {"horizontalRecoilPct": -14, "adsMovementSpeedPct": 8, "sprintToFirePct": -10}),
+                    att("shv_ub_opx9", "OP-X9", "grip_stubby", ["-16% Hipfire Spread", "-10% Vertical Recoil"], ["+5% ADS Time"], {"hipfireSpreadPct": -16, "verticalRecoilPct": -10, "adsTimePct": 5})
+                ],
+                "ammunition": [att("shv_mag_fast", "50 Round Fast Mag", "mag_standard", ["-15% Reload Time"], [], {"magSizeSet": 50, "reloadTimePct": -15})],
+                "rear_grip": [
+                    att("shv_grp_warcat", "Warcat 90 Grip", "grip_tape", ["-10% ADS Time", "-12% Sprint-to-Fire", "-8% Vertical Recoil"], ["+4% ADS Spread"], {"adsTimePct": -10, "sprintToFirePct": -12, "verticalRecoilPct": -8, "adsSpreadPct": 4}),
+                    att("shv_grp_thar", "Thar-V1.2 Grip", "grip_tape", ["-14% ADS Spread", "-12% Horizontal Recoil"], ["-3% ADS Strafe"], {"adsSpreadPct": -14, "horizontalRecoilPct": -12, "adsMovementSpeedPct": -3})
+                ]
+            },
+            "perfectBuilds": {
+                "MP": {"verified": True, "equipped": {"muzzle": "shv_muz_polarfire", "barrel": "shv_bar_garrote", "laser": "shv_las_kimura", "underbarrel": "shv_ub_ripper56", "rear_grip": "shv_grp_warcat"}, "why": "S-Tier 50-round Static HV: Polarfire-S + Garrote-8 range + Kimura RYL33 & Warcat 90 snap."},
+                "BR_250": {"verified": True, "equipped": {"barrel": "shv_bar_supesil", "stock": "shv_stk_hive", "laser": "shv_las_kimura", "underbarrel": "shv_ub_paracord", "rear_grip": "shv_grp_thar"}, "why": "Integrated Supe-SIL stealth + SL Tac Hive stability with 50-rd mag for BR."},
+                "BR_300": {"verified": True, "equipped": {"barrel": "shv_bar_supesil", "stock": "shv_stk_hive", "laser": "shv_las_kimura", "underbarrel": "shv_ub_paracord", "rear_grip": "shv_grp_thar"}, "why": "50-round integrated-suppressor beam built to shred 300 HP Kinetic close-mid."}
+            }
+        },
+        # 19. RAM-7 (MW19 ecosystem, S-Tier MP/BR)
+        {
+            "id": "ram7", "name": "RAM-7", "class": "Assault Rifle", "archetype": "AR", "ecosystem": "mw19",
+            "fireMode": "full-auto", "mpTier": "S", "brTier": "S", "verified": False, "verifiedBuild": True,
+            "attachmentsSource": "verified", "patchVersion": "Season 11 (Dec 2026) — Verified Attachments & Builds (Estimated Stats)",
+            "modelKey": "bullpup",
+            "baseStats": {"rpm": 860, "adsTimeMs": 250, "sprintToFireMs": 140, "reloadTimeMs": 2100, "magSize": 30, "movementSpeedMs": 6.45, "adsMovementSpeedMs": 3.40, "bulletSpeedMs": 670, "adsSpreadScore": 0.39, "hipfireSpreadScore": 2.70, "verticalRecoil": 1.02, "horizontalRecoil": 0.88, "hitFlinch": 0.80},
+            "damageRanges": [{"maxMeters": 20, "damage": 26}, {"maxMeters": 36, "damage": 22}, {"maxMeters": 999, "damage": 19}],
+            "hitboxMultipliers": {"head": 1.48, "upperChest": 1.12, "lowerChest": 1.0, "arms": 1.0, "legs": 0.9},
+            "attachments": {
+                "muzzle": [
+                    att("ram_muz_tac", "Tactical Suppressor", "suppressor_short", ["Silenced", "-4% ADS Spread"], ["+4% ADS Time"], {"adsSpreadPct": -4, "adsTimePct": 4, "silenced": True}),
+                    att("ram_muz_flash", "MIP Light Flash Guard", "flash_hider", ["-12% ADS Spread", "-10% Hipfire Spread"], ["+4% ADS Time"], {"adsSpreadPct": -12, "hipfireSpreadPct": -10, "adsTimePct": 4})
+                ],
+                "barrel": [att("ram_bar_ranger", "FSS Ranger", "barrel_long", ["+32% Damage Range", "+28% Bullet Speed", "-14% Vertical Recoil", "-12% ADS Spread"], ["+12% ADS Time", "-3% Movement Speed"], {"rangePct": 32, "bulletSpeedPct": 28, "verticalRecoilPct": -14, "adsSpreadPct": -12, "adsTimePct": 12, "movementSpeedPct": -3})],
+                "optic": [att("ram_opt_reddot", "Classic Red Dot Sight", "optic_reddot", ["Clean 1x Sight"], ["+2% ADS Time"], {"adsTimePct": 2})],
+                "stock": [att("ram_stk_xrk", "XRK Melee Stock", "stock_skeleton", ["-12% ADS Time", "+12% ADS Strafe", "+4% Movement Speed"], ["+10% Hit Flinch"], {"adsTimePct": -12, "adsMovementSpeedPct": 12, "movementSpeedPct": 4, "hitFlinchPct": 10})],
+                "perk": [att("ram_prk_fmj", "FMJ", "none", ["Wallbang Penetration", "+6% Bullet Speed"], [], {"bulletSpeedPct": 6})],
+                "laser": [att("ram_las_owc", "OWC Laser - Tactical", "laser_green", ["-8% ADS Time", "-12% ADS Spread"], ["Visible ADS Laser"], {"adsTimePct": -8, "adsSpreadPct": -12})],
+                "underbarrel": [att("ram_ub_tac", "Tactical Foregrip", "grip_angled", ["-14% ADS Spread", "-10% Horizontal Recoil"], ["-3% ADS Strafe"], {"adsSpreadPct": -14, "horizontalRecoilPct": -10, "adsMovementSpeedPct": -3})],
+                "ammunition": [att("ram_mag_50", "50 Round Reload", "mag_extended", ["50 Round Capacity"], ["+6% ADS Time", "+10% Reload Time"], {"magSizeSet": 50, "adsTimePct": 6, "reloadTimePct": 10})],
+                "rear_grip": [att("ram_grp_gran", "Granulated Grip Tape", "grip_tape", ["-14% ADS Spread"], ["-4% ADS Strafe"], {"adsSpreadPct": -14, "adsMovementSpeedPct": -4})]
+            },
+            "perfectBuilds": {
+                "MP": {"verified": True, "equipped": {"muzzle": "ram_muz_tac", "barrel": "ram_bar_ranger", "stock": "ram_stk_xrk", "ammunition": "ram_mag_50", "rear_grip": "ram_grp_gran"}, "why": "S-Tier RAM-7: Tactical Suppressor + FSS Ranger + XRK Melee Stock agility + 50 Round Reload + Granulated BSA."},
+                "BR_250": {"verified": True, "equipped": {"muzzle": "ram_muz_tac", "barrel": "ram_bar_ranger", "underbarrel": "ram_ub_tac", "ammunition": "ram_mag_50", "rear_grip": "ram_grp_gran"}, "why": "50-round pinpoint bullpup beam for BR 250 HP mid-long engagements."},
+                "BR_300": {"verified": True, "equipped": {"muzzle": "ram_muz_tac", "barrel": "ram_bar_ranger", "underbarrel": "ram_ub_tac", "ammunition": "ram_mag_50", "rear_grip": "ram_grp_gran"}, "why": "High-RPM 50-round Kinetic Overcharger laser with minimal horizontal bounce."}
+            }
+        },
+        # 20. VMP (BOCW ecosystem, base mag 40, S-Tier MP)
+        {
+            "id": "vmp", "name": "VMP", "class": "SMG", "archetype": "SMG", "ecosystem": "bocw",
+            "fireMode": "full-auto", "mpTier": "S", "brTier": "A", "verified": False, "verifiedBuild": True,
+            "attachmentsSource": "verified", "patchVersion": "Season 11 (Dec 2026) — Verified Attachments & Builds (Estimated Stats)",
+            "modelKey": "vector",
+            "baseStats": {"rpm": 910, "adsTimeMs": 198, "sprintToFireMs": 108, "reloadTimeMs": 1900, "magSize": 40, "movementSpeedMs": 6.92, "adsMovementSpeedMs": 4.20, "bulletSpeedMs": 520, "adsSpreadScore": 0.48, "hipfireSpreadScore": 2.00, "verticalRecoil": 1.10, "horizontalRecoil": 0.94, "hitFlinch": 0.78},
+            "damageRanges": [{"maxMeters": 13, "damage": 25}, {"maxMeters": 23, "damage": 21}, {"maxMeters": 999, "damage": 17}],
+            "hitboxMultipliers": {"head": 1.38, "upperChest": 1.12, "lowerChest": 1.0, "arms": 1.0, "legs": 0.88},
+            "attachments": {
+                "muzzle": [
+                    att("vmp_muz_phoenix", "Phoenix Suppressor", "suppressor_long", ["Silenced", "+18% Damage Range", "-10% Vertical Recoil"], ["+6% ADS Time"], {"rangePct": 18, "verticalRecoilPct": -10, "adsTimePct": 6, "silenced": True}),
+                    att("vmp_muz_comp", "Infantry Compensator", "muzzle_brake", ["-16% Vertical Recoil"], ["+6% Horizontal Recoil"], {"verticalRecoilPct": -16, "horizontalRecoilPct": 6})
+                ],
+                "barrel": [
+                    att("vmp_bar_heavy", "Heavy Barrel", "barrel_long", ["+28% Damage Range", "+24% Bullet Speed", "-10% Vertical Recoil"], ["+8% ADS Time", "-2% Movement Speed"], {"rangePct": 28, "bulletSpeedPct": 24, "verticalRecoilPct": -10, "adsTimePct": 8, "movementSpeedPct": -2}),
+                    att("vmp_bar_light", "Tactical Lightweight Barrel", "barrel_short", ["-12% ADS Time", "+4% Movement Speed"], ["-10% Damage Range"], {"adsTimePct": -12, "movementSpeedPct": 4, "rangePct": -10})
+                ],
+                "optic": [att("vmp_opt_reddot", "Classic Red Dot Sight", "optic_reddot", ["Clean 1x Sight"], ["+2% ADS Time"], {"adsTimePct": 2})],
+                "stock": [att("vmp_stk_bandit", "Bandit Adjustable Pad", "stock_skeleton", ["-10% ADS Time", "+14% ADS Strafe", "-10% Sprint-to-Fire"], ["+8% Hit Flinch"], {"adsTimePct": -10, "adsMovementSpeedPct": 14, "sprintToFirePct": -10, "hitFlinchPct": 8})],
+                "perk": [att("vmp_prk_rapid", "Rapid Fire", "none", ["+10% Fire Rate"], ["+10% Vertical Recoil"], {"rpmPct": 10, "verticalRecoilPct": 10})],
+                "laser": [att("vmp_las_aim", "Aim Assist Laser", "laser_green", ["-12% ADS Spread"], ["Visible ADS Laser"], {"adsSpreadPct": -12})],
+                "underbarrel": [att("vmp_ub_pineapple", "VX Pineapple Grip", "grip_vertical", ["-16% Vertical Recoil", "-18% Hipfire Spread", "-10% Horizontal Recoil"], ["+5% ADS Time"], {"verticalRecoilPct": -16, "hipfireSpreadPct": -18, "horizontalRecoilPct": -10, "adsTimePct": 5})],
+                "ammunition": [
+                    att("vmp_mag_fastext", "Fast Extended Mag", "mag_extended", ["52 Round Fast Mag", "-12% Reload Time"], ["+6% ADS Time"], {"magSizeSet": 52, "reloadTimePct": -12, "adsTimePct": 6}),
+                    att("vmp_mag_phxfast", "Phoenix Fast Mag", "mag_standard", ["40 Round Fast Mag", "-22% Reload Time"], [], {"magSizeSet": 40, "reloadTimePct": -22}),
+                    att("vmp_mag_lightext", "Light Extended Mag", "mag_extended", ["48 Round Mag"], ["+3% ADS Time"], {"magSizeSet": 48, "adsTimePct": 3})
+                ],
+                "rear_grip": [
+                    att("vmp_grp_phoenix", "Phoenix Grip Set", "grip_tape", ["-12% ADS Time", "-14% ADS Spread"], ["-3% ADS Strafe"], {"adsTimePct": -12, "adsSpreadPct": -14, "adsMovementSpeedPct": -3}),
+                    att("vmp_grp_integrated", "Integrated Grip Set", "grip_tape", ["-14% Vertical Recoil", "-14% Hit Flinch"], ["+4% Sprint-to-Fire"], {"verticalRecoilPct": -14, "hitFlinchPct": -14, "sprintToFirePct": 4})
+                ]
+            },
+            "perfectBuilds": {
+                "MP": {"verified": True, "equipped": {"barrel": "vmp_bar_heavy", "perk": "vmp_prk_rapid", "underbarrel": "vmp_ub_pineapple", "ammunition": "vmp_mag_fastext", "rear_grip": "vmp_grp_phoenix"}, "why": "S-Tier MP VMP: Heavy Barrel + Rapid Fire melting TTK + 52-rd Fast Extended Mag + VX Pineapple & Phoenix Grip."},
+                "BR_250": {"verified": True, "equipped": {"muzzle": "vmp_muz_phoenix", "barrel": "vmp_bar_heavy", "stock": "vmp_stk_bandit", "underbarrel": "vmp_ub_pineapple", "ammunition": "vmp_mag_fastext"}, "why": "Silenced 52-round CQC hipfire shredder for BR 250 HP."},
+                "BR_300": {"verified": True, "equipped": {"muzzle": "vmp_muz_phoenix", "barrel": "vmp_bar_heavy", "stock": "vmp_stk_bandit", "underbarrel": "vmp_ub_pineapple", "ammunition": "vmp_mag_fastext"}, "why": "52-round high-RPM Kinetic Overcharger CQC monster."}
+            }
+        },
+        # 21. Type 63 (BOCW ecosystem, Marksman, base mag 20, S-Tier MP)
+        {
+            "id": "type63", "name": "Type 63", "class": "Marksman", "archetype": "MARKSMAN", "ecosystem": "bocw",
+            "fireMode": "full-auto", "mpTier": "S", "brTier": "S", "verified": False, "verifiedBuild": True,
+            "attachmentsSource": "verified", "patchVersion": "Season 11 (Dec 2026) — Verified Attachments & Builds (Estimated Stats)",
+            "modelKey": "marksman",
+            "baseStats": {"rpm": 350, "adsTimeMs": 265, "sprintToFireMs": 150, "reloadTimeMs": 2250, "magSize": 20, "movementSpeedMs": 6.30, "adsMovementSpeedMs": 3.10, "bulletSpeedMs": 920, "adsSpreadScore": 0.14, "hipfireSpreadScore": 3.40, "verticalRecoil": 1.25, "horizontalRecoil": 0.72, "hitFlinch": 0.90},
+            "damageRanges": [{"maxMeters": 34, "damage": 56}, {"maxMeters": 56, "damage": 48}, {"maxMeters": 999, "damage": 42}],
+            "hitboxMultipliers": {"head": 2.15, "upperChest": 1.25, "lowerChest": 1.0, "arms": 1.0, "legs": 0.9},
+            "attachments": {
+                "muzzle": [
+                    att("t63_muz_gru", "GRU Silencer", "suppressor_long", ["Silenced", "-12% Vertical Recoil", "+15% Damage Range"], ["+6% ADS Time"], {"verticalRecoilPct": -12, "rangePct": 15, "adsTimePct": 6, "silenced": True}),
+                    att("t63_muz_sil", "Silencer", "suppressor_short", ["Silenced"], ["-8% Bullet Speed"], {"bulletSpeedPct": -8, "silenced": True})
+                ],
+                "barrel": [
+                    att("t63_bar_tit", "16.4\" Titanium", "barrel_short", ["+12% Fire Rate", "+18% Bullet Speed"], ["-10% Damage Range"], {"rpmPct": 12, "bulletSpeedPct": 18, "rangePct": -10}),
+                    att("t63_bar_strike", "18.3\" Strike Team", "barrel_long", ["+8% Fire Rate", "+22% Bullet Speed", "+15% Damage Range"], ["+6% ADS Time"], {"rpmPct": 8, "bulletSpeedPct": 22, "rangePct": 15, "adsTimePct": 6}),
+                    att("t63_bar_tf", "21.5\" Task Force", "barrel_long", ["+32% Damage Range", "+30% Bullet Speed", "+8% Damage"], ["+12% Vertical Recoil", "+8% ADS Time"], {"rangePct": 32, "bulletSpeedPct": 30, "damagePct": 8, "verticalRecoilPct": 12, "adsTimePct": 8})
+                ],
+                "optic": [att("t63_opt_reddot", "Classic Red Dot Sight", "optic_reddot", ["Clean 1x Sight"], ["+2% ADS Time"], {"adsTimePct": 2})],
+                "stock": [
+                    att("t63_stk_kgb", "KGB Pad", "stock_skeleton", ["-12% Sprint-to-Fire", "+14% ADS Strafe", "-10% Hit Flinch"], ["+8% Hipfire Spread"], {"sprintToFirePct": -12, "adsMovementSpeedPct": 14, "hitFlinchPct": -10, "hipfireSpreadPct": 8}),
+                    att("t63_stk_bandit", "Bandit Stock", "stock_heavy", ["-18% Hit Flinch", "-12% Vertical Recoil"], ["+5% ADS Time"], {"hitFlinchPct": -18, "verticalRecoilPct": -12, "adsTimePct": 5}),
+                    att("t63_stk_duster", "Duster Pad", "stock_skeleton", ["+5% Movement Speed", "-8% ADS Time"], ["+8% Hit Flinch"], {"movementSpeedPct": 5, "adsTimePct": -8, "hitFlinchPct": 8})
+                ],
+                "perk": [
+                    att("t63_prk_sleight", "Sleight of Hand", "none", ["-18% Reload Time"], [], {"reloadTimePct": -18}),
+                    att("t63_prk_disable", "Disable", "none", ["Slows Hit Targets"], [], {})
+                ],
+                "laser": [att("t63_las_aim", "Aim Assist Laser", "laser_green", ["-12% ADS Spread"], ["Visible ADS Laser"], {"adsSpreadPct": -12})],
+                "underbarrel": [
+                    att("t63_ub_spet", "Spetsnaz Ergonomic Grip", "grip_vertical", ["-14% Vertical Recoil", "-12% Horizontal Recoil"], ["+5% ADS Time"], {"verticalRecoilPct": -14, "horizontalRecoilPct": -12, "adsTimePct": 5}),
+                    att("t63_ub_bruiser", "Bruiser Grip", "grip_stubby", ["+4% Movement Speed", "-16% Hipfire Spread"], ["+4% Vertical Recoil"], {"movementSpeedPct": 4, "hipfireSpreadPct": -16, "verticalRecoilPct": 4})
+                ],
+                "ammunition": [
+                    att("t63_mag_clamp", "GRU Mag Clamp", "mag_standard", ["20 Round Dual Clamp", "-24% Reload Time"], [], {"magSizeSet": 20, "reloadTimePct": -24}),
+                    att("t63_mag_30", "30 RND", "mag_extended", ["30 Round Capacity"], ["+5% ADS Time"], {"magSizeSet": 30, "adsTimePct": 5}),
+                    att("t63_mag_vdv35", "VDV 35 Rnd Fast Mag", "mag_extended", ["35 Round Fast Mag", "-16% Reload Time"], ["+8% ADS Time"], {"magSizeSet": 35, "reloadTimePct": -16, "adsTimePct": 8})
+                ],
+                "rear_grip": [
+                    att("t63_grp_airborne", "Airborne Elastic Wrap", "grip_tape", ["-14% ADS Time", "-30% Hit Flinch"], ["+6% Sprint-to-Fire"], {"adsTimePct": -14, "hitFlinchPct": -30, "sprintToFirePct": 6}),
+                    att("t63_grp_field", "Field Tape", "grip_tape", ["-24% Hit Flinch"], ["+4% Sprint-to-Fire"], {"hitFlinchPct": -24, "sprintToFirePct": 4}),
+                    att("t63_grp_firm", "Firm Grip Tape", "grip_tape", ["-10% ADS Time", "-18% Hit Flinch"], ["+4% Sprint-to-Fire"], {"adsTimePct": -10, "hitFlinchPct": -18, "sprintToFirePct": 4})
+                ]
+            },
+            "perfectBuilds": {
+                "MP": {"verified": True, "equipped": {"muzzle": "t63_muz_gru", "barrel": "t63_bar_tit", "stock": "t63_stk_kgb", "ammunition": "t63_mag_clamp", "rear_grip": "t63_grp_airborne"}, "why": "S-Tier Ranked Type 63: 16.4\" Titanium 2-tap fire rate + GRU Silencer + KGB Pad strafe + Airborne Elastic -30% flinch."},
+                "BR_250": {"verified": True, "equipped": {"muzzle": "t63_muz_gru", "barrel": "t63_bar_tf", "stock": "t63_stk_bandit", "ammunition": "t63_mag_vdv35", "rear_grip": "t63_grp_airborne"}, "why": "21.5\" Task Force velocity + 35-round VDV Fast Mag DMR shredder for BR."},
+                "BR_300": {"verified": True, "equipped": {"muzzle": "t63_muz_gru", "barrel": "t63_bar_tf", "stock": "t63_stk_bandit", "ammunition": "t63_mag_vdv35", "rear_grip": "t63_grp_airborne"}, "why": "High-damage 35-round Kinetic armor shredder with near-zero flinch."}
+            }
+        },
+        # 22. 3-Line Rifle (Vanguard ecosystem, Sniper, base mag 5, S-Tier MP/BR)
+        {
+            "id": "3linerifle", "name": "3-Line Rifle", "class": "Sniper", "archetype": "SNIPER", "ecosystem": "vanguard",
+            "fireMode": "bolt-action", "mpTier": "S", "brTier": "S", "verified": False, "verifiedBuild": True,
+            "attachmentsSource": "verified", "patchVersion": "Season 11 (Dec 2026) — Verified Attachments & Builds (Estimated Stats)",
+            "modelKey": "dlq33",
+            "baseStats": {"rpm": 50, "adsTimeMs": 405, "sprintToFireMs": 250, "reloadTimeMs": 2900, "magSize": 5, "movementSpeedMs": 5.80, "adsMovementSpeedMs": 2.20, "bulletSpeedMs": 1220, "adsSpreadScore": 0.04, "hipfireSpreadScore": 5.4, "verticalRecoil": 2.35, "horizontalRecoil": 0.42, "hitFlinch": 1.55},
+            "damageRanges": [{"maxMeters": 999, "damage": 94}],
+            "hitboxMultipliers": {"head": 3.6, "upperChest": 1.5, "lowerChest": 1.25, "arms": 1.15, "legs": 0.9},
+            "attachments": {
+                "muzzle": [
+                    att("3lr_muz_quick", "Quicksilver Silencer", "suppressor_short", ["Silenced", "-4% ADS Time"], ["-6% Bullet Speed"], {"adsTimePct": -4, "bulletSpeedPct": -6, "silenced": True}),
+                    att("3lr_muz_maxim", "Maxim Silencer", "suppressor_long", ["Silenced", "+14% Bullet Speed", "-10% Vertical Recoil"], ["+5% ADS Time"], {"bulletSpeedPct": 14, "verticalRecoilPct": -10, "adsTimePct": 5, "silenced": True})
+                ],
+                "barrel": [
+                    att("3lr_bar_514", "Empress 514mm F01", "barrel_short", ["-14% ADS Time", "+4% Movement Speed"], ["+10% Hit Flinch"], {"adsTimePct": -14, "movementSpeedPct": 4, "hitFlinchPct": 10}),
+                    att("3lr_bar_700", "Empress 700mm TN02", "barrel_long", ["+28% Bullet Speed", "-20% Hit Flinch", "+10% Damage"], ["+12% ADS Time", "-3% Movement Speed"], {"bulletSpeedPct": 28, "hitFlinchPct": -20, "damagePct": 10, "adsTimePct": 12, "movementSpeedPct": -3})
+                ],
+                "optic": [att("3lr_opt_default", "Default Sniper Scope", "optic_sniper", ["Crisp 8x Ballistic Scope"], [], {})],
+                "stock": [
+                    att("3lr_stk_kov", "Kovalevskaya S01", "stock_skeleton", ["-14% ADS Time", "-10% Sprint-to-Fire"], ["+14% Hit Flinch"], {"adsTimePct": -14, "sprintToFirePct": -10, "hitFlinchPct": 14}),
+                    att("3lr_stk_zac", "ZAC Custom MZ", "stock_heavy", ["-26% Hit Flinch", "-16% Vertical Recoil"], ["+8% ADS Time"], {"hitFlinchPct": -26, "verticalRecoilPct": -16, "adsTimePct": 8})
+                ],
+                "perk": [att("3lr_prk_fmj", "FMJ", "none", ["Wallbang Penetration", "+8% Bullet Speed"], [], {"bulletSpeedPct": 8})],
+                "laser": [att("3lr_las_tac", "Tactical Laser", "laser_green", ["-8% ADS Time", "-10% ADS Spread"], ["Visible ADS Laser"], {"adsTimePct": -8, "adsSpreadPct": -10})],
+                "underbarrel": [],
+                "ammunition": [
+                    att("3lr_mag_5fast", "5 Round Fast Mag", "mag_standard", ["5 Round Fast Reload", "-18% Reload Time", "-4% ADS Time"], [], {"magSizeSet": 5, "reloadTimePct": -18, "adsTimePct": -4}),
+                    att("3lr_mag_20", ".30-06 20 Round Mags", "mag_extended", ["20 Round Capacity", "+10% Bullet Speed"], ["+8% ADS Time", "+10% Reload Time"], {"magSizeSet": 20, "bulletSpeedPct": 10, "adsTimePct": 8, "reloadTimePct": 10})
+                ],
+                "rear_grip": [att("3lr_grp_smle", "SMLE Pistol Grip", "grip_tape", ["-8% ADS Time", "-14% Sprint-to-Fire"], ["+8% Hit Flinch"], {"adsTimePct": -8, "sprintToFirePct": -14, "hitFlinchPct": 8})]
+            },
+            "perfectBuilds": {
+                "MP": {"verified": True, "equipped": {"muzzle": "3lr_muz_quick", "barrel": "3lr_bar_514", "stock": "3lr_stk_kov", "perk": "3lr_prk_fmj", "ammunition": "3lr_mag_5fast"}, "why": "S-Tier MP 3-Line Rifle: Quicksilver Silencer + Empress 514mm F01 + Kovalevskaya S01 blazing quickscope ADS."},
+                "BR_250": {"verified": True, "equipped": {"muzzle": "3lr_muz_maxim", "barrel": "3lr_bar_700", "stock": "3lr_stk_zac", "perk": "3lr_prk_fmj", "ammunition": "3lr_mag_20"}, "why": "20-round .30-06 high-velocity BR sniper with near-zero flinch."},
+                "BR_300": {"verified": True, "equipped": {"muzzle": "3lr_muz_maxim", "barrel": "3lr_bar_700", "stock": "3lr_stk_zac", "perk": "3lr_prk_fmj", "ammunition": "3lr_mag_20"}, "why": "Peak 1-shot headshot velocity + 20-round mag for sustained BR 300 HP sniping."}
             }
         }
     ]

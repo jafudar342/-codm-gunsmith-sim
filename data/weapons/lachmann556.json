@@ -1,0 +1,489 @@
+{
+  "id": "lachmann556",
+  "name": "Lachmann-556",
+  "class": "Assault Rifle",
+  "archetype": "AR",
+  "ecosystem": "mw2_mw3",
+  "fireMode": "full-auto",
+  "mpTier": "S",
+  "brTier": "S",
+  "verified": false,
+  "verifiedBuild": true,
+  "attachmentsSource": "verified",
+  "patchVersion": "Season 11 (Dec 2026) \u2014 Verified Attachments & Builds (Estimated Stats)",
+  "baseStats": {
+    "rpm": 725,
+    "adsTimeMs": 255,
+    "sprintToFireMs": 142,
+    "reloadTimeMs": 2100,
+    "magSize": 30,
+    "movementSpeedMs": 6.42,
+    "adsMovementSpeedMs": 3.32,
+    "bulletSpeedMs": 690,
+    "adsSpreadScore": 0.37,
+    "hipfireSpreadScore": 2.75,
+    "verticalRecoil": 0.92,
+    "horizontalRecoil": 0.8,
+    "hitFlinch": 0.78
+  },
+  "damageRanges": [
+    {
+      "maxMeters": 22,
+      "damage": 28
+    },
+    {
+      "maxMeters": 38,
+      "damage": 24
+    },
+    {
+      "maxMeters": 999,
+      "damage": 20
+    }
+  ],
+  "hitboxMultipliers": {
+    "head": 1.48,
+    "upperChest": 1.15,
+    "lowerChest": 1.0,
+    "arms": 1.0,
+    "legs": 0.9
+  },
+  "attachments": {
+    "muzzle": [
+      {
+        "id": "l556_muz_polarfire",
+        "name": "Polarfire-S",
+        "visualType": "suppressor_long",
+        "pros": [
+          "Silenced",
+          "-12% Horizontal Recoil",
+          "+30% Damage Range",
+          "+30% Bullet Speed"
+        ],
+        "cons": [
+          "+9% ADS Time"
+        ],
+        "modifiers": {
+          "horizontalRecoilPct": -12,
+          "rangePct": 30,
+          "bulletSpeedPct": 30,
+          "adsTimePct": 9,
+          "silenced": true
+        }
+      }
+    ],
+    "barrel": [
+      {
+        "id": "l556_bar_nova",
+        "name": "Lachmann Nova Barrel",
+        "visualType": "barrel_long",
+        "pros": [
+          "-16% Horizontal Recoil",
+          "-12% Vertical Recoil",
+          "+20% Bullet Speed",
+          "+25% Damage Range"
+        ],
+        "cons": [
+          "+10% ADS Time",
+          "-3% Movement Speed"
+        ],
+        "modifiers": {
+          "horizontalRecoilPct": -16,
+          "verticalRecoilPct": -12,
+          "bulletSpeedPct": 20,
+          "rangePct": 25,
+          "adsTimePct": 10,
+          "movementSpeedPct": -3
+        }
+      },
+      {
+        "id": "l556_bar_rapp",
+        "name": "15.9\" Lachmann RAPP Barrel",
+        "visualType": "barrel_long",
+        "pros": [
+          "+32% Damage Range",
+          "+30% Bullet Speed",
+          "-14% Vertical Recoil",
+          "-12% ADS Spread"
+        ],
+        "cons": [
+          "+14% ADS Time",
+          "-4% Movement Speed"
+        ],
+        "modifiers": {
+          "rangePct": 32,
+          "bulletSpeedPct": 30,
+          "verticalRecoilPct": -14,
+          "adsSpreadPct": -12,
+          "adsTimePct": 14,
+          "movementSpeedPct": -4
+        }
+      },
+      {
+        "id": "l556_bar_lach12",
+        "name": "Lach-12 Barrel",
+        "visualType": "barrel_short",
+        "pros": [
+          "-12% ADS Time",
+          "+4% Movement Speed"
+        ],
+        "cons": [
+          "-14% Damage Range",
+          "+10% Vertical Recoil"
+        ],
+        "modifiers": {
+          "adsTimePct": -12,
+          "movementSpeedPct": 4,
+          "rangePct": -14,
+          "verticalRecoilPct": 10
+        }
+      }
+    ],
+    "optic": [
+      {
+        "id": "l556_opt_reddot",
+        "name": "Classic Red Dot Sight",
+        "visualType": "optic_reddot",
+        "pros": [
+          "Clean 1x Sight"
+        ],
+        "cons": [
+          "+2% ADS Time"
+        ],
+        "modifiers": {
+          "adsTimePct": 2
+        }
+      },
+      {
+        "id": "l556_opt_holo",
+        "name": "Holographic Sight 1",
+        "visualType": "optic_holo",
+        "pros": [
+          "1.5x Sight",
+          "-4% ADS Spread"
+        ],
+        "cons": [
+          "+4% ADS Time"
+        ],
+        "modifiers": {
+          "adsSpreadPct": -4,
+          "adsTimePct": 4
+        }
+      }
+    ],
+    "stock": [
+      {
+        "id": "l556_stk_ftmobile",
+        "name": "FT Mobile Stock",
+        "visualType": "stock_skeleton",
+        "pros": [
+          "-10% ADS Time",
+          "+3% Movement Speed",
+          "+12% ADS Strafe"
+        ],
+        "cons": [
+          "+8% Hit Flinch"
+        ],
+        "modifiers": {
+          "adsTimePct": -10,
+          "movementSpeedPct": 3,
+          "adsMovementSpeedPct": 12,
+          "hitFlinchPct": 8
+        }
+      },
+      {
+        "id": "l556_stk_g79",
+        "name": "LM-S Factory G79 Stock",
+        "visualType": "stock_heavy",
+        "pros": [
+          "-14% Vertical Recoil",
+          "-16% Hit Flinch"
+        ],
+        "cons": [
+          "+7% ADS Time"
+        ],
+        "modifiers": {
+          "verticalRecoilPct": -14,
+          "hitFlinchPct": -16,
+          "adsTimePct": 7
+        }
+      }
+    ],
+    "perk": [
+      {
+        "id": "l556_prk_sleight",
+        "name": "Sleight of Hand",
+        "visualType": "none",
+        "pros": [
+          "-18% Reload Time"
+        ],
+        "cons": [],
+        "modifiers": {
+          "reloadTimePct": -18
+        }
+      },
+      {
+        "id": "l556_prk_fmj",
+        "name": "FMJ",
+        "visualType": "none",
+        "pros": [
+          "Wallbang Penetration",
+          "+6% Bullet Speed"
+        ],
+        "cons": [],
+        "modifiers": {
+          "bulletSpeedPct": 6
+        }
+      }
+    ],
+    "laser": [
+      {
+        "id": "l556_las_corio",
+        "name": "Corio LAZ-44 V3",
+        "visualType": "laser_green",
+        "pros": [
+          "-9% ADS Time",
+          "-14% ADS Spread"
+        ],
+        "cons": [
+          "Visible ADS Laser"
+        ],
+        "modifiers": {
+          "adsTimePct": -9,
+          "adsSpreadPct": -14
+        }
+      },
+      {
+        "id": "l556_las_peq",
+        "name": "SZ 1MW PEQ",
+        "visualType": "laser_cyan",
+        "pros": [
+          "-8% ADS Time",
+          "-10% ADS Spread"
+        ],
+        "cons": [
+          "Visible ADS Laser"
+        ],
+        "modifiers": {
+          "adsTimePct": -8,
+          "adsSpreadPct": -10
+        }
+      }
+    ],
+    "underbarrel": [
+      {
+        "id": "l556_ub_ripper",
+        "name": "FTAC Ripper",
+        "visualType": "grip_vertical",
+        "pros": [
+          "-6% ADS Spread",
+          "-4% Hipfire Spread",
+          "-8% Vertical Recoil"
+        ],
+        "cons": [
+          "+4% ADS Time"
+        ],
+        "modifiers": {
+          "adsSpreadPct": -6,
+          "hipfireSpreadPct": -4,
+          "verticalRecoilPct": -8,
+          "adsTimePct": 4
+        }
+      },
+      {
+        "id": "l556_ub_bruen",
+        "name": "Bruen Warrior Grip",
+        "visualType": "grip_vertical",
+        "pros": [
+          "-14% Hipfire Spread",
+          "-12% Vertical Recoil",
+          "-10% Horizontal Recoil"
+        ],
+        "cons": [
+          "+6% ADS Time"
+        ],
+        "modifiers": {
+          "hipfireSpreadPct": -14,
+          "verticalRecoilPct": -12,
+          "horizontalRecoilPct": -10,
+          "adsTimePct": 6
+        }
+      },
+      {
+        "id": "l556_ub_bipod",
+        "name": "Cornerstone Bipod",
+        "visualType": "grip_bipod",
+        "pros": [
+          "-18% Vertical Recoil",
+          "-14% Hit Flinch"
+        ],
+        "cons": [
+          "+6% ADS Time"
+        ],
+        "modifiers": {
+          "verticalRecoilPct": -18,
+          "hitFlinchPct": -14,
+          "adsTimePct": 6
+        }
+      }
+    ],
+    "ammunition": [
+      {
+        "id": "l556_mag_40",
+        "name": "40 Round Mag",
+        "visualType": "mag_extended",
+        "pros": [
+          "40 Round Capacity"
+        ],
+        "cons": [
+          "+4% ADS Time",
+          "+6% Reload Time"
+        ],
+        "modifiers": {
+          "magSizeSet": 40,
+          "adsTimePct": 4,
+          "reloadTimePct": 6
+        }
+      },
+      {
+        "id": "l556_mag_60",
+        "name": "60 Round Reload",
+        "visualType": "mag_drum",
+        "pros": [
+          "60 Round Capacity"
+        ],
+        "cons": [
+          "+8% ADS Time",
+          "+12% Reload Time",
+          "-3% Movement Speed"
+        ],
+        "modifiers": {
+          "magSizeSet": 60,
+          "adsTimePct": 8,
+          "reloadTimePct": 12,
+          "movementSpeedPct": -3
+        }
+      }
+    ],
+    "rear_grip": [
+      {
+        "id": "l556_grp_szero",
+        "name": "S-Grip Zero",
+        "visualType": "grip_tape",
+        "pros": [
+          "-10% ADS Spread",
+          "-30% Hit Flinch"
+        ],
+        "cons": [
+          "-3% ADS Strafe"
+        ],
+        "modifiers": {
+          "adsSpreadPct": -10,
+          "hitFlinchPct": -30,
+          "adsMovementSpeedPct": -3
+        }
+      }
+    ]
+  },
+  "perfectBuilds": {
+    "MP": {
+      "verified": true,
+      "equipped": {
+        "muzzle": "l556_muz_polarfire",
+        "barrel": "l556_bar_nova",
+        "stock": "l556_stk_ftmobile",
+        "underbarrel": "l556_ub_ripper",
+        "rear_grip": "l556_grp_szero"
+      },
+      "why": "S-Tier Lachmann-556: Polarfire-S + Lachmann Nova zero horizontal recoil + FT Mobile Stock + S-Grip Zero -30% flinch."
+    },
+    "BR_250": {
+      "verified": true,
+      "equipped": {
+        "muzzle": "l556_muz_polarfire",
+        "barrel": "l556_bar_rapp",
+        "optic": "l556_opt_reddot",
+        "laser": "l556_las_corio",
+        "ammunition": "l556_mag_60"
+      },
+      "why": "60-round 15.9\" RAPP beam with +60% bullet velocity and Corio LAZ-44 BSA for BR."
+    },
+    "BR_300": {
+      "verified": true,
+      "equipped": {
+        "muzzle": "l556_muz_polarfire",
+        "barrel": "l556_bar_rapp",
+        "optic": "l556_opt_reddot",
+        "laser": "l556_las_corio",
+        "ammunition": "l556_mag_60"
+      },
+      "why": "Long-range 60-round Kinetic Overcharger laser beam with maximum bullet velocity."
+    }
+  },
+  "modelUrl": "./assets/models/m13.glb",
+  "modelTransform": {
+    "rotationDeg": [
+      0,
+      90,
+      0
+    ],
+    "scale": 0.92,
+    "offset": [
+      -0.15,
+      0,
+      0
+    ]
+  },
+  "modelSockets": {
+    "muzzle": [
+      1.28,
+      0.14,
+      0
+    ],
+    "barrel": [
+      0.76,
+      0.14,
+      0
+    ],
+    "optic": [
+      -0.36,
+      0.38,
+      0
+    ],
+    "stock": [
+      -1.15,
+      0.06,
+      0
+    ],
+    "perk": [
+      -0.32,
+      0.1,
+      0.12
+    ],
+    "laser": [
+      0.42,
+      0.18,
+      0.14
+    ],
+    "underbarrel": [
+      0.24,
+      -0.06,
+      0
+    ],
+    "ammunition": [
+      -0.18,
+      -0.34,
+      0
+    ],
+    "rear_grip": [
+      -0.68,
+      -0.32,
+      0
+    ]
+  },
+  "modelCredit": {
+    "title": "M4 Carbine",
+    "author": "Nigel",
+    "url": "https://sketchfab.com/3d-models/none-ce0746fc01624e678652784aec9c9cd4",
+    "license": "CC Attribution"
+  }
+}

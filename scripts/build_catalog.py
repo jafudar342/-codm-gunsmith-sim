@@ -14,7 +14,9 @@ OUT_FILE = ROOT / "data" / "weapons_catalog.json"
 
 # (id, name, classKey, classLabel, modelArch, fireMode, mpTier, brTier, rpm, dmg1, rng1, adsMs, mag, bv, vRec, bsa)
 ROSTER = [
-    # ASSAULT RIFLES (26)
+    # ASSAULT RIFLES (28)
+    ("lachmann556", "Lachmann-556", "AR", "Assault Rifle", "m13", "full-auto", "S", "S", 725, 28, 22, 255, 30, 690, 0.92, 0.37),
+    ("isohemlock", "ISO Hemlock", "AR", "Assault Rifle", "m13", "full-auto", "S", "S", 625, 30, 24, 262, 30, 710, 0.88, 0.35),
     ("m13", "M13", "AR", "Assault Rifle", "m13", "full-auto", "A", "S", 880, 24, 20, 265, 30, 640, 1.05, 0.42),
     ("drh", "DR-H", "AR", "Assault Rifle", "scar", "full-auto", "S", "A", 570, 32, 22, 260, 25, 680, 1.12, 0.40),
     ("bp50", "BP50", "AR", "Assault Rifle", "bullpup", "full-auto", "S", "S", 920, 23, 19, 245, 30, 660, 0.98, 0.39),
@@ -40,7 +42,7 @@ ROSTER = [
     ("em2", "EM2", "AR", "Assault Rifle", "bullpup", "full-auto", "A", "A", 540, 34, 25, 282, 25, 730, 1.10, 0.35),
     ("groza", "Groza", "AR", "Assault Rifle", "bullpup", "full-auto", "B", "B", 750, 27, 19, 248, 30, 645, 1.08, 0.42),
     ("grav", "Grav", "AR", "Assault Rifle", "ak", "full-auto", "B", "B", 690, 27, 22, 266, 30, 670, 1.02, 0.39),
-    ("ram7", "RAM-7", "AR", "Assault Rifle", "bullpup", "full-auto", "A", "A", 860, 25, 19, 250, 30, 665, 1.04, 0.40),
+    ("ram7", "RAM-7", "AR", "Assault Rifle", "bullpup", "full-auto", "S", "S", 860, 26, 20, 250, 30, 670, 1.02, 0.39),
 
     # SMGS (26)
     ("uss9", "USS 9", "SMG", "SMG", "qq9", "full-auto", "S", "S", 600, 34, 18, 210, 25, 580, 0.95, 0.42),
@@ -48,8 +50,8 @@ ROSTER = [
     ("qq9", "QQ9", "SMG", "SMG", "qq9", "full-auto", "S", "A", 830, 28, 12, 205, 30, 500, 1.18, 0.54),
     ("fennec", "Fennec", "SMG", "SMG", "vector", "full-auto", "S", "S", 1110, 23, 11, 198, 25, 480, 1.35, 0.56),
     ("cx9", "CX-9", "SMG", "SMG", "vector", "full-auto", "S", "A", 1030, 23, 12, 195, 25, 495, 1.24, 0.52),
-    ("vmp", "VMP", "SMG", "SMG", "vector", "full-auto", "S", "A", 910, 25, 13, 198, 34, 515, 1.12, 0.50),
-    ("statichv", "Static HV", "SMG", "SMG", "p90", "full-auto", "A", "A", 940, 24, 13, 202, 42, 520, 1.08, 0.49),
+    ("vmp", "VMP", "SMG", "SMG", "vector", "full-auto", "S", "A", 910, 25, 13, 198, 40, 520, 1.10, 0.48),
+    ("statichv", "Static HV", "SMG", "SMG", "p90", "full-auto", "S", "A", 940, 25, 14, 202, 50, 530, 1.04, 0.46),
     ("cbr4", "CBR4", "SMG", "SMG", "p90", "full-auto", "A", "A", 800, 25, 15, 218, 50, 540, 1.04, 0.48),
     ("fsshurricane", "FSS Hurricane", "SMG", "SMG", "p90", "full-auto", "A", "A", 750, 27, 16, 220, 50, 550, 0.98, 0.46),
     ("bizon", "PP19 Bizon", "SMG", "SMG", "ak", "full-auto", "A", "A", 650, 30, 17, 222, 64, 555, 0.88, 0.44),
@@ -70,8 +72,9 @@ ROSTER = [
     ("msmc", "MSMC", "SMG", "SMG", "vector", "full-auto", "C", "C", 920, 26, 10, 195, 25, 470, 1.40, 0.58),
     ("hg40", "HG 40", "SMG", "SMG", "qq9", "full-auto", "C", "B", 670, 28, 17, 218, 32, 555, 0.92, 0.44),
 
-    # SNIPERS (13)
-    ("lw3tundra", "LW3-Tundra", "SNIPER", "Sniper", "dlq33", "bolt-action", "S", "S", 52, 91, 999, 385, 6, 1200, 2.30, 0.04),
+    # SNIPERS (14)
+    ("3linerifle", "3-Line Rifle", "SNIPER", "Sniper", "dlq33", "bolt-action", "S", "S", 50, 94, 999, 405, 5, 1220, 2.35, 0.04),
+    ("lw3tundra", "LW3-Tundra", "SNIPER", "Sniper", "dlq33", "bolt-action", "S", "S", 52, 91, 999, 385, 5, 1200, 2.30, 0.04),
     ("dlq33", "DL Q33", "SNIPER", "Sniper", "dlq33", "bolt-action", "S", "S", 48, 90, 999, 415, 6, 1150, 2.45, 0.04),
     ("locus", "Locus", "SNIPER", "Sniper", "dlq33", "bolt-action", "S", "A", 54, 95, 999, 395, 6, 1120, 2.35, 0.04),
     ("hdr", "HDR", "SNIPER", "Sniper", "dlq33", "bolt-action", "A", "S", 42, 95, 999, 465, 5, 1320, 2.60, 0.03),
@@ -250,13 +253,13 @@ ECOSYSTEM_MAP = {
     "grav": "bocw", "mac10": "bocw", "ots9": "bocw", "lapa": "bocw", "ksp45": "bocw",
     "ppsh41": "bocw", "lw3tundra": "bocw", "zrg20mm": "bocw", "type63": "bocw",
     # Vanguard
-    "bp50": "vanguard", "mg42": "vanguard", "machinepistol": "vanguard", "dobvra": "vanguard",
+    "bp50": "vanguard", "mg42": "vanguard", "machinepistol": "vanguard", "dobvra": "vanguard", "3linerifle": "vanguard",
     # MWII / MWIII
-    "fsshurricane": "mw2_mw3", "bal27": "mw2_mw3", "statichv": "mw2_mw3", "iso": "mw2_mw3",
-    "raalmg": "mw2_mw3", "bruenmk9": "mw2_mw3", "ram7": "mw2_mw3", "so14": "mw2_mw3",
+    "lachmann556": "mw2_mw3", "isohemlock": "mw2_mw3", "fsshurricane": "mw2_mw3", "bal27": "mw2_mw3", "statichv": "mw2_mw3", "iso": "mw2_mw3",
+    "raalmg": "mw2_mw3", "bruenmk9": "mw2_mw3", "so14": "mw2_mw3",
     "lms": "mw2_mw3", "vlkrogue": "mw2_mw3", "vmp": "bocw",
     # MW19
-    "m13": "mw19", "qq9": "mw19", "drh": "mw19", "uss9": "mw19", "kilo141": "mw19",
+    "m13": "mw19", "qq9": "mw19", "drh": "mw19", "uss9": "mw19", "ram7": "mw19", "kilo141": "mw19",
     "grau556": "mw19", "oden": "mw19", "asval": "mw19", "fennec": "mw19", "cx9": "mw19",
     "striker45": "mw19", "hdr": "mw19", "rytec": "mw19", "spr208": "mw19", "jak12": "mw19",
     "r90": "mw19", "deagle": "mw19"

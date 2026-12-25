@@ -2,6 +2,112 @@
   "season": "Season 11 (Dec 2026)",
   "weapons": [
     {
+      "id": "lachmann556",
+      "name": "Lachmann-556",
+      "class": "Assault Rifle",
+      "archetype": "AR",
+      "ecosystem": "mw2_mw3",
+      "modelArchetype": "m13",
+      "fireMode": "full-auto",
+      "mpTier": "S",
+      "brTier": "S",
+      "verified": false,
+      "verifiedBuild": false,
+      "attachmentsSource": "ecosystem_fallback",
+      "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
+      "baseStats": {
+        "rpm": 725,
+        "adsTimeMs": 255,
+        "sprintToFireMs": 148,
+        "reloadTimeMs": 2150,
+        "magSize": 30,
+        "movementSpeedMs": 6.35,
+        "adsMovementSpeedMs": 3.17,
+        "bulletSpeedMs": 690,
+        "adsSpreadScore": 0.37,
+        "hipfireSpreadScore": 2.9,
+        "verticalRecoil": 0.92,
+        "horizontalRecoil": 0.75,
+        "hitFlinch": 0.82
+      },
+      "damageRanges": [
+        {
+          "maxMeters": 22,
+          "damage": 28
+        },
+        {
+          "maxMeters": 38,
+          "damage": 24
+        },
+        {
+          "maxMeters": 999,
+          "damage": 20
+        }
+      ],
+      "hitboxMultipliers": {
+        "head": 1.45,
+        "upperChest": 1.1,
+        "lowerChest": 1.0,
+        "arms": 1.0,
+        "legs": 0.9
+      },
+      "attachmentPool": "AR",
+      "perfectBuilds": {}
+    },
+    {
+      "id": "isohemlock",
+      "name": "ISO Hemlock",
+      "class": "Assault Rifle",
+      "archetype": "AR",
+      "ecosystem": "mw2_mw3",
+      "modelArchetype": "m13",
+      "fireMode": "full-auto",
+      "mpTier": "S",
+      "brTier": "S",
+      "verified": false,
+      "verifiedBuild": false,
+      "attachmentsSource": "ecosystem_fallback",
+      "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
+      "baseStats": {
+        "rpm": 625,
+        "adsTimeMs": 262,
+        "sprintToFireMs": 152,
+        "reloadTimeMs": 2150,
+        "magSize": 30,
+        "movementSpeedMs": 6.35,
+        "adsMovementSpeedMs": 3.17,
+        "bulletSpeedMs": 710,
+        "adsSpreadScore": 0.35,
+        "hipfireSpreadScore": 2.9,
+        "verticalRecoil": 0.88,
+        "horizontalRecoil": 0.72,
+        "hitFlinch": 0.82
+      },
+      "damageRanges": [
+        {
+          "maxMeters": 24,
+          "damage": 30
+        },
+        {
+          "maxMeters": 42,
+          "damage": 25
+        },
+        {
+          "maxMeters": 999,
+          "damage": 22
+        }
+      ],
+      "hitboxMultipliers": {
+        "head": 1.45,
+        "upperChest": 1.1,
+        "lowerChest": 1.0,
+        "arms": 1.0,
+        "legs": 0.9
+      },
+      "attachmentPool": "AR",
+      "perfectBuilds": {}
+    },
+    {
       "id": "m13",
       "name": "M13",
       "class": "Assault Rifle",
@@ -1331,11 +1437,11 @@
       "name": "RAM-7",
       "class": "Assault Rifle",
       "archetype": "AR",
-      "ecosystem": "mw2_mw3",
+      "ecosystem": "mw19",
       "modelArchetype": "bullpup",
       "fireMode": "full-auto",
-      "mpTier": "A",
-      "brTier": "A",
+      "mpTier": "S",
+      "brTier": "S",
       "verified": false,
       "verifiedBuild": false,
       "attachmentsSource": "ecosystem_fallback",
@@ -1348,25 +1454,25 @@
         "magSize": 30,
         "movementSpeedMs": 6.35,
         "adsMovementSpeedMs": 3.17,
-        "bulletSpeedMs": 665,
-        "adsSpreadScore": 0.4,
+        "bulletSpeedMs": 670,
+        "adsSpreadScore": 0.39,
         "hipfireSpreadScore": 2.9,
-        "verticalRecoil": 1.04,
-        "horizontalRecoil": 0.85,
+        "verticalRecoil": 1.02,
+        "horizontalRecoil": 0.84,
         "hitFlinch": 0.82
       },
       "damageRanges": [
         {
-          "maxMeters": 19,
-          "damage": 25
+          "maxMeters": 20,
+          "damage": 26
         },
         {
-          "maxMeters": 33,
-          "damage": 21
+          "maxMeters": 35,
+          "damage": 22
         },
         {
           "maxMeters": 999,
-          "damage": 18
+          "damage": 19
         }
       ],
       "hitboxMultipliers": {
@@ -1663,14 +1769,14 @@
         "adsTimeMs": 198,
         "sprintToFireMs": 115,
         "reloadTimeMs": 1800,
-        "magSize": 34,
+        "magSize": 40,
         "movementSpeedMs": 6.9,
         "adsMovementSpeedMs": 4.28,
-        "bulletSpeedMs": 515,
-        "adsSpreadScore": 0.5,
+        "bulletSpeedMs": 520,
+        "adsSpreadScore": 0.48,
         "hipfireSpreadScore": 2.1,
-        "verticalRecoil": 1.12,
-        "horizontalRecoil": 0.92,
+        "verticalRecoil": 1.1,
+        "horizontalRecoil": 0.9,
         "hitFlinch": 0.82
       },
       "damageRanges": [
@@ -1705,7 +1811,7 @@
       "ecosystem": "mw2_mw3",
       "modelArchetype": "p90",
       "fireMode": "full-auto",
-      "mpTier": "A",
+      "mpTier": "S",
       "brTier": "A",
       "verified": false,
       "verifiedBuild": false,
@@ -1716,28 +1822,28 @@
         "adsTimeMs": 202,
         "sprintToFireMs": 117,
         "reloadTimeMs": 1800,
-        "magSize": 42,
+        "magSize": 50,
         "movementSpeedMs": 6.9,
         "adsMovementSpeedMs": 4.28,
-        "bulletSpeedMs": 520,
-        "adsSpreadScore": 0.49,
+        "bulletSpeedMs": 530,
+        "adsSpreadScore": 0.46,
         "hipfireSpreadScore": 2.1,
-        "verticalRecoil": 1.08,
-        "horizontalRecoil": 0.89,
+        "verticalRecoil": 1.04,
+        "horizontalRecoil": 0.85,
         "hitFlinch": 0.82
       },
       "damageRanges": [
         {
-          "maxMeters": 13,
-          "damage": 24
+          "maxMeters": 14,
+          "damage": 25
         },
         {
-          "maxMeters": 23,
-          "damage": 20
+          "maxMeters": 24,
+          "damage": 21
         },
         {
           "maxMeters": 999,
-          "damage": 17
+          "damage": 18
         }
       ],
       "hitboxMultipliers": {
@@ -2758,6 +2864,51 @@
       "perfectBuilds": {}
     },
     {
+      "id": "3linerifle",
+      "name": "3-Line Rifle",
+      "class": "Sniper",
+      "archetype": "SNIPER",
+      "ecosystem": "vanguard",
+      "modelArchetype": "dlq33",
+      "fireMode": "bolt-action",
+      "mpTier": "S",
+      "brTier": "S",
+      "verified": false,
+      "verifiedBuild": false,
+      "attachmentsSource": "ecosystem_fallback",
+      "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
+      "baseStats": {
+        "rpm": 50,
+        "adsTimeMs": 405,
+        "sprintToFireMs": 235,
+        "reloadTimeMs": 2850,
+        "magSize": 5,
+        "movementSpeedMs": 5.65,
+        "adsMovementSpeedMs": 2.37,
+        "bulletSpeedMs": 1220,
+        "adsSpreadScore": 0.04,
+        "hipfireSpreadScore": 5.2,
+        "verticalRecoil": 2.35,
+        "horizontalRecoil": 1.93,
+        "hitFlinch": 1.55
+      },
+      "damageRanges": [
+        {
+          "maxMeters": 999,
+          "damage": 94
+        }
+      ],
+      "hitboxMultipliers": {
+        "head": 3.4,
+        "upperChest": 1.45,
+        "lowerChest": 1.2,
+        "arms": 1.1,
+        "legs": 0.9
+      },
+      "attachmentPool": "SNIPER",
+      "perfectBuilds": {}
+    },
+    {
       "id": "lw3tundra",
       "name": "LW3-Tundra",
       "class": "Sniper",
@@ -2776,7 +2927,7 @@
         "adsTimeMs": 385,
         "sprintToFireMs": 223,
         "reloadTimeMs": 2850,
-        "magSize": 6,
+        "magSize": 5,
         "movementSpeedMs": 5.65,
         "adsMovementSpeedMs": 2.37,
         "bulletSpeedMs": 1200,

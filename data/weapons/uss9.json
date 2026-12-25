@@ -90,6 +90,25 @@
           "adsTimePct": 10,
           "movementSpeedPct": -3
         }
+      },
+      {
+        "id": "uss_bar_firstresp",
+        "name": "First Responder",
+        "visualType": "barrel_short",
+        "pros": [
+          "+18% Damage Range",
+          "-6% ADS Time",
+          "+3% Movement Speed"
+        ],
+        "cons": [
+          "+6% Vertical Recoil"
+        ],
+        "modifiers": {
+          "rangePct": 18,
+          "adsTimePct": -6,
+          "movementSpeedPct": 3,
+          "verticalRecoilPct": 6
+        }
       }
     ],
     "optic": [
@@ -109,6 +128,27 @@
       }
     ],
     "stock": [
+      {
+        "id": "uss_stk_none",
+        "name": "No Stock",
+        "visualType": "stock_none",
+        "pros": [
+          "-14% ADS Time",
+          "+5% Movement Speed",
+          "+14% ADS Strafe"
+        ],
+        "cons": [
+          "+14% Vertical Recoil",
+          "+12% Hit Flinch"
+        ],
+        "modifiers": {
+          "adsTimePct": -14,
+          "movementSpeedPct": 5,
+          "adsMovementSpeedPct": 14,
+          "verticalRecoilPct": 14,
+          "hitFlinchPct": 12
+        }
+      },
       {
         "id": "uss_stk_ultra",
         "name": "Ultralight Hollow",
@@ -229,11 +269,11 @@
       "equipped": {
         "muzzle": "uss_muz_mono",
         "barrel": "uss_bar_carbine",
-        "stock": "uss_stk_ultra",
+        "stock": "uss_stk_none",
         "ammunition": "uss_mag_41ae",
         "rear_grip": "uss_grp_gran"
       },
-      "why": "Dominant Season 11 USS 9: .41 AE 32-Round 3-tap range + FSS Carbine Pro + Ultralight Hollow strafe."
+      "why": "Dominant Season 11 USS 9: Monolithic + FSS Carbine Pro + No Stock mobility + .41 AE 32-Round 3-tap range."
     },
     "BR_250": {
       "verified": true,

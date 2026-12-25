@@ -1,0 +1,409 @@
+{
+  "id": "statichv",
+  "name": "Static HV",
+  "class": "SMG",
+  "archetype": "SMG",
+  "ecosystem": "mw2_mw3",
+  "fireMode": "full-auto",
+  "mpTier": "S",
+  "brTier": "A",
+  "verified": false,
+  "verifiedBuild": true,
+  "attachmentsSource": "verified",
+  "patchVersion": "Season 11 (Dec 2026) \u2014 Verified Attachments & Builds (Estimated Stats)",
+  "baseStats": {
+    "rpm": 940,
+    "adsTimeMs": 202,
+    "sprintToFireMs": 112,
+    "reloadTimeMs": 2050,
+    "magSize": 50,
+    "movementSpeedMs": 6.88,
+    "adsMovementSpeedMs": 4.15,
+    "bulletSpeedMs": 530,
+    "adsSpreadScore": 0.46,
+    "hipfireSpreadScore": 2.05,
+    "verticalRecoil": 1.04,
+    "horizontalRecoil": 0.9,
+    "hitFlinch": 0.78
+  },
+  "damageRanges": [
+    {
+      "maxMeters": 14,
+      "damage": 25
+    },
+    {
+      "maxMeters": 24,
+      "damage": 21
+    },
+    {
+      "maxMeters": 999,
+      "damage": 17
+    }
+  ],
+  "hitboxMultipliers": {
+    "head": 1.38,
+    "upperChest": 1.12,
+    "lowerChest": 1.0,
+    "arms": 1.0,
+    "legs": 0.88
+  },
+  "attachments": {
+    "muzzle": [
+      {
+        "id": "shv_muz_polarfire",
+        "name": "Polarfire-S",
+        "visualType": "suppressor_long",
+        "pros": [
+          "Silenced",
+          "+24% Damage Range",
+          "+22% Bullet Speed"
+        ],
+        "cons": [
+          "+8% ADS Time"
+        ],
+        "modifiers": {
+          "rangePct": 24,
+          "bulletSpeedPct": 22,
+          "adsTimePct": 8,
+          "silenced": true
+        }
+      }
+    ],
+    "barrel": [
+      {
+        "id": "shv_bar_garrote",
+        "name": "Garrote-8 Long Barrel",
+        "visualType": "barrel_long",
+        "pros": [
+          "+28% Damage Range",
+          "+24% Bullet Speed",
+          "-10% Vertical Recoil"
+        ],
+        "cons": [
+          "+10% ADS Time",
+          "-2% Movement Speed"
+        ],
+        "modifiers": {
+          "rangePct": 28,
+          "bulletSpeedPct": 24,
+          "verticalRecoilPct": -10,
+          "adsTimePct": 10,
+          "movementSpeedPct": -2
+        }
+      },
+      {
+        "id": "shv_bar_supesil",
+        "name": "Supe-SIL Suppressed Barrel",
+        "visualType": "barrel_silenced",
+        "pros": [
+          "Integrated Suppressor",
+          "+20% Damage Range",
+          "-10% Vertical Recoil",
+          "+16% Bullet Speed"
+        ],
+        "cons": [
+          "+7% ADS Time",
+          "Locks Muzzle Slot"
+        ],
+        "modifiers": {
+          "rangePct": 20,
+          "verticalRecoilPct": -10,
+          "bulletSpeedPct": 16,
+          "adsTimePct": 7,
+          "silenced": true
+        },
+        "conflictsWith": [
+          "muzzle"
+        ]
+      },
+      {
+        "id": "shv_bar_auger",
+        "name": "Auger 840 Light Barrel",
+        "visualType": "barrel_short",
+        "pros": [
+          "-12% ADS Time",
+          "+4% Movement Speed"
+        ],
+        "cons": [
+          "-12% Damage Range",
+          "+8% Vertical Recoil"
+        ],
+        "modifiers": {
+          "adsTimePct": -12,
+          "movementSpeedPct": 4,
+          "rangePct": -12,
+          "verticalRecoilPct": 8
+        }
+      }
+    ],
+    "optic": [
+      {
+        "id": "shv_opt_reddot",
+        "name": "Classic Red Dot Sight",
+        "visualType": "optic_reddot",
+        "pros": [
+          "Clean 1x Sight"
+        ],
+        "cons": [
+          "+2% ADS Time"
+        ],
+        "modifiers": {
+          "adsTimePct": 2
+        }
+      }
+    ],
+    "stock": [
+      {
+        "id": "shv_stk_none",
+        "name": "No Stock",
+        "visualType": "stock_none",
+        "pros": [
+          "-14% ADS Time",
+          "+5% Movement Speed",
+          "+14% ADS Strafe"
+        ],
+        "cons": [
+          "+14% Vertical Recoil",
+          "+12% Hit Flinch"
+        ],
+        "modifiers": {
+          "adsTimePct": -14,
+          "movementSpeedPct": 5,
+          "adsMovementSpeedPct": 14,
+          "verticalRecoilPct": 14,
+          "hitFlinchPct": 12
+        }
+      },
+      {
+        "id": "shv_stk_hive",
+        "name": "SL Tac Hive V.4 Stock",
+        "visualType": "stock_heavy",
+        "pros": [
+          "-14% Vertical Recoil",
+          "-12% Horizontal Recoil",
+          "-16% Hit Flinch"
+        ],
+        "cons": [
+          "+6% ADS Time"
+        ],
+        "modifiers": {
+          "verticalRecoilPct": -14,
+          "horizontalRecoilPct": -12,
+          "hitFlinchPct": -16,
+          "adsTimePct": 6
+        }
+      }
+    ],
+    "perk": [
+      {
+        "id": "shv_prk_akimbo",
+        "name": "Akimbo",
+        "visualType": "none",
+        "pros": [
+          "Dual Wield +40% Fire Output"
+        ],
+        "cons": [
+          "+45% Hipfire Spread"
+        ],
+        "modifiers": {
+          "rpmPct": 40,
+          "hipfireSpreadPct": 45
+        }
+      },
+      {
+        "id": "shv_prk_sleight",
+        "name": "Sleight of Hand",
+        "visualType": "none",
+        "pros": [
+          "-18% Reload Time"
+        ],
+        "cons": [],
+        "modifiers": {
+          "reloadTimePct": -18
+        }
+      }
+    ],
+    "laser": [
+      {
+        "id": "shv_las_kimura",
+        "name": "Kimura RYL33 Laser Light",
+        "visualType": "laser_green",
+        "pros": [
+          "-10% ADS Time",
+          "-14% ADS Spread",
+          "-14% Sprint-to-Fire"
+        ],
+        "cons": [
+          "Visible Laser"
+        ],
+        "modifiers": {
+          "adsTimePct": -10,
+          "adsSpreadPct": -14,
+          "sprintToFirePct": -14
+        }
+      }
+    ],
+    "underbarrel": [
+      {
+        "id": "shv_ub_ripper56",
+        "name": "FTAC Ripper 56",
+        "visualType": "grip_vertical",
+        "pros": [
+          "-12% Vertical Recoil",
+          "-12% ADS Spread",
+          "-10% Horizontal Recoil"
+        ],
+        "cons": [
+          "+6% ADS Time"
+        ],
+        "modifiers": {
+          "verticalRecoilPct": -12,
+          "adsSpreadPct": -12,
+          "horizontalRecoilPct": -10,
+          "adsTimePct": 6
+        }
+      },
+      {
+        "id": "shv_ub_paracord",
+        "name": "Paracord Grip",
+        "visualType": "grip_angled",
+        "pros": [
+          "-14% Horizontal Recoil",
+          "+8% ADS Strafe",
+          "-10% Sprint-to-Fire"
+        ],
+        "cons": [],
+        "modifiers": {
+          "horizontalRecoilPct": -14,
+          "adsMovementSpeedPct": 8,
+          "sprintToFirePct": -10
+        }
+      },
+      {
+        "id": "shv_ub_opx9",
+        "name": "OP-X9",
+        "visualType": "grip_stubby",
+        "pros": [
+          "-16% Hipfire Spread",
+          "-10% Vertical Recoil"
+        ],
+        "cons": [
+          "+5% ADS Time"
+        ],
+        "modifiers": {
+          "hipfireSpreadPct": -16,
+          "verticalRecoilPct": -10,
+          "adsTimePct": 5
+        }
+      }
+    ],
+    "ammunition": [
+      {
+        "id": "shv_mag_fast",
+        "name": "50 Round Fast Mag",
+        "visualType": "mag_standard",
+        "pros": [
+          "-15% Reload Time"
+        ],
+        "cons": [],
+        "modifiers": {
+          "magSizeSet": 50,
+          "reloadTimePct": -15
+        }
+      }
+    ],
+    "rear_grip": [
+      {
+        "id": "shv_grp_warcat",
+        "name": "Warcat 90 Grip",
+        "visualType": "grip_tape",
+        "pros": [
+          "-10% ADS Time",
+          "-12% Sprint-to-Fire",
+          "-8% Vertical Recoil"
+        ],
+        "cons": [
+          "+4% ADS Spread"
+        ],
+        "modifiers": {
+          "adsTimePct": -10,
+          "sprintToFirePct": -12,
+          "verticalRecoilPct": -8,
+          "adsSpreadPct": 4
+        }
+      },
+      {
+        "id": "shv_grp_thar",
+        "name": "Thar-V1.2 Grip",
+        "visualType": "grip_tape",
+        "pros": [
+          "-14% ADS Spread",
+          "-12% Horizontal Recoil"
+        ],
+        "cons": [
+          "-3% ADS Strafe"
+        ],
+        "modifiers": {
+          "adsSpreadPct": -14,
+          "horizontalRecoilPct": -12,
+          "adsMovementSpeedPct": -3
+        }
+      }
+    ]
+  },
+  "perfectBuilds": {
+    "MP": {
+      "verified": true,
+      "equipped": {
+        "muzzle": "shv_muz_polarfire",
+        "barrel": "shv_bar_garrote",
+        "laser": "shv_las_kimura",
+        "underbarrel": "shv_ub_ripper56",
+        "rear_grip": "shv_grp_warcat"
+      },
+      "why": "S-Tier 50-round Static HV: Polarfire-S + Garrote-8 range + Kimura RYL33 & Warcat 90 snap."
+    },
+    "BR_250": {
+      "verified": true,
+      "equipped": {
+        "barrel": "shv_bar_supesil",
+        "stock": "shv_stk_hive",
+        "laser": "shv_las_kimura",
+        "underbarrel": "shv_ub_paracord",
+        "rear_grip": "shv_grp_thar"
+      },
+      "why": "Integrated Supe-SIL stealth + SL Tac Hive stability with 50-rd mag for BR."
+    },
+    "BR_300": {
+      "verified": true,
+      "equipped": {
+        "barrel": "shv_bar_supesil",
+        "stock": "shv_stk_hive",
+        "laser": "shv_las_kimura",
+        "underbarrel": "shv_ub_paracord",
+        "rear_grip": "shv_grp_thar"
+      },
+      "why": "50-round integrated-suppressor beam built to shred 300 HP Kinetic close-mid."
+    }
+  },
+  "modelUrl": "./assets/models/archetypes/p90.glb",
+  "modelTransform": {
+    "rotationDeg": [
+      0,
+      0,
+      0
+    ],
+    "scale": 0.9,
+    "offset": [
+      -0.15,
+      0,
+      0
+    ]
+  },
+  "modelCredit": {
+    "title": "FN P90 SMG",
+    "author": "datucarl",
+    "url": "https://sketchfab.com/3d-models/none-39ef289b3e4247f28950cf63b1a175dd",
+    "license": "CC Attribution"
+  }
+}

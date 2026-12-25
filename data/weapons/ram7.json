@@ -1,0 +1,293 @@
+{
+  "id": "ram7",
+  "name": "RAM-7",
+  "class": "Assault Rifle",
+  "archetype": "AR",
+  "ecosystem": "mw19",
+  "fireMode": "full-auto",
+  "mpTier": "S",
+  "brTier": "S",
+  "verified": false,
+  "verifiedBuild": true,
+  "attachmentsSource": "verified",
+  "patchVersion": "Season 11 (Dec 2026) \u2014 Verified Attachments & Builds (Estimated Stats)",
+  "baseStats": {
+    "rpm": 860,
+    "adsTimeMs": 250,
+    "sprintToFireMs": 140,
+    "reloadTimeMs": 2100,
+    "magSize": 30,
+    "movementSpeedMs": 6.45,
+    "adsMovementSpeedMs": 3.4,
+    "bulletSpeedMs": 670,
+    "adsSpreadScore": 0.39,
+    "hipfireSpreadScore": 2.7,
+    "verticalRecoil": 1.02,
+    "horizontalRecoil": 0.88,
+    "hitFlinch": 0.8
+  },
+  "damageRanges": [
+    {
+      "maxMeters": 20,
+      "damage": 26
+    },
+    {
+      "maxMeters": 36,
+      "damage": 22
+    },
+    {
+      "maxMeters": 999,
+      "damage": 19
+    }
+  ],
+  "hitboxMultipliers": {
+    "head": 1.48,
+    "upperChest": 1.12,
+    "lowerChest": 1.0,
+    "arms": 1.0,
+    "legs": 0.9
+  },
+  "attachments": {
+    "muzzle": [
+      {
+        "id": "ram_muz_tac",
+        "name": "Tactical Suppressor",
+        "visualType": "suppressor_short",
+        "pros": [
+          "Silenced",
+          "-4% ADS Spread"
+        ],
+        "cons": [
+          "+4% ADS Time"
+        ],
+        "modifiers": {
+          "adsSpreadPct": -4,
+          "adsTimePct": 4,
+          "silenced": true
+        }
+      },
+      {
+        "id": "ram_muz_flash",
+        "name": "MIP Light Flash Guard",
+        "visualType": "flash_hider",
+        "pros": [
+          "-12% ADS Spread",
+          "-10% Hipfire Spread"
+        ],
+        "cons": [
+          "+4% ADS Time"
+        ],
+        "modifiers": {
+          "adsSpreadPct": -12,
+          "hipfireSpreadPct": -10,
+          "adsTimePct": 4
+        }
+      }
+    ],
+    "barrel": [
+      {
+        "id": "ram_bar_ranger",
+        "name": "FSS Ranger",
+        "visualType": "barrel_long",
+        "pros": [
+          "+32% Damage Range",
+          "+28% Bullet Speed",
+          "-14% Vertical Recoil",
+          "-12% ADS Spread"
+        ],
+        "cons": [
+          "+12% ADS Time",
+          "-3% Movement Speed"
+        ],
+        "modifiers": {
+          "rangePct": 32,
+          "bulletSpeedPct": 28,
+          "verticalRecoilPct": -14,
+          "adsSpreadPct": -12,
+          "adsTimePct": 12,
+          "movementSpeedPct": -3
+        }
+      }
+    ],
+    "optic": [
+      {
+        "id": "ram_opt_reddot",
+        "name": "Classic Red Dot Sight",
+        "visualType": "optic_reddot",
+        "pros": [
+          "Clean 1x Sight"
+        ],
+        "cons": [
+          "+2% ADS Time"
+        ],
+        "modifiers": {
+          "adsTimePct": 2
+        }
+      }
+    ],
+    "stock": [
+      {
+        "id": "ram_stk_xrk",
+        "name": "XRK Melee Stock",
+        "visualType": "stock_skeleton",
+        "pros": [
+          "-12% ADS Time",
+          "+12% ADS Strafe",
+          "+4% Movement Speed"
+        ],
+        "cons": [
+          "+10% Hit Flinch"
+        ],
+        "modifiers": {
+          "adsTimePct": -12,
+          "adsMovementSpeedPct": 12,
+          "movementSpeedPct": 4,
+          "hitFlinchPct": 10
+        }
+      }
+    ],
+    "perk": [
+      {
+        "id": "ram_prk_fmj",
+        "name": "FMJ",
+        "visualType": "none",
+        "pros": [
+          "Wallbang Penetration",
+          "+6% Bullet Speed"
+        ],
+        "cons": [],
+        "modifiers": {
+          "bulletSpeedPct": 6
+        }
+      }
+    ],
+    "laser": [
+      {
+        "id": "ram_las_owc",
+        "name": "OWC Laser - Tactical",
+        "visualType": "laser_green",
+        "pros": [
+          "-8% ADS Time",
+          "-12% ADS Spread"
+        ],
+        "cons": [
+          "Visible ADS Laser"
+        ],
+        "modifiers": {
+          "adsTimePct": -8,
+          "adsSpreadPct": -12
+        }
+      }
+    ],
+    "underbarrel": [
+      {
+        "id": "ram_ub_tac",
+        "name": "Tactical Foregrip",
+        "visualType": "grip_angled",
+        "pros": [
+          "-14% ADS Spread",
+          "-10% Horizontal Recoil"
+        ],
+        "cons": [
+          "-3% ADS Strafe"
+        ],
+        "modifiers": {
+          "adsSpreadPct": -14,
+          "horizontalRecoilPct": -10,
+          "adsMovementSpeedPct": -3
+        }
+      }
+    ],
+    "ammunition": [
+      {
+        "id": "ram_mag_50",
+        "name": "50 Round Reload",
+        "visualType": "mag_extended",
+        "pros": [
+          "50 Round Capacity"
+        ],
+        "cons": [
+          "+6% ADS Time",
+          "+10% Reload Time"
+        ],
+        "modifiers": {
+          "magSizeSet": 50,
+          "adsTimePct": 6,
+          "reloadTimePct": 10
+        }
+      }
+    ],
+    "rear_grip": [
+      {
+        "id": "ram_grp_gran",
+        "name": "Granulated Grip Tape",
+        "visualType": "grip_tape",
+        "pros": [
+          "-14% ADS Spread"
+        ],
+        "cons": [
+          "-4% ADS Strafe"
+        ],
+        "modifiers": {
+          "adsSpreadPct": -14,
+          "adsMovementSpeedPct": -4
+        }
+      }
+    ]
+  },
+  "perfectBuilds": {
+    "MP": {
+      "verified": true,
+      "equipped": {
+        "muzzle": "ram_muz_tac",
+        "barrel": "ram_bar_ranger",
+        "stock": "ram_stk_xrk",
+        "ammunition": "ram_mag_50",
+        "rear_grip": "ram_grp_gran"
+      },
+      "why": "S-Tier RAM-7: Tactical Suppressor + FSS Ranger + XRK Melee Stock agility + 50 Round Reload + Granulated BSA."
+    },
+    "BR_250": {
+      "verified": true,
+      "equipped": {
+        "muzzle": "ram_muz_tac",
+        "barrel": "ram_bar_ranger",
+        "underbarrel": "ram_ub_tac",
+        "ammunition": "ram_mag_50",
+        "rear_grip": "ram_grp_gran"
+      },
+      "why": "50-round pinpoint bullpup beam for BR 250 HP mid-long engagements."
+    },
+    "BR_300": {
+      "verified": true,
+      "equipped": {
+        "muzzle": "ram_muz_tac",
+        "barrel": "ram_bar_ranger",
+        "underbarrel": "ram_ub_tac",
+        "ammunition": "ram_mag_50",
+        "rear_grip": "ram_grp_gran"
+      },
+      "why": "High-RPM 50-round Kinetic Overcharger laser with minimal horizontal bounce."
+    }
+  },
+  "modelUrl": "./assets/models/archetypes/bullpup.glb",
+  "modelTransform": {
+    "rotationDeg": [
+      0,
+      90,
+      0
+    ],
+    "scale": 0.9,
+    "offset": [
+      -0.15,
+      0,
+      0
+    ]
+  },
+  "modelCredit": {
+    "title": "Burst Assault Rifle (FAMAS)",
+    "author": "Ultra Magnus",
+    "url": "https://sketchfab.com/3d-models/none-6a573c19b8f74595894826f81be50ef7",
+    "license": "CC Attribution"
+  }
+}

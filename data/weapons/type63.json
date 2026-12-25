@@ -1,0 +1,448 @@
+{
+  "id": "type63",
+  "name": "Type 63",
+  "class": "Marksman",
+  "archetype": "MARKSMAN",
+  "ecosystem": "bocw",
+  "fireMode": "full-auto",
+  "mpTier": "S",
+  "brTier": "S",
+  "verified": false,
+  "verifiedBuild": true,
+  "attachmentsSource": "verified",
+  "patchVersion": "Season 11 (Dec 2026) \u2014 Verified Attachments & Builds (Estimated Stats)",
+  "baseStats": {
+    "rpm": 350,
+    "adsTimeMs": 265,
+    "sprintToFireMs": 150,
+    "reloadTimeMs": 2250,
+    "magSize": 20,
+    "movementSpeedMs": 6.3,
+    "adsMovementSpeedMs": 3.1,
+    "bulletSpeedMs": 920,
+    "adsSpreadScore": 0.14,
+    "hipfireSpreadScore": 3.4,
+    "verticalRecoil": 1.25,
+    "horizontalRecoil": 0.72,
+    "hitFlinch": 0.9
+  },
+  "damageRanges": [
+    {
+      "maxMeters": 34,
+      "damage": 56
+    },
+    {
+      "maxMeters": 56,
+      "damage": 48
+    },
+    {
+      "maxMeters": 999,
+      "damage": 42
+    }
+  ],
+  "hitboxMultipliers": {
+    "head": 2.15,
+    "upperChest": 1.25,
+    "lowerChest": 1.0,
+    "arms": 1.0,
+    "legs": 0.9
+  },
+  "attachments": {
+    "muzzle": [
+      {
+        "id": "t63_muz_gru",
+        "name": "GRU Silencer",
+        "visualType": "suppressor_long",
+        "pros": [
+          "Silenced",
+          "-12% Vertical Recoil",
+          "+15% Damage Range"
+        ],
+        "cons": [
+          "+6% ADS Time"
+        ],
+        "modifiers": {
+          "verticalRecoilPct": -12,
+          "rangePct": 15,
+          "adsTimePct": 6,
+          "silenced": true
+        }
+      },
+      {
+        "id": "t63_muz_sil",
+        "name": "Silencer",
+        "visualType": "suppressor_short",
+        "pros": [
+          "Silenced"
+        ],
+        "cons": [
+          "-8% Bullet Speed"
+        ],
+        "modifiers": {
+          "bulletSpeedPct": -8,
+          "silenced": true
+        }
+      }
+    ],
+    "barrel": [
+      {
+        "id": "t63_bar_tit",
+        "name": "16.4\" Titanium",
+        "visualType": "barrel_short",
+        "pros": [
+          "+12% Fire Rate",
+          "+18% Bullet Speed"
+        ],
+        "cons": [
+          "-10% Damage Range"
+        ],
+        "modifiers": {
+          "rpmPct": 12,
+          "bulletSpeedPct": 18,
+          "rangePct": -10
+        }
+      },
+      {
+        "id": "t63_bar_strike",
+        "name": "18.3\" Strike Team",
+        "visualType": "barrel_long",
+        "pros": [
+          "+8% Fire Rate",
+          "+22% Bullet Speed",
+          "+15% Damage Range"
+        ],
+        "cons": [
+          "+6% ADS Time"
+        ],
+        "modifiers": {
+          "rpmPct": 8,
+          "bulletSpeedPct": 22,
+          "rangePct": 15,
+          "adsTimePct": 6
+        }
+      },
+      {
+        "id": "t63_bar_tf",
+        "name": "21.5\" Task Force",
+        "visualType": "barrel_long",
+        "pros": [
+          "+32% Damage Range",
+          "+30% Bullet Speed",
+          "+8% Damage"
+        ],
+        "cons": [
+          "+12% Vertical Recoil",
+          "+8% ADS Time"
+        ],
+        "modifiers": {
+          "rangePct": 32,
+          "bulletSpeedPct": 30,
+          "damagePct": 8,
+          "verticalRecoilPct": 12,
+          "adsTimePct": 8
+        }
+      }
+    ],
+    "optic": [
+      {
+        "id": "t63_opt_reddot",
+        "name": "Classic Red Dot Sight",
+        "visualType": "optic_reddot",
+        "pros": [
+          "Clean 1x Sight"
+        ],
+        "cons": [
+          "+2% ADS Time"
+        ],
+        "modifiers": {
+          "adsTimePct": 2
+        }
+      }
+    ],
+    "stock": [
+      {
+        "id": "t63_stk_kgb",
+        "name": "KGB Pad",
+        "visualType": "stock_skeleton",
+        "pros": [
+          "-12% Sprint-to-Fire",
+          "+14% ADS Strafe",
+          "-10% Hit Flinch"
+        ],
+        "cons": [
+          "+8% Hipfire Spread"
+        ],
+        "modifiers": {
+          "sprintToFirePct": -12,
+          "adsMovementSpeedPct": 14,
+          "hitFlinchPct": -10,
+          "hipfireSpreadPct": 8
+        }
+      },
+      {
+        "id": "t63_stk_bandit",
+        "name": "Bandit Stock",
+        "visualType": "stock_heavy",
+        "pros": [
+          "-18% Hit Flinch",
+          "-12% Vertical Recoil"
+        ],
+        "cons": [
+          "+5% ADS Time"
+        ],
+        "modifiers": {
+          "hitFlinchPct": -18,
+          "verticalRecoilPct": -12,
+          "adsTimePct": 5
+        }
+      },
+      {
+        "id": "t63_stk_duster",
+        "name": "Duster Pad",
+        "visualType": "stock_skeleton",
+        "pros": [
+          "+5% Movement Speed",
+          "-8% ADS Time"
+        ],
+        "cons": [
+          "+8% Hit Flinch"
+        ],
+        "modifiers": {
+          "movementSpeedPct": 5,
+          "adsTimePct": -8,
+          "hitFlinchPct": 8
+        }
+      }
+    ],
+    "perk": [
+      {
+        "id": "t63_prk_sleight",
+        "name": "Sleight of Hand",
+        "visualType": "none",
+        "pros": [
+          "-18% Reload Time"
+        ],
+        "cons": [],
+        "modifiers": {
+          "reloadTimePct": -18
+        }
+      },
+      {
+        "id": "t63_prk_disable",
+        "name": "Disable",
+        "visualType": "none",
+        "pros": [
+          "Slows Hit Targets"
+        ],
+        "cons": [],
+        "modifiers": {}
+      }
+    ],
+    "laser": [
+      {
+        "id": "t63_las_aim",
+        "name": "Aim Assist Laser",
+        "visualType": "laser_green",
+        "pros": [
+          "-12% ADS Spread"
+        ],
+        "cons": [
+          "Visible ADS Laser"
+        ],
+        "modifiers": {
+          "adsSpreadPct": -12
+        }
+      }
+    ],
+    "underbarrel": [
+      {
+        "id": "t63_ub_spet",
+        "name": "Spetsnaz Ergonomic Grip",
+        "visualType": "grip_vertical",
+        "pros": [
+          "-14% Vertical Recoil",
+          "-12% Horizontal Recoil"
+        ],
+        "cons": [
+          "+5% ADS Time"
+        ],
+        "modifiers": {
+          "verticalRecoilPct": -14,
+          "horizontalRecoilPct": -12,
+          "adsTimePct": 5
+        }
+      },
+      {
+        "id": "t63_ub_bruiser",
+        "name": "Bruiser Grip",
+        "visualType": "grip_stubby",
+        "pros": [
+          "+4% Movement Speed",
+          "-16% Hipfire Spread"
+        ],
+        "cons": [
+          "+4% Vertical Recoil"
+        ],
+        "modifiers": {
+          "movementSpeedPct": 4,
+          "hipfireSpreadPct": -16,
+          "verticalRecoilPct": 4
+        }
+      }
+    ],
+    "ammunition": [
+      {
+        "id": "t63_mag_clamp",
+        "name": "GRU Mag Clamp",
+        "visualType": "mag_standard",
+        "pros": [
+          "20 Round Dual Clamp",
+          "-24% Reload Time"
+        ],
+        "cons": [],
+        "modifiers": {
+          "magSizeSet": 20,
+          "reloadTimePct": -24
+        }
+      },
+      {
+        "id": "t63_mag_30",
+        "name": "30 RND",
+        "visualType": "mag_extended",
+        "pros": [
+          "30 Round Capacity"
+        ],
+        "cons": [
+          "+5% ADS Time"
+        ],
+        "modifiers": {
+          "magSizeSet": 30,
+          "adsTimePct": 5
+        }
+      },
+      {
+        "id": "t63_mag_vdv35",
+        "name": "VDV 35 Rnd Fast Mag",
+        "visualType": "mag_extended",
+        "pros": [
+          "35 Round Fast Mag",
+          "-16% Reload Time"
+        ],
+        "cons": [
+          "+8% ADS Time"
+        ],
+        "modifiers": {
+          "magSizeSet": 35,
+          "reloadTimePct": -16,
+          "adsTimePct": 8
+        }
+      }
+    ],
+    "rear_grip": [
+      {
+        "id": "t63_grp_airborne",
+        "name": "Airborne Elastic Wrap",
+        "visualType": "grip_tape",
+        "pros": [
+          "-14% ADS Time",
+          "-30% Hit Flinch"
+        ],
+        "cons": [
+          "+6% Sprint-to-Fire"
+        ],
+        "modifiers": {
+          "adsTimePct": -14,
+          "hitFlinchPct": -30,
+          "sprintToFirePct": 6
+        }
+      },
+      {
+        "id": "t63_grp_field",
+        "name": "Field Tape",
+        "visualType": "grip_tape",
+        "pros": [
+          "-24% Hit Flinch"
+        ],
+        "cons": [
+          "+4% Sprint-to-Fire"
+        ],
+        "modifiers": {
+          "hitFlinchPct": -24,
+          "sprintToFirePct": 4
+        }
+      },
+      {
+        "id": "t63_grp_firm",
+        "name": "Firm Grip Tape",
+        "visualType": "grip_tape",
+        "pros": [
+          "-10% ADS Time",
+          "-18% Hit Flinch"
+        ],
+        "cons": [
+          "+4% Sprint-to-Fire"
+        ],
+        "modifiers": {
+          "adsTimePct": -10,
+          "hitFlinchPct": -18,
+          "sprintToFirePct": 4
+        }
+      }
+    ]
+  },
+  "perfectBuilds": {
+    "MP": {
+      "verified": true,
+      "equipped": {
+        "muzzle": "t63_muz_gru",
+        "barrel": "t63_bar_tit",
+        "stock": "t63_stk_kgb",
+        "ammunition": "t63_mag_clamp",
+        "rear_grip": "t63_grp_airborne"
+      },
+      "why": "S-Tier Ranked Type 63: 16.4\" Titanium 2-tap fire rate + GRU Silencer + KGB Pad strafe + Airborne Elastic -30% flinch."
+    },
+    "BR_250": {
+      "verified": true,
+      "equipped": {
+        "muzzle": "t63_muz_gru",
+        "barrel": "t63_bar_tf",
+        "stock": "t63_stk_bandit",
+        "ammunition": "t63_mag_vdv35",
+        "rear_grip": "t63_grp_airborne"
+      },
+      "why": "21.5\" Task Force velocity + 35-round VDV Fast Mag DMR shredder for BR."
+    },
+    "BR_300": {
+      "verified": true,
+      "equipped": {
+        "muzzle": "t63_muz_gru",
+        "barrel": "t63_bar_tf",
+        "stock": "t63_stk_bandit",
+        "ammunition": "t63_mag_vdv35",
+        "rear_grip": "t63_grp_airborne"
+      },
+      "why": "High-damage 35-round Kinetic armor shredder with near-zero flinch."
+    }
+  },
+  "modelUrl": "./assets/models/archetypes/marksman.glb",
+  "modelTransform": {
+    "rotationDeg": [
+      0,
+      0,
+      0
+    ],
+    "scale": 0.9,
+    "offset": [
+      -0.15,
+      0,
+      0
+    ]
+  },
+  "modelCredit": {
+    "title": "SKS Civilian Model",
+    "author": "calico16",
+    "url": "https://sketchfab.com/3d-models/none-e6427acd6cc54b588d13cfc12fd373d8",
+    "license": "CC Attribution"
+  }
+}

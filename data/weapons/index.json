@@ -164,6 +164,83 @@
       "verified": false,
       "verifiedBuild": true,
       "file": "./data/weapons/mg42.json"
+    },
+    {
+      "id": "lachmann556",
+      "name": "Lachmann-556",
+      "class": "Assault Rifle",
+      "archetype": "AR",
+      "ecosystem": "mw2_mw3",
+      "fireMode": "full-auto",
+      "verified": false,
+      "verifiedBuild": true,
+      "file": "./data/weapons/lachmann556.json"
+    },
+    {
+      "id": "isohemlock",
+      "name": "ISO Hemlock",
+      "class": "Assault Rifle",
+      "archetype": "AR",
+      "ecosystem": "mw2_mw3",
+      "fireMode": "full-auto",
+      "verified": false,
+      "verifiedBuild": true,
+      "file": "./data/weapons/isohemlock.json"
+    },
+    {
+      "id": "statichv",
+      "name": "Static HV",
+      "class": "SMG",
+      "archetype": "SMG",
+      "ecosystem": "mw2_mw3",
+      "fireMode": "full-auto",
+      "verified": false,
+      "verifiedBuild": true,
+      "file": "./data/weapons/statichv.json"
+    },
+    {
+      "id": "ram7",
+      "name": "RAM-7",
+      "class": "Assault Rifle",
+      "archetype": "AR",
+      "ecosystem": "mw19",
+      "fireMode": "full-auto",
+      "verified": false,
+      "verifiedBuild": true,
+      "file": "./data/weapons/ram7.json"
+    },
+    {
+      "id": "vmp",
+      "name": "VMP",
+      "class": "SMG",
+      "archetype": "SMG",
+      "ecosystem": "bocw",
+      "fireMode": "full-auto",
+      "verified": false,
+      "verifiedBuild": true,
+      "file": "./data/weapons/vmp.json"
+    },
+    {
+      "id": "type63",
+      "name": "Type 63",
+      "class": "Marksman",
+      "archetype": "MARKSMAN",
+      "ecosystem": "bocw",
+      "fireMode": "full-auto",
+      "verified": false,
+      "verifiedBuild": true,
+      "file": "./data/weapons/type63.json"
+    },
+    {
+      "id": "3linerifle",
+      "name": "3-Line Rifle",
+      "class": "Sniper",
+      "archetype": "SNIPER",
+      "ecosystem": "vanguard",
+      "fireMode": "bolt-action",
+      "verified": false,
+      "verifiedBuild": true,
+      "file": "./data/weapons/3linerifle.json"
     }
   ]
 }

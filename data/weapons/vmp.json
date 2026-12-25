@@ -1,0 +1,358 @@
+{
+  "id": "vmp",
+  "name": "VMP",
+  "class": "SMG",
+  "archetype": "SMG",
+  "ecosystem": "bocw",
+  "fireMode": "full-auto",
+  "mpTier": "S",
+  "brTier": "A",
+  "verified": false,
+  "verifiedBuild": true,
+  "attachmentsSource": "verified",
+  "patchVersion": "Season 11 (Dec 2026) \u2014 Verified Attachments & Builds (Estimated Stats)",
+  "baseStats": {
+    "rpm": 910,
+    "adsTimeMs": 198,
+    "sprintToFireMs": 108,
+    "reloadTimeMs": 1900,
+    "magSize": 40,
+    "movementSpeedMs": 6.92,
+    "adsMovementSpeedMs": 4.2,
+    "bulletSpeedMs": 520,
+    "adsSpreadScore": 0.48,
+    "hipfireSpreadScore": 2.0,
+    "verticalRecoil": 1.1,
+    "horizontalRecoil": 0.94,
+    "hitFlinch": 0.78
+  },
+  "damageRanges": [
+    {
+      "maxMeters": 13,
+      "damage": 25
+    },
+    {
+      "maxMeters": 23,
+      "damage": 21
+    },
+    {
+      "maxMeters": 999,
+      "damage": 17
+    }
+  ],
+  "hitboxMultipliers": {
+    "head": 1.38,
+    "upperChest": 1.12,
+    "lowerChest": 1.0,
+    "arms": 1.0,
+    "legs": 0.88
+  },
+  "attachments": {
+    "muzzle": [
+      {
+        "id": "vmp_muz_phoenix",
+        "name": "Phoenix Suppressor",
+        "visualType": "suppressor_long",
+        "pros": [
+          "Silenced",
+          "+18% Damage Range",
+          "-10% Vertical Recoil"
+        ],
+        "cons": [
+          "+6% ADS Time"
+        ],
+        "modifiers": {
+          "rangePct": 18,
+          "verticalRecoilPct": -10,
+          "adsTimePct": 6,
+          "silenced": true
+        }
+      },
+      {
+        "id": "vmp_muz_comp",
+        "name": "Infantry Compensator",
+        "visualType": "muzzle_brake",
+        "pros": [
+          "-16% Vertical Recoil"
+        ],
+        "cons": [
+          "+6% Horizontal Recoil"
+        ],
+        "modifiers": {
+          "verticalRecoilPct": -16,
+          "horizontalRecoilPct": 6
+        }
+      }
+    ],
+    "barrel": [
+      {
+        "id": "vmp_bar_heavy",
+        "name": "Heavy Barrel",
+        "visualType": "barrel_long",
+        "pros": [
+          "+28% Damage Range",
+          "+24% Bullet Speed",
+          "-10% Vertical Recoil"
+        ],
+        "cons": [
+          "+8% ADS Time",
+          "-2% Movement Speed"
+        ],
+        "modifiers": {
+          "rangePct": 28,
+          "bulletSpeedPct": 24,
+          "verticalRecoilPct": -10,
+          "adsTimePct": 8,
+          "movementSpeedPct": -2
+        }
+      },
+      {
+        "id": "vmp_bar_light",
+        "name": "Tactical Lightweight Barrel",
+        "visualType": "barrel_short",
+        "pros": [
+          "-12% ADS Time",
+          "+4% Movement Speed"
+        ],
+        "cons": [
+          "-10% Damage Range"
+        ],
+        "modifiers": {
+          "adsTimePct": -12,
+          "movementSpeedPct": 4,
+          "rangePct": -10
+        }
+      }
+    ],
+    "optic": [
+      {
+        "id": "vmp_opt_reddot",
+        "name": "Classic Red Dot Sight",
+        "visualType": "optic_reddot",
+        "pros": [
+          "Clean 1x Sight"
+        ],
+        "cons": [
+          "+2% ADS Time"
+        ],
+        "modifiers": {
+          "adsTimePct": 2
+        }
+      }
+    ],
+    "stock": [
+      {
+        "id": "vmp_stk_bandit",
+        "name": "Bandit Adjustable Pad",
+        "visualType": "stock_skeleton",
+        "pros": [
+          "-10% ADS Time",
+          "+14% ADS Strafe",
+          "-10% Sprint-to-Fire"
+        ],
+        "cons": [
+          "+8% Hit Flinch"
+        ],
+        "modifiers": {
+          "adsTimePct": -10,
+          "adsMovementSpeedPct": 14,
+          "sprintToFirePct": -10,
+          "hitFlinchPct": 8
+        }
+      }
+    ],
+    "perk": [
+      {
+        "id": "vmp_prk_rapid",
+        "name": "Rapid Fire",
+        "visualType": "none",
+        "pros": [
+          "+10% Fire Rate"
+        ],
+        "cons": [
+          "+10% Vertical Recoil"
+        ],
+        "modifiers": {
+          "rpmPct": 10,
+          "verticalRecoilPct": 10
+        }
+      }
+    ],
+    "laser": [
+      {
+        "id": "vmp_las_aim",
+        "name": "Aim Assist Laser",
+        "visualType": "laser_green",
+        "pros": [
+          "-12% ADS Spread"
+        ],
+        "cons": [
+          "Visible ADS Laser"
+        ],
+        "modifiers": {
+          "adsSpreadPct": -12
+        }
+      }
+    ],
+    "underbarrel": [
+      {
+        "id": "vmp_ub_pineapple",
+        "name": "VX Pineapple Grip",
+        "visualType": "grip_vertical",
+        "pros": [
+          "-16% Vertical Recoil",
+          "-18% Hipfire Spread",
+          "-10% Horizontal Recoil"
+        ],
+        "cons": [
+          "+5% ADS Time"
+        ],
+        "modifiers": {
+          "verticalRecoilPct": -16,
+          "hipfireSpreadPct": -18,
+          "horizontalRecoilPct": -10,
+          "adsTimePct": 5
+        }
+      }
+    ],
+    "ammunition": [
+      {
+        "id": "vmp_mag_fastext",
+        "name": "Fast Extended Mag",
+        "visualType": "mag_extended",
+        "pros": [
+          "52 Round Fast Mag",
+          "-12% Reload Time"
+        ],
+        "cons": [
+          "+6% ADS Time"
+        ],
+        "modifiers": {
+          "magSizeSet": 52,
+          "reloadTimePct": -12,
+          "adsTimePct": 6
+        }
+      },
+      {
+        "id": "vmp_mag_phxfast",
+        "name": "Phoenix Fast Mag",
+        "visualType": "mag_standard",
+        "pros": [
+          "40 Round Fast Mag",
+          "-22% Reload Time"
+        ],
+        "cons": [],
+        "modifiers": {
+          "magSizeSet": 40,
+          "reloadTimePct": -22
+        }
+      },
+      {
+        "id": "vmp_mag_lightext",
+        "name": "Light Extended Mag",
+        "visualType": "mag_extended",
+        "pros": [
+          "48 Round Mag"
+        ],
+        "cons": [
+          "+3% ADS Time"
+        ],
+        "modifiers": {
+          "magSizeSet": 48,
+          "adsTimePct": 3
+        }
+      }
+    ],
+    "rear_grip": [
+      {
+        "id": "vmp_grp_phoenix",
+        "name": "Phoenix Grip Set",
+        "visualType": "grip_tape",
+        "pros": [
+          "-12% ADS Time",
+          "-14% ADS Spread"
+        ],
+        "cons": [
+          "-3% ADS Strafe"
+        ],
+        "modifiers": {
+          "adsTimePct": -12,
+          "adsSpreadPct": -14,
+          "adsMovementSpeedPct": -3
+        }
+      },
+      {
+        "id": "vmp_grp_integrated",
+        "name": "Integrated Grip Set",
+        "visualType": "grip_tape",
+        "pros": [
+          "-14% Vertical Recoil",
+          "-14% Hit Flinch"
+        ],
+        "cons": [
+          "+4% Sprint-to-Fire"
+        ],
+        "modifiers": {
+          "verticalRecoilPct": -14,
+          "hitFlinchPct": -14,
+          "sprintToFirePct": 4
+        }
+      }
+    ]
+  },
+  "perfectBuilds": {
+    "MP": {
+      "verified": true,
+      "equipped": {
+        "barrel": "vmp_bar_heavy",
+        "perk": "vmp_prk_rapid",
+        "underbarrel": "vmp_ub_pineapple",
+        "ammunition": "vmp_mag_fastext",
+        "rear_grip": "vmp_grp_phoenix"
+      },
+      "why": "S-Tier MP VMP: Heavy Barrel + Rapid Fire melting TTK + 52-rd Fast Extended Mag + VX Pineapple & Phoenix Grip."
+    },
+    "BR_250": {
+      "verified": true,
+      "equipped": {
+        "muzzle": "vmp_muz_phoenix",
+        "barrel": "vmp_bar_heavy",
+        "stock": "vmp_stk_bandit",
+        "underbarrel": "vmp_ub_pineapple",
+        "ammunition": "vmp_mag_fastext"
+      },
+      "why": "Silenced 52-round CQC hipfire shredder for BR 250 HP."
+    },
+    "BR_300": {
+      "verified": true,
+      "equipped": {
+        "muzzle": "vmp_muz_phoenix",
+        "barrel": "vmp_bar_heavy",
+        "stock": "vmp_stk_bandit",
+        "underbarrel": "vmp_ub_pineapple",
+        "ammunition": "vmp_mag_fastext"
+      },
+      "why": "52-round high-RPM Kinetic Overcharger CQC monster."
+    }
+  },
+  "modelUrl": "./assets/models/archetypes/vector.glb",
+  "modelTransform": {
+    "rotationDeg": [
+      0,
+      0,
+      0
+    ],
+    "scale": 0.9,
+    "offset": [
+      -0.15,
+      0,
+      0
+    ]
+  },
+  "modelCredit": {
+    "title": "KRISS Vector-SubMachine Gun",
+    "author": "CastleBravo",
+    "url": "https://sketchfab.com/3d-models/none-87b326e5bc384dd7992021c1d512e7d1",
+    "license": "CC Attribution"
+  }
+}
