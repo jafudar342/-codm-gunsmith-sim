@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>CODM Gunsmith Armory — 2D/3D Simulator</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=JetBrains+Mono:wght@400;600;700&family=Rajdhani:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+  <!-- Mobile Portrait Rotate-to-Landscape Gate -->
+  <div id="rotateGate" class="rotate-gate" role="dialog" aria-modal="true" aria-label="Rotate device to landscape">
+    <div class="rotate-card glass-panel corner-ticks">
+      <div class="rotate-phone-wrap" aria-hidden="true">
+        <svg class="rotate-phone-svg" viewBox="0 0 64 64" width="68" height="68" fill="none">
+          <rect x="18" y="8" width="28" height="48" rx="4" stroke="#f5b93b" stroke-width="2.5" fill="rgba(245,185,59,0.1)" />
+          <circle cx="32" cy="49" r="2.2" fill="#38bdf8" />
+          <line x1="27" y1="13" x2="37" y2="13" stroke="#94a3b8" stroke-width="2" stroke-linecap="round" />
+        </svg>
+      </div>
+      <h2 class="rotate-title">ROTATE TO LANDSCAPE</h2>
+      <p class="rotate-sub">CODM Gunsmith Armory is engineered for horizontal tactical view.</p>
+      <button id="btnEnterLandscape" class="hud-btn hud-btn-gold">ENTER LANDSCAPE FULLSCREEN</button>
+    </div>
+  </div>
+
+  <div id="armoryStage" class="armory-stage">
+    <!-- Full-Bleed 3D WebGL Canvas -->
+    <div id="viewer3dContainer" class="viewport-3d"></div>
+
+    <!-- Projected 3D->2D On-Gun Attachment Leader Lines & Floating Callout Chips -->
+    <svg id="calloutSvg" class="callout-svg" aria-hidden="true"></svg>
+    <div id="calloutLayer" class="callout-layer"></div>
+
+    <!-- Floating Top HUD Bar -->
+    <header class="hud-topbar glass-panel">
+      <div class="topbar-left">
+        <div class="brand-accent"></div>
+        <button id="btnOpenArmory" class="weapon-pill weapon-pill-btn" title="Open Full CODM Armory">
+          <span id="currentWeaponName" class="weapon-pill-name">M13</span>
+          <span id="weaponClassBadge" class="class-badge">ASSAULT RIFLE</span>
+          <span class="pill-caret">▾</span>
+        </button>
+        <div id="verifiedBadge" class="badge-unverified hidden" title="">
+          <span class="badge-dot"></span>
+          <span>Unverified</span>
+        </div>
+      </div>
+
+      <nav class="stage-pill-nav" role="tablist" aria-label="Simulator Views">
+        <button class="pill-tab active" data-view="gunsmith" role="tab">GUNSMITH 3D</button>
+        <button class="pill-tab" data-view="range2d" role="tab">2D RANGE</button>
+        <button class="pill-tab" data-view="ttklab" role="tab">TTK LAB</button>
+        <button class="pill-tab" data-view="optimizer" role="tab">OPTIMIZER</button>
+        <button class="pill-tab" data-view="metaintel" role="tab">META INTEL</button>
+      </nav>
+
+      <div class="topbar-right">
+        <div id="modeSwitcher" class="mode-switcher" role="group" aria-label="Game Mode"></div>
+        <div class="topbar-divider"></div>
+        <button id="btnClearBuild" class="hud-btn hud-btn-ghost" title="Clear all attachments">Clear</button>
+        <button id="btnSaveLoad" class="hud-btn hud-btn-secondary">Builds</button>
+        <button id="btnCredits" class="hud-btn hud-btn-ghost" title="3D Model Credits">Credits</button>
+        <button id="btnShareUrl" class="hud-btn hud-btn-gold">Share</button>
+      </div>
+    </header>
+
+    <!-- Dynamic PERFECT BUILD Verdict Banner (Top-Center below Nav Bar) -->
+    <div id="verdictBanner" class="verdict-banner glass-panel" role="status">
+      <div class="verdict-main">
+        <span id="verdictGradeBadge" class="verdict-grade grade-sub">B-TIER</span>
+        <span id="verdictScore" class="mono-gold">78%</span>
+        <div class="verdict-text-col">
+          <div id="verdictTitle" class="verdict-title">COMPARING VS. PERFECT BUILD</div>
+          <div id="verdictDetails" class="verdict-details"></div>
+        </div>
+      </div>
+      <button id="btnApplyPerfect" class="hud-btn hud-btn-gold verdict-apply-btn">★ APPLY PERFECT BUILD</button>
+    </div>
+
+    <!-- Top-Left Floating Slot Counter & Armory Controls (Gunsmith 3D view) -->
+    <div id="gunsmithLeftHud" class="gunsmith-left-hud">
+      <div class="slot-status-card glass-panel corner-ticks">
+        <div class="slot-status-row">
+          <span class="micro-label">ATTACHMENTS</span>
+          <span id="slotCounterText" class="mono-gold">0 / 5</span>
+        </div>
+        <div id="slotPips" class="slot-pips">
+          <span class="pip"></span>
+          <span class="pip"></span>
+          <span class="pip"></span>
+          <span class="pip"></span>
+          <span class="pip"></span>
+        </div>
+        <div class="status-tags-row">
+          <span id="modeQuickTag" class="mini-tag">MP 100 HP</span>
+          <span id="silencedTag" class="mini-tag mini-tag-cyan hidden">SUPPRESSED</span>
+        </div>
+      </div>
+
+      <div id="limitWarning" class="limit-warning hidden" role="alert"></div>
+
+      <div class="armory-3d-controls glass-panel">
+        <button id="btnTestFire" class="ctrl-btn ctrl-btn-fire" title="Test Fire Recoil & Muzzle Flash">
+          ▶ TEST FIRE
+        </button>
+        <button id="btnToggleTurntable" class="ctrl-btn" title="Toggle 360 Turntable">Turntable</button>
+        <button id="btnToggleWireframe" class="ctrl-btn" title="Toggle Wireframe">Wireframe</button>
+        <button id="btnResetCamera" class="ctrl-btn" title="Reset Camera">Reset View</button>
+        <button id="btnToggleCalibrate" class="ctrl-btn" title="Calibrate 3D Model & Sockets">⚙ CALIBRATE</button>
+      </div>
+
+      <!-- Toggleable 3D Calibration Drawer -->
+      <div id="calibrateDrawer" class="calibrate-drawer glass-panel corner-ticks hidden">
+        <div class="cal-head">
+          <span class="micro-label">3D MODEL CALIBRATION</span>
+          <button id="btnCloseCalibrate" class="icon-btn" aria-label="Close Calibration">&times;</button>
+        </div>
+        <div class="cal-section">
+          <div class="cal-row-between">
+            <span class="micro-label">ROTATION (90° STEPS)</span>
+            <span id="calRotLabel" class="mono-cyan">0, 0, 0°</span>
+          </div>
+          <div class="cal-rot-grid">
+            <button id="btnRotX" class="ctrl-btn">Rot X +90°</button>
+            <button id="btnRotY" class="ctrl-btn">Rot Y +90°</button>
+            <button id="btnRotZ" class="ctrl-btn">Rot Z +90°</button>
+          </div>
+        </div>
+        <div class="cal-section">
+          <div class="cal-row-between">
+            <span class="micro-label">SCALE</span>
+            <span id="calScaleVal" class="mono-gold">1.00×</span>
+          </div>
+          <input id="calScaleSlider" type="range" min="0.5" max="1.8" step="0.05" value="1.0" class="tac-range" />
+        </div>
+        <div class="cal-section">
+          <span class="micro-label">SOCKET POSITION NUDGE</span>
+          <select id="calSocketSelect" class="hud-select" style="width:100%;margin:4px 0 6px"></select>
+          <div class="cal-xyz-grid">
+            <label><span>X</span><input id="calSockX" type="number" step="0.05" class="hud-input mono" /></label>
+            <label><span>Y</span><input id="calSockY" type="number" step="0.05" class="hud-input mono" /></label>
+            <label><span>Z</span><input id="calSockZ" type="number" step="0.05" class="hud-input mono" /></label>
+          </div>
+        </div>
+        <div class="cal-section">
+          <span class="micro-label">SUB-MESH VISIBILITY</span>
+          <div id="calMeshList" class="cal-mesh-list"></div>
+        </div>
+        <button id="btnCopyCalJson" class="hud-btn hud-btn-gold" style="width:100%">Copy JSON Config</button>
+      </div>
+    </div>
+
+    <!-- Mobile Landscape Collapsed Telemetry Pill -->
+    <button id="mobileTelemetryPill" class="mobile-telemetry-pill glass-panel" aria-expanded="false">
+      <span id="mobTelGrade" class="mono-gold">★</span>
+      <span class="pill-sep">|</span>
+      <span id="mobTelTtk" class="mono">205ms</span>
+      <span class="pill-sep">|</span>
+      <span id="mobTelAds" class="mono-cyan">265ms</span>
+      <span class="pill-sep">|</span>
+      <span class="micro-label">STATS ▸</span>
+    </button>
+
+    <!-- Floating Compact Right Telemetry HUD (Gunsmith 3D view) -->
+    <aside id="telemetryHud" class="telemetry-hud glass-panel corner-ticks">
+      <div class="telemetry-head">
+        <div>
+          <span class="micro-label">COMBAT TELEMETRY</span>
+          <div id="telemetryPreviewBadge" class="preview-badge hidden">PREVIEWING ATTACHMENT</div>
+        </div>
+        <div class="telemetry-head-right">
+          <span id="telemetryContextTag" class="mono-cyan">20m · UPPER</span>
+          <button id="btnCollapseTelemetry" class="icon-btn mobile-only-btn" aria-label="Collapse Telemetry">&times;</button>
+        </div>
+      </div>
+
+      <!-- Reference Comparison Toggle: VS PERFECT | BASE -->
+      <div class="ref-toggle-row">
+        <span class="micro-label">COMPARE</span>
+        <div class="ref-seg" role="group" aria-label="Comparison Reference">
+          <button class="ref-btn active" data-compare-ref="perfect">VS: PERFECT</button>
+          <button class="ref-btn" data-compare-ref="base">VS: BASE</button>
+        </div>
+      </div>
+
+      <!-- Hero KPI Pills -->
+      <div id="heroKpis" class="hero-kpis"></div>
+
+      <!-- Inline Range & Hitbox Quick Toggles -->
+      <div class="inline-controls">
+        <div class="inline-range-row">
+          <span class="micro-label">RANGE</span>
+          <input id="hudDistanceSlider" type="range" min="5" max="80" step="1" value="20" class="tac-range" />
+          <span id="hudDistanceVal" class="mono-gold">20m</span>
+        </div>
+        <div id="hudHitboxSelector" class="mini-seg-group"></div>
+      </div>
+
+      <!-- CODM 6-Bar Stat Summary -->
+      <div id="codmBarsContainer" class="codm-bars"></div>
+
+      <!-- Expandable Detailed Ballistics Drawer -->
+      <div class="details-accordion">
+        <button id="btnToggleDetails" class="details-toggle" aria-expanded="false">
+          <span>DETAILED BALLISTICS (14)</span>
+          <span id="detailsChevron" class="mono">▸</span>
+        </button>
+        <div id="detailsDrawer" class="details-drawer hidden">
+          <div class="details-cols-head">
+            <span>STAT</span>
+            <span id="detailsRefColLabel">PERF</span>
+            <span>BUILT</span>
+            <span>DELTA</span>
+          </div>
+          <div id="detailedStatsList" class="detailed-stats-list"></div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Slide-Up Bottom Attachment Carousel Tray -->
+    <section id="attachmentTray" class="attachment-tray glass-panel corner-ticks" aria-hidden="true">
+      <div class="tray-header">
+        <div class="tray-title-group">
+          <span class="micro-label">GUNSMITH SLOT</span>
+          <h2 id="traySlotTitle" class="tray-title">MUZZLE</h2>
+          <div id="trayQuickSlots" class="tray-quick-slots"></div>
+        </div>
+        <div class="tray-actions">
+          <button id="btnUnequipSlot" class="hud-btn hud-btn-ghost hidden">Unequip</button>
+          <button id="btnCloseTray" class="icon-btn" aria-label="Close Attachment Tray">&times;</button>
+        </div>
+      </div>
+      <div id="trayCarousel" class="tray-carousel"></div>
+    </section>
+
+    <!-- Spacious Overlay View: 2D Firing Range -->
+    <section id="overlayRange2d" class="stage-overlay hidden">
+      <div class="overlay-card glass-panel corner-ticks">
+        <div class="overlay-toolbar">
+          <div class="toolbar-group">
+            <h2 class="overlay-title">2D BALLISTICS FIRING RANGE</h2>
+            <span class="micro-label">HOLD-CLICK / TOUCH TARGET TO FIRE</span>
+          </div>
+          <div class="toolbar-group">
+            <label for="rangeDistanceSlider" class="micro-label">DISTANCE</label>
+            <input id="rangeDistanceSlider" type="range" min="5" max="80" step="1" value="20" class="tac-range" />
+            <span id="rangeDistanceValue" class="mono-gold">20m</span>
+            <label class="toggle-check">
+              <input type="checkbox" id="chkCompareOverlay" />
+              <span id="lblCompareOverlay">Compare vs. Perfect</span>
+            </label>
+            <button id="btnResetTarget" class="hud-btn hud-btn-secondary">Reset Target</button>
+          </div>
+        </div>
+
+        <div class="range-hud-strip">
+          <div class="hp-bar-wrap">
+            <div class="hp-bar-labels">
+              <span class="micro-label">TARGET ARMOR / HP</span>
+              <span id="rangeHpText" class="mono-gold">100 / 100</span>
+            </div>
+            <div class="hp-bar-track">
+              <div id="rangeHpFill" class="hp-bar-fill" style="width: 100%"></div>
+            </div>
+          </div>
+          <div class="range-mini-stats">
+            <div><span class="micro-label">MAG</span><strong id="rangeMagText" class="mono">30/30</strong></div>
+            <div><span class="micro-label">SHOTS</span><strong id="rangeShotsText" class="mono">0</strong></div>
+            <div><span class="micro-label">ACCURACY</span><strong id="rangeAccText" class="mono">0%</strong></div>
+            <div><span class="micro-label">LAST ZONE</span><strong id="rangeZoneText" class="mono">—</strong></div>
+          </div>
+        </div>
+
+        <div class="canvas-2d-wrap">
+          <canvas id="range2dCanvas"></canvas>
+        </div>
+      </div>
+    </section>
+
+    <!-- Spacious Overlay View: TTK & Damage Lab -->
+    <section id="overlayTtkLab" class="stage-overlay hidden">
+      <div class="overlay-card glass-panel corner-ticks">
+        <div class="overlay-toolbar">
+          <div class="toolbar-group">
+            <h2 class="overlay-title">TTK &amp; DAMAGE LAB</h2>
+            <span id="ttkModeTag" class="mini-tag mini-tag-gold">MP 100 HP</span>
+          </div>
+          <div class="toolbar-group">
+            <span class="micro-label">HITBOX</span>
+            <div id="labHitboxSelector" class="mini-seg-group"></div>
+            <select id="chartMetricSelect" class="hud-select">
+              <option value="effectiveTtkMs">Effective TTK (ms)</option>
+              <option value="adsPlusTtkMs">ADS + TTK (ms)</option>
+              <option value="damagePerShot">Damage per Shot</option>
+            </select>
+          </div>
+        </div>
+        <div class="chart-canvas-wrap">
+          <canvas id="ttkChartCanvas"></canvas>
+        </div>
+        <div id="dropoffSummary" class="dropoff-summary"></div>
+      </div>
+    </section>
+
+    <!-- Spacious Overlay View: Build Optimizer -->
+    <section id="overlayOptimizer" class="stage-overlay hidden">
+      <div class="overlay-card glass-panel corner-ticks">
+        <div class="overlay-toolbar">
+          <div class="toolbar-group">
+            <h2 class="overlay-title">LOADOUT OPTIMIZER</h2>
+            <span id="optimizerGoalDesc" class="muted-desc"></span>
+          </div>
+          <div class="toolbar-group">
+            <label for="optimizerGoalSelect" class="sr-only">Optimization Goal</label>
+            <select id="optimizerGoalSelect" class="hud-select"></select>
+            <button id="btnRunOptimizer" class="hud-btn hud-btn-gold">Compute Top 3</button>
+          </div>
+        </div>
+        <div id="optimizerResults" class="optimizer-grid"></div>
+      </div>
+    </section>
+
+    <!-- Spacious Overlay View: Season Meta & Community Intel -->
+    <section id="overlayMetaIntel" class="stage-overlay hidden">
+      <div class="overlay-card glass-panel corner-ticks">
+        <div class="overlay-toolbar">
+          <div class="toolbar-group">
+            <h2 class="overlay-title">SEASON META &amp; COMMUNITY INTEL</h2>
+            <span id="metaSeasonTag" class="mini-tag mini-tag-gold">SEASON 11</span>
+            <span id="metaUpdatedTag" class="micro-label"></span>
+          </div>
+          <div class="toolbar-group">
+            <div class="ref-seg" id="metaModeFilter">
+              <button class="ref-btn active" data-meta-mode="mp">MP META</button>
+              <button class="ref-btn" data-meta-mode="br">BR META</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="meta-intel-body">
+          <div class="meta-left-col">
+            <p id="metaSummaryText" class="muted-desc" style="margin-bottom:10px"></p>
+            <div class="micro-label" style="margin-bottom:8px">TOP SEASON META TIER LIST (CLICK ANY GUN TO LOAD PERFECT BUILD IN 3D)</div>
+            <div id="metaTierGrid" class="meta-tier-grid"></div>
+
+            <div class="micro-label" style="margin:14px 0 8px">NOTABLE BALANCE &amp; META WATCH</div>
+            <div id="metaBalanceList" class="meta-balance-list"></div>
+          </div>
+
+          <div class="meta-right-col">
+            <div class="micro-label" style="margin-bottom:8px">LIVE COMMUNITY &amp; PATCH FEED</div>
+            <div id="metaFeedList" class="meta-feed-list"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- Full Searchable CODM Armory Modal -->
+  <div id="armoryModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="armoryModalTitle">
+    <div class="armory-modal-card glass-panel corner-ticks">
+      <div class="modal-header">
+        <div class="toolbar-group">
+          <h3 id="armoryModalTitle">CODM FULL WEAPON ARMORY</h3>
+          <span id="armoryCountTag" class="mini-tag mini-tag-cyan">103 WEAPONS</span>
+        </div>
+        <button id="btnCloseArmory" class="icon-btn" aria-label="Close Armory">&times;</button>
+      </div>
+
+      <div class="armory-filters">
+        <div id="armoryClassTabs" class="armory-class-tabs"></div>
+        <div class="armory-search-row">
+          <input id="armorySearchInput" type="search" class="hud-input" placeholder="Search weapons (e.g., BP50, USS 9, LW3-Tundra, MG42)..." />
+          <div id="armoryTierFilters" class="ref-seg">
+            <button class="ref-btn active" data-tier="ALL">ALL</button>
+            <button class="ref-btn" data-tier="S">S</button>
+            <button class="ref-btn" data-tier="A">A</button>
+            <button class="ref-btn" data-tier="B">B</button>
+            <button class="ref-btn" data-tier="C">C</button>
+          </div>
+        </div>
+      </div>
+
+      <div id="armoryWeaponGrid" class="armory-weapon-grid"></div>
+    </div>
+  </div>
+
+  <!-- Save / Load & JSON Import/Export Modal -->
+  <div id="buildsModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="buildsModalTitle">
+    <div class="modal-card glass-panel corner-ticks">
+      <div class="modal-header">
+        <h3 id="buildsModalTitle">SAVED BUILDS &amp; JSON IMPORT/EXPORT</h3>
+        <button id="btnCloseModal" class="icon-btn" aria-label="Close">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div class="save-form">
+          <input id="buildNameInput" type="text" class="hud-input" placeholder="e.g., M13 BR 300 Beam" maxlength="40" />
+          <button id="btnSaveCurrentBuild" class="hud-btn hud-btn-gold">Save Current</button>
+        </div>
+        <div class="micro-label">LOCAL SAVED BUILDS</div>
+        <div id="savedBuildsList" class="saved-builds-list"></div>
+        <div class="micro-label">JSON EXPORT / IMPORT</div>
+        <textarea id="jsonBuildBox" class="hud-textarea mono" rows="4" placeholder="Paste build JSON here to import..."></textarea>
+        <div class="modal-footer-actions">
+          <button id="btnExportJson" class="hud-btn hud-btn-secondary">Generate JSON</button>
+          <button id="btnImportJson" class="hud-btn hud-btn-gold">Import JSON</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 3D Model Credits Modal -->
+  <div id="creditsModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="creditsModalTitle">
+    <div class="modal-card glass-panel corner-ticks">
+      <div class="modal-header">
+        <h3 id="creditsModalTitle">3D MODEL CREDITS &amp; ATTRIBUTIONS</h3>
+        <button id="btnCloseCredits" class="icon-btn" aria-label="Close">&times;</button>
+      </div>
+      <div class="modal-body">
+        <p class="muted-desc">Photorealistic PBR weapon, archetype &amp; attachment models sourced from Sketchfab under Creative Commons licenses.</p>
+        <div id="creditsList" class="saved-builds-list" style="max-height:300px"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>

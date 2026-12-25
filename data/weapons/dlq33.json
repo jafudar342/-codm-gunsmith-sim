@@ -1,0 +1,550 @@
+{
+  "id": "dlq33",
+  "name": "DL Q33",
+  "class": "Sniper",
+  "archetype": "SNIPER",
+  "fireMode": "bolt-action",
+  "verified": false,
+  "patchVersion": "Placeholder \u2014 awaiting in-game sync",
+  "description": "Classic heavy bolt-action sniper rifle prized for consistent one-shot lethal zones in MP and high-velocity headshots in BR.",
+  "baseStats": {
+    "rpm": 48,
+    "adsTimeMs": 415,
+    "sprintToFireMs": 260,
+    "reloadTimeMs": 2950,
+    "magSize": 6,
+    "movementSpeedMs": 5.75,
+    "adsMovementSpeedMs": 2.15,
+    "bulletSpeedMs": 1150,
+    "adsSpreadScore": 0.04,
+    "hipfireSpreadScore": 5.6,
+    "verticalRecoil": 2.45,
+    "horizontalRecoil": 0.45,
+    "hitFlinch": 1.65
+  },
+  "damageRanges": [
+    {
+      "maxMeters": 999,
+      "damage": 90
+    }
+  ],
+  "hitboxMultipliers": {
+    "head": 3.5,
+    "upperChest": 1.45,
+    "lowerChest": 1.25,
+    "arms": 1.15,
+    "legs": 0.9
+  },
+  "attachments": {
+    "muzzle": [
+      {
+        "id": "dlq_muzzle_light_supp",
+        "name": "OWC Light Suppressor",
+        "visualType": "suppressor_short",
+        "pros": [
+          "Silenced",
+          "No ADS Penalty"
+        ],
+        "cons": [
+          "-10% Bullet Speed"
+        ],
+        "modifiers": {
+          "bulletSpeedPct": -10,
+          "silenced": true
+        }
+      },
+      {
+        "id": "dlq_muzzle_tactical_supp",
+        "name": "Tactical Suppressor",
+        "visualType": "suppressor_long",
+        "pros": [
+          "Silenced",
+          "+10% Bullet Speed"
+        ],
+        "cons": [
+          "+6% ADS Time"
+        ],
+        "modifiers": {
+          "bulletSpeedPct": 10,
+          "adsTimePct": 6,
+          "silenced": true
+        }
+      },
+      {
+        "id": "dlq_muzzle_brake",
+        "name": "RTC Compensator",
+        "visualType": "muzzle_brake",
+        "pros": [
+          "-16% Vertical Recoil",
+          "-10% Horizontal Recoil"
+        ],
+        "cons": [
+          "+5% ADS Time"
+        ],
+        "modifiers": {
+          "verticalRecoilPct": -16,
+          "horizontalRecoilPct": -10,
+          "adsTimePct": 5
+        }
+      }
+    ],
+    "barrel": [
+      {
+        "id": "dlq_barrel_light",
+        "name": "MIP Light",
+        "visualType": "barrel_short",
+        "pros": [
+          "-12% ADS Time",
+          "+3% Movement Speed"
+        ],
+        "cons": [
+          "+10% Hit Flinch",
+          "-8% Bullet Speed"
+        ],
+        "modifiers": {
+          "adsTimePct": -12,
+          "movementSpeedPct": 3,
+          "hitFlinchPct": 10,
+          "bulletSpeedPct": -8
+        }
+      },
+      {
+        "id": "dlq_barrel_heavy",
+        "name": "OWC Ranger Heavy",
+        "visualType": "barrel_long",
+        "pros": [
+          "+25% Bullet Speed",
+          "-18% Hit Flinch",
+          "-12% Vertical Recoil"
+        ],
+        "cons": [
+          "+14% ADS Time",
+          "-4% Movement Speed"
+        ],
+        "modifiers": {
+          "bulletSpeedPct": 25,
+          "hitFlinchPct": -18,
+          "verticalRecoilPct": -12,
+          "adsTimePct": 14,
+          "movementSpeedPct": -4
+        }
+      },
+      {
+        "id": "dlq_barrel_fluted",
+        "name": "YKM Fluted Barrel",
+        "visualType": "barrel_long",
+        "pros": [
+          "-6% ADS Time",
+          "+10% Bullet Speed"
+        ],
+        "cons": [
+          "+5% Vertical Recoil"
+        ],
+        "modifiers": {
+          "adsTimePct": -6,
+          "bulletSpeedPct": 10,
+          "verticalRecoilPct": 5
+        }
+      }
+    ],
+    "optic": [
+      {
+        "id": "dlq_optic_default",
+        "name": "Default Sniper Scope (8x)",
+        "visualType": "optic_sniper",
+        "pros": [
+          "Balanced 8x Ballistic Reticle"
+        ],
+        "cons": [],
+        "modifiers": {}
+      },
+      {
+        "id": "dlq_optic_tac4x",
+        "name": "4.4X Tactical Scope",
+        "visualType": "optic_scope_mid",
+        "pros": [
+          "-4% ADS Time",
+          "Wider Field of View"
+        ],
+        "cons": [
+          "Lower Max Zoom"
+        ],
+        "modifiers": {
+          "adsTimePct": -4
+        }
+      },
+      {
+        "id": "dlq_optic_6x",
+        "name": "6X Tactical Scope C",
+        "visualType": "optic_sniper",
+        "pros": [
+          "Crisp 6x Long-Range Sight",
+          "-10% Hit Flinch"
+        ],
+        "cons": [
+          "+3% ADS Time"
+        ],
+        "modifiers": {
+          "hitFlinchPct": -10,
+          "adsTimePct": 3
+        }
+      }
+    ],
+    "stock": [
+      {
+        "id": "dlq_stock_combat",
+        "name": "YKM Combat Stock",
+        "visualType": "stock_skeleton",
+        "pros": [
+          "-14% ADS Time",
+          "-10% Sprint-to-Fire"
+        ],
+        "cons": [
+          "+18% Hit Flinch",
+          "+10% Vertical Recoil"
+        ],
+        "modifiers": {
+          "adsTimePct": -14,
+          "sprintToFirePct": -10,
+          "hitFlinchPct": 18,
+          "verticalRecoilPct": 10
+        }
+      },
+      {
+        "id": "dlq_stock_steady",
+        "name": "RTC Steady Stock",
+        "visualType": "stock_heavy",
+        "pros": [
+          "-25% Hit Flinch",
+          "-15% Vertical Recoil"
+        ],
+        "cons": [
+          "+10% ADS Time",
+          "-8% ADS Movement Speed"
+        ],
+        "modifiers": {
+          "hitFlinchPct": -25,
+          "verticalRecoilPct": -15,
+          "adsTimePct": 10,
+          "adsMovementSpeedPct": -8
+        }
+      },
+      {
+        "id": "dlq_stock_skeleton",
+        "name": "OWC Skeleton Stock",
+        "visualType": "stock_skeleton",
+        "pros": [
+          "-8% ADS Time",
+          "+10% ADS Movement Speed",
+          "+3% Movement Speed"
+        ],
+        "cons": [
+          "+10% Hit Flinch"
+        ],
+        "modifiers": {
+          "adsTimePct": -8,
+          "adsMovementSpeedPct": 10,
+          "movementSpeedPct": 3,
+          "hitFlinchPct": 10
+        }
+      }
+    ],
+    "perk": [
+      {
+        "id": "dlq_perk_fmj",
+        "name": "FMJ",
+        "visualType": "none",
+        "pros": [
+          "Enhanced Wallbang Penetration",
+          "+8% Bullet Speed"
+        ],
+        "cons": [],
+        "modifiers": {
+          "bulletSpeedPct": 8
+        }
+      },
+      {
+        "id": "dlq_perk_sleight",
+        "name": "Sleight of Hand",
+        "visualType": "none",
+        "pros": [
+          "-18% Reload Time"
+        ],
+        "cons": [],
+        "modifiers": {
+          "reloadTimePct": -18
+        }
+      },
+      {
+        "id": "dlq_perk_tough",
+        "name": "Toughness",
+        "visualType": "none",
+        "pros": [
+          "-22% Hit Flinch"
+        ],
+        "cons": [],
+        "modifiers": {
+          "hitFlinchPct": -22
+        }
+      }
+    ],
+    "laser": [
+      {
+        "id": "dlq_laser_owc",
+        "name": "OWC Laser - Tactical",
+        "visualType": "laser_green",
+        "pros": [
+          "-9% ADS Time",
+          "-10% ADS Spread"
+        ],
+        "cons": [
+          "Visible ADS Laser"
+        ],
+        "modifiers": {
+          "adsTimePct": -9,
+          "adsSpreadPct": -10
+        }
+      },
+      {
+        "id": "dlq_laser_mip",
+        "name": "MIP Laser 5mW",
+        "visualType": "laser_red",
+        "pros": [
+          "-18% Sprint-to-Fire",
+          "-20% Hipfire Spread"
+        ],
+        "cons": [
+          "Visible Hipfire Laser"
+        ],
+        "modifiers": {
+          "sprintToFirePct": -18,
+          "hipfireSpreadPct": -20
+        }
+      },
+      {
+        "id": "dlq_laser_rtc",
+        "name": "RTC Laser 1mW",
+        "visualType": "laser_cyan",
+        "pros": [
+          "-14% Hipfire Spread"
+        ],
+        "cons": [],
+        "modifiers": {
+          "hipfireSpreadPct": -14
+        }
+      }
+    ],
+    "underbarrel": [
+      {
+        "id": "dlq_ub_bipod",
+        "name": "Tactical Bipod",
+        "visualType": "grip_bipod",
+        "pros": [
+          "-20% Vertical Recoil",
+          "-15% Hit Flinch"
+        ],
+        "cons": [
+          "+4% ADS Time"
+        ],
+        "modifiers": {
+          "verticalRecoilPct": -20,
+          "hitFlinchPct": -15,
+          "adsTimePct": 4
+        }
+      },
+      {
+        "id": "dlq_ub_angled",
+        "name": "Precision Handstop",
+        "visualType": "grip_angled",
+        "pros": [
+          "-5% ADS Time",
+          "+6% ADS Movement Speed"
+        ],
+        "cons": [
+          "+5% Vertical Recoil"
+        ],
+        "modifiers": {
+          "adsTimePct": -5,
+          "adsMovementSpeedPct": 6,
+          "verticalRecoilPct": 5
+        }
+      },
+      {
+        "id": "dlq_ub_heavy",
+        "name": "Heavy Stabilizer Grip",
+        "visualType": "grip_stubby",
+        "pros": [
+          "-14% Hit Flinch",
+          "-10% Horizontal Recoil"
+        ],
+        "cons": [
+          "+6% ADS Time"
+        ],
+        "modifiers": {
+          "hitFlinchPct": -14,
+          "horizontalRecoilPct": -10,
+          "adsTimePct": 6
+        }
+      }
+    ],
+    "ammunition": [
+      {
+        "id": "dlq_mag_ext",
+        "name": "Extended Mag A",
+        "visualType": "mag_extended",
+        "pros": [
+          "+2 Magazine Capacity"
+        ],
+        "cons": [
+          "+4% ADS Time",
+          "+8% Reload Time"
+        ],
+        "modifiers": {
+          "magSizeAdd": 2,
+          "adsTimePct": 4,
+          "reloadTimePct": 8
+        }
+      },
+      {
+        "id": "dlq_mag_concussion",
+        "name": "Maewat Omega-1 Concussion",
+        "visualType": "mag_extended",
+        "pros": [
+          "Concussion Blast on Hit",
+          "+15% Bullet Speed"
+        ],
+        "cons": [
+          "-1 Magazine Capacity",
+          "+12% ADS Time",
+          "-10% Fire Rate"
+        ],
+        "modifiers": {
+          "magSizeAdd": -1,
+          "bulletSpeedPct": 15,
+          "adsTimePct": 12,
+          "rpmPct": -10
+        }
+      },
+      {
+        "id": "dlq_mag_fast",
+        "name": "Fast Reload Mag",
+        "visualType": "mag_standard",
+        "pros": [
+          "-16% Reload Time"
+        ],
+        "cons": [],
+        "modifiers": {
+          "reloadTimePct": -16
+        }
+      }
+    ],
+    "rear_grip": [
+      {
+        "id": "dlq_grip_stippled",
+        "name": "Stippled Grip Tape",
+        "visualType": "grip_tape",
+        "pros": [
+          "-6% ADS Time",
+          "-14% Sprint-to-Fire"
+        ],
+        "cons": [
+          "+10% Hit Flinch"
+        ],
+        "modifiers": {
+          "adsTimePct": -6,
+          "sprintToFirePct": -14,
+          "hitFlinchPct": 10
+        }
+      },
+      {
+        "id": "dlq_grip_granulated",
+        "name": "Granulated Grip Tape",
+        "visualType": "grip_tape",
+        "pros": [
+          "-12% Hit Flinch",
+          "-10% ADS Spread"
+        ],
+        "cons": [
+          "-4% ADS Movement Speed"
+        ],
+        "modifiers": {
+          "hitFlinchPct": -12,
+          "adsSpreadPct": -10,
+          "adsMovementSpeedPct": -4
+        }
+      },
+      {
+        "id": "dlq_grip_rubberized",
+        "name": "Rubberized Grip Tape",
+        "visualType": "grip_tape",
+        "pros": [
+          "-12% Vertical Recoil"
+        ],
+        "cons": [
+          "+4% ADS Time"
+        ],
+        "modifiers": {
+          "verticalRecoilPct": -12,
+          "adsTimePct": 4
+        }
+      }
+    ]
+  },
+  "modelUrl": "./assets/models/dlq33.glb",
+  "mpTier": "S",
+  "brTier": "S",
+  "perfectBuilds": {
+    "MP": {
+      "equipped": {
+        "muzzle": "dlq_muzzle_light_supp",
+        "barrel": "dlq_barrel_light",
+        "stock": "dlq_stock_combat",
+        "laser": "dlq_laser_owc",
+        "rear_grip": "dlq_grip_stippled"
+      },
+      "why": "Maximum quickscope ADS speed with silenced light barrel and YKM Combat Stock."
+    },
+    "BR_250": {
+      "equipped": {
+        "muzzle": "dlq_muzzle_tactical_supp",
+        "barrel": "dlq_barrel_heavy",
+        "stock": "dlq_stock_steady",
+        "perk": "dlq_perk_fmj",
+        "ammunition": "dlq_mag_ext"
+      },
+      "why": "Maximum bullet velocity and minimal flinch for long-range BR headshots."
+    },
+    "BR_300": {
+      "equipped": {
+        "muzzle": "dlq_muzzle_tactical_supp",
+        "barrel": "dlq_barrel_heavy",
+        "stock": "dlq_stock_steady",
+        "perk": "dlq_perk_fmj",
+        "ammunition": "dlq_mag_ext"
+      },
+      "why": "Peak velocity and rock-steady flinch resistance for 1-shot Kinetic headshots at 100m+."
+    }
+  },
+  "modelTransform": {
+    "rotationDeg": [0, 0, 0],
+    "scale": 0.94,
+    "offset": [-0.14, 0, 0]
+  },
+  "modelSockets": {
+    "muzzle": [1.36, 0.14, 0],
+    "barrel": [0.92, 0.14, 0],
+    "optic": [-0.18, 0.38, 0],
+    "stock": [-1.12, 0.04, 0],
+    "perk": [-0.36, 0.10, 0.12],
+    "laser": [0.52, 0.18, 0.12],
+    "underbarrel": [0.42, -0.04, 0],
+    "ammunition": [-0.12, -0.26, 0],
+    "rear_grip": [-0.64, -0.24, 0]
+  },
+  "modelCredit": {
+    "title": "Sniper M2000 Intervention Cheytac",
+    "author": "Romain DI CORATO",
+    "url": "https://sketchfab.com/3d-models/none-76c578516bb54e13859c8737473a2310",
+    "license": "CC Attribution"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "modes": [
+    {
+      "id": "MP",
+      "label": "MP 100 HP",
+      "shortLabel": "MP",
+      "hp": 100,
+      "armorLabel": "Base Health",
+      "typicalRange": [0, 40],
+      "defaultRange": 20,
+      "maxChartRange": 80,
+      "applyBulletTravelTime": false,
+      "description": "Multiplayer (100 HP) — Typical engagement 0–40m. High priority on ADS speed, Sprint-to-Fire, and close-mid TTK.",
+      "weights": {
+        "ttk": 0.30,
+        "adsTime": 0.26,
+        "sprintToFire": 0.18,
+        "mobility": 0.12,
+        "recoil": 0.08,
+        "bsa": 0.04,
+        "magSize": 0.02
+      }
+    },
+    {
+      "id": "BR_250",
+      "label": "BR 250 HP",
+      "shortLabel": "BR 250",
+      "hp": 250,
+      "armorLabel": "Standard Armor",
+      "typicalRange": [0, 100],
+      "defaultRange": 45,
+      "maxChartRange": 80,
+      "applyBulletTravelTime": true,
+      "description": "Battle Royale (250 HP Standard Armor) — Engagement 0–100m. Includes bullet travel time in Effective TTK.",
+      "weights": {
+        "ttk": 0.28,
+        "bsa": 0.22,
+        "recoil": 0.20,
+        "bulletSpeed": 0.12,
+        "magSize": 0.10,
+        "adsTime": 0.05,
+        "mobility": 0.03
+      }
+    },
+    {
+      "id": "BR_300",
+      "label": "BR 300 HP",
+      "shortLabel": "BR 300",
+      "hp": 300,
+      "armorLabel": "Kinetic Overcharger",
+      "typicalRange": [0, 100],
+      "defaultRange": 50,
+      "maxChartRange": 80,
+      "applyBulletTravelTime": true,
+      "description": "Battle Royale (300 HP Kinetic Overcharger) — Engagement 0–100m. High priority on BSA, recoil stability, damage range, and mag capacity.",
+      "weights": {
+        "ttk": 0.24,
+        "bsa": 0.24,
+        "recoil": 0.22,
+        "magSize": 0.15,
+        "bulletSpeed": 0.10,
+        "adsTime": 0.03,
+        "mobility": 0.02
+      }
+    }
+  ]
+}

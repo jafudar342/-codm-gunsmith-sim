@@ -1,0 +1,270 @@
+{
+  "pools": {
+    "AR": {
+      "muzzle": [
+        { "id": "ar_muz_mono", "name": "Monolithic Suppressor", "visualType": "suppressor_long", "pros": ["Silenced", "+25% Damage Range"], "cons": ["+10% ADS Time", "+8% ADS Spread"], "modifiers": { "rangePct": 25, "adsTimePct": 10, "adsSpreadPct": 8, "silenced": true } },
+        { "id": "ar_muz_tac", "name": "Tactical Suppressor", "visualType": "suppressor_short", "pros": ["Silenced"], "cons": ["+5% ADS Time"], "modifiers": { "adsTimePct": 5, "silenced": true } },
+        { "id": "ar_muz_comp", "name": "OWC Light Compensator", "visualType": "muzzle_brake", "pros": ["-12% Vertical Recoil", "-8% Horizontal Recoil"], "cons": ["+6% ADS Time", "+5% ADS Spread"], "modifiers": { "verticalRecoilPct": -12, "horizontalRecoilPct": -8, "adsTimePct": 6, "adsSpreadPct": 5 } }
+      ],
+      "barrel": [
+        { "id": "ar_bar_ranger", "name": "OWC Ranger Barrel", "visualType": "barrel_long", "pros": ["+25% Damage Range", "+20% Bullet Speed", "-10% ADS Spread", "-8% Vertical Recoil"], "cons": ["+12% ADS Time", "-3% Movement Speed"], "modifiers": { "rangePct": 25, "bulletSpeedPct": 20, "adsSpreadPct": -10, "verticalRecoilPct": -8, "adsTimePct": 12, "movementSpeedPct": -3 } },
+        { "id": "ar_bar_marksman", "name": "OWC Marksman Barrel", "visualType": "barrel_long", "pros": ["+35% Damage Range", "+28% Bullet Speed", "-14% Vertical Recoil", "-12% ADS Spread"], "cons": ["+16% ADS Time", "-5% Movement Speed"], "modifiers": { "rangePct": 35, "bulletSpeedPct": 28, "verticalRecoilPct": -14, "adsSpreadPct": -12, "adsTimePct": 16, "movementSpeedPct": -5 } },
+        { "id": "ar_bar_light", "name": "MIP Light Barrel (Short)", "visualType": "barrel_short", "pros": ["-12% ADS Time", "+3% Movement Speed"], "cons": ["-12% Damage Range", "+10% ADS Spread"], "modifiers": { "adsTimePct": -12, "movementSpeedPct": 3, "rangePct": -12, "adsSpreadPct": 10 } }
+      ],
+      "optic": [
+        { "id": "ar_opt_reddot", "name": "Classic Red Dot Sight", "visualType": "optic_reddot", "pros": ["Clean 1x Precision Sight"], "cons": ["+3% ADS Time"], "modifiers": { "adsTimePct": 3 } },
+        { "id": "ar_opt_holo", "name": "Holographic Sight 2", "visualType": "optic_holo", "pros": ["1.5x Sight", "-4% ADS Spread"], "cons": ["+5% ADS Time"], "modifiers": { "adsSpreadPct": -4, "adsTimePct": 5 } },
+        { "id": "ar_opt_3x", "name": "3X Tactical Scope 1", "visualType": "optic_scope_mid", "pros": ["3x Zoom", "-6% Vertical Recoil"], "cons": ["+9% ADS Time"], "modifiers": { "verticalRecoilPct": -6, "adsTimePct": 9 } }
+      ],
+      "stock": [
+        { "id": "ar_stk_none", "name": "No Stock", "visualType": "stock_none", "pros": ["-14% ADS Time", "+5% Movement Speed", "+12% ADS Strafe"], "cons": ["+14% Vertical Recoil", "+12% ADS Spread", "+15% Hit Flinch"], "modifiers": { "adsTimePct": -14, "movementSpeedPct": 5, "adsMovementSpeedPct": 12, "verticalRecoilPct": 14, "adsSpreadPct": 12, "hitFlinchPct": 15 } },
+        { "id": "ar_stk_steady", "name": "RTC Steady Stock", "visualType": "stock_heavy", "pros": ["-12% Vertical Recoil", "-10% Horizontal Recoil", "-18% Hit Flinch", "-8% ADS Spread"], "cons": ["+8% ADS Time", "-10% ADS Strafe"], "modifiers": { "verticalRecoilPct": -12, "horizontalRecoilPct": -10, "hitFlinchPct": -18, "adsSpreadPct": -8, "adsTimePct": 8, "adsMovementSpeedPct": -10 } },
+        { "id": "ar_stk_light", "name": "YKM Light Stock", "visualType": "stock_skeleton", "pros": ["+14% ADS Strafe", "-5% ADS Time"], "cons": ["+8% Hit Flinch", "+6% Horizontal Recoil"], "modifiers": { "adsMovementSpeedPct": 14, "adsTimePct": -5, "hitFlinchPct": 8, "horizontalRecoilPct": 6 } }
+      ],
+      "perk": [
+        { "id": "ar_prk_sleight", "name": "Sleight of Hand", "visualType": "none", "pros": ["-18% Reload Time"], "cons": [], "modifiers": { "reloadTimePct": -18 } },
+        { "id": "ar_prk_longshot", "name": "Long Shot", "visualType": "none", "pros": ["+10% Damage Range"], "cons": [], "modifiers": { "rangePct": 10 } },
+        { "id": "ar_prk_tough", "name": "Tough", "visualType": "none", "pros": ["-20% Hit Flinch"], "cons": [], "modifiers": { "hitFlinchPct": -20 } }
+      ],
+      "laser": [
+        { "id": "ar_las_owc", "name": "OWC Laser - Tactical", "visualType": "laser_green", "pros": ["-8% ADS Time", "-12% ADS Spread"], "cons": ["Visible ADS Laser"], "modifiers": { "adsTimePct": -8, "adsSpreadPct": -12 } },
+        { "id": "ar_las_mip", "name": "MIP Laser 5mW", "visualType": "laser_red", "pros": ["-22% Hipfire Spread", "-18% Sprint-to-Fire"], "cons": ["Visible Hipfire Laser"], "modifiers": { "hipfireSpreadPct": -22, "sprintToFirePct": -18 } },
+        { "id": "ar_las_rtc", "name": "RTC Laser 1mW", "visualType": "laser_cyan", "pros": ["-14% Hipfire Spread"], "cons": [], "modifiers": { "hipfireSpreadPct": -14 } }
+      ],
+      "underbarrel": [
+        { "id": "ar_ub_ranger", "name": "Ranger Foregrip", "visualType": "grip_vertical", "pros": ["-15% Vertical Recoil", "-10% ADS Spread", "-8% Horizontal Recoil"], "cons": ["+8% ADS Time", "-10% ADS Strafe"], "modifiers": { "verticalRecoilPct": -15, "adsSpreadPct": -10, "horizontalRecoilPct": -8, "adsTimePct": 8, "adsMovementSpeedPct": -10 } },
+        { "id": "ar_ub_operator", "name": "Operator Foregrip", "visualType": "grip_stubby", "pros": ["-14% Vertical Recoil"], "cons": ["+6% ADS Time"], "modifiers": { "verticalRecoilPct": -14, "adsTimePct": 6 } },
+        { "id": "ar_ub_angled", "name": "Tactical Foregrip A", "visualType": "grip_angled", "pros": ["-12% ADS Spread", "-6% Horizontal Recoil"], "cons": ["-4% ADS Strafe"], "modifiers": { "adsSpreadPct": -12, "horizontalRecoilPct": -6, "adsMovementSpeedPct": -4 } }
+      ],
+      "ammunition": [
+        { "id": "ar_mag_ext", "name": "Extended Mag A", "visualType": "mag_extended", "pros": ["+12 Magazine Capacity"], "cons": ["+4% ADS Time", "+6% Reload Time"], "modifiers": { "magSizeAdd": 12, "adsTimePct": 4, "reloadTimePct": 6 } },
+        { "id": "ar_mag_large", "name": "Large Extended Mag B", "visualType": "mag_drum", "pros": ["+24 Magazine Capacity"], "cons": ["+8% ADS Time", "+14% Reload Time", "-3% Movement Speed"], "modifiers": { "magSizeAdd": 24, "adsTimePct": 8, "reloadTimePct": 14, "movementSpeedPct": -3 } },
+        { "id": "ar_mag_heavy", "name": "Heavy Caliber Mag", "visualType": "mag_extended", "pros": ["+10% Damage", "+15% Damage Range"], "cons": ["+10% Vertical Recoil", "+5% ADS Time"], "modifiers": { "damagePct": 10, "rangePct": 15, "verticalRecoilPct": 10, "adsTimePct": 5 } }
+      ],
+      "rear_grip": [
+        { "id": "ar_grp_gran", "name": "Granulated Grip Tape", "visualType": "grip_tape", "pros": ["-14% ADS Spread"], "cons": ["-4% ADS Strafe"], "modifiers": { "adsSpreadPct": -14, "adsMovementSpeedPct": -4 } },
+        { "id": "ar_grp_stip", "name": "Stippled Grip Tape", "visualType": "grip_tape", "pros": ["-6% ADS Time", "-16% Sprint-to-Fire"], "cons": ["+10% ADS Spread", "+6% Vertical Recoil"], "modifiers": { "adsTimePct": -6, "sprintToFirePct": -16, "adsSpreadPct": 10, "verticalRecoilPct": 6 } },
+        { "id": "ar_grp_rub", "name": "Rubberized Grip Tape", "visualType": "grip_tape", "pros": ["-13% Vertical Recoil"], "cons": ["+8% ADS Spread"], "modifiers": { "verticalRecoilPct": -13, "adsSpreadPct": 8 } }
+      ]
+    },
+    "SMG": {
+      "muzzle": [
+        { "id": "smg_muz_mono", "name": "Monolithic Suppressor", "visualType": "suppressor_long", "pros": ["Silenced", "+25% Damage Range"], "cons": ["+9% ADS Time", "+7% ADS Spread"], "modifiers": { "rangePct": 25, "adsTimePct": 9, "adsSpreadPct": 7, "silenced": true } },
+        { "id": "smg_muz_comp", "name": "OWC Light Compensator", "visualType": "muzzle_brake", "pros": ["-12% Vertical Recoil", "-10% Horizontal Recoil"], "cons": ["+5% ADS Time"], "modifiers": { "verticalRecoilPct": -12, "horizontalRecoilPct": -10, "adsTimePct": 5 } },
+        { "id": "smg_muz_flash", "name": "MIP Light Flash Guard", "visualType": "flash_hider", "pros": ["-14% Hipfire Spread", "-10% ADS Spread"], "cons": ["+4% ADS Time"], "modifiers": { "hipfireSpreadPct": -14, "adsSpreadPct": -10, "adsTimePct": 4 } }
+      ],
+      "barrel": [
+        { "id": "smg_bar_ext", "name": "MIP Extended Light Barrel", "visualType": "barrel_long", "pros": ["+28% Damage Range", "+22% Bullet Speed", "-10% ADS Spread", "-8% Vertical Recoil"], "cons": ["+10% ADS Time", "-3% Movement Speed"], "modifiers": { "rangePct": 28, "bulletSpeedPct": 22, "adsSpreadPct": -10, "verticalRecoilPct": -8, "adsTimePct": 10, "movementSpeedPct": -3 } },
+        { "id": "smg_bar_int", "name": "Integral Suppressor Barrel", "visualType": "barrel_silenced", "pros": ["Silenced", "+15% Damage Range", "-6% ADS Time"], "cons": ["+8% ADS Spread"], "modifiers": { "rangePct": 15, "adsTimePct": -6, "adsSpreadPct": 8, "silenced": true } },
+        { "id": "smg_bar_short", "name": "MIP Light Short Barrel", "visualType": "barrel_short", "pros": ["-12% ADS Time", "+4% Movement Speed"], "cons": ["-12% Damage Range", "+8% Vertical Recoil"], "modifiers": { "adsTimePct": -12, "movementSpeedPct": 4, "rangePct": -12, "verticalRecoilPct": 8 } }
+      ],
+      "optic": [
+        { "id": "smg_opt_reddot", "name": "Classic Red Dot Sight", "visualType": "optic_reddot", "pros": ["Clean 1x Sight"], "cons": ["+3% ADS Time"], "modifiers": { "adsTimePct": 3 } },
+        { "id": "smg_opt_holo", "name": "Holographic Sight 1", "visualType": "optic_holo", "pros": ["1.5x Sight", "-4% ADS Spread"], "cons": ["+5% ADS Time"], "modifiers": { "adsSpreadPct": -4, "adsTimePct": 5 } }
+      ],
+      "stock": [
+        { "id": "smg_stk_none", "name": "No Stock", "visualType": "stock_none", "pros": ["-14% ADS Time", "+5% Movement Speed", "+14% ADS Strafe"], "cons": ["+15% Vertical Recoil", "+12% ADS Spread", "+14% Hit Flinch"], "modifiers": { "adsTimePct": -14, "movementSpeedPct": 5, "adsMovementSpeedPct": 14, "verticalRecoilPct": 15, "adsSpreadPct": 12, "hitFlinchPct": 14 } },
+        { "id": "smg_stk_light", "name": "YKM Light Stock", "visualType": "stock_skeleton", "pros": ["+14% ADS Strafe", "-6% ADS Time"], "cons": ["+8% Hit Flinch"], "modifiers": { "adsMovementSpeedPct": 14, "adsTimePct": -6, "hitFlinchPct": 8 } },
+        { "id": "smg_stk_steady", "name": "MIP Strike Stock", "visualType": "stock_heavy", "pros": ["-12% Horizontal Recoil", "-12% ADS Spread", "-16% Hit Flinch"], "cons": ["-10% ADS Strafe"], "modifiers": { "horizontalRecoilPct": -12, "adsSpreadPct": -12, "hitFlinchPct": -16, "adsMovementSpeedPct": -10 } }
+      ],
+      "perk": [
+        { "id": "smg_prk_sleight", "name": "Sleight of Hand", "visualType": "none", "pros": ["-18% Reload Time"], "cons": [], "modifiers": { "reloadTimePct": -18 } },
+        { "id": "smg_prk_longshot", "name": "Long Shot", "visualType": "none", "pros": ["+10% Damage Range"], "cons": [], "modifiers": { "rangePct": 10 } }
+      ],
+      "laser": [
+        { "id": "smg_las_owc", "name": "OWC Laser - Tactical", "visualType": "laser_green", "pros": ["-8% ADS Time", "-12% ADS Spread"], "cons": ["Visible ADS Laser"], "modifiers": { "adsTimePct": -8, "adsSpreadPct": -12 } },
+        { "id": "smg_las_mip", "name": "MIP Laser 5mW", "visualType": "laser_red", "pros": ["-25% Hipfire Spread", "-20% Sprint-to-Fire"], "cons": ["Visible Hipfire Laser"], "modifiers": { "hipfireSpreadPct": -25, "sprintToFirePct": -20 } }
+      ],
+      "underbarrel": [
+        { "id": "smg_ub_merc", "name": "Merc Foregrip", "visualType": "grip_vertical", "pros": ["-20% Hipfire Spread", "-12% Vertical Recoil"], "cons": ["+6% ADS Time", "-2% Movement Speed"], "modifiers": { "hipfireSpreadPct": -20, "verticalRecoilPct": -12, "adsTimePct": 6, "movementSpeedPct": -2 } },
+        { "id": "smg_ub_op", "name": "Operator Foregrip", "visualType": "grip_stubby", "pros": ["-15% Vertical Recoil", "-6% Horizontal Recoil"], "cons": ["+6% ADS Time"], "modifiers": { "verticalRecoilPct": -15, "horizontalRecoilPct": -6, "adsTimePct": 6 } }
+      ],
+      "ammunition": [
+        { "id": "smg_mag_ext", "name": "Extended Mag A", "visualType": "mag_extended", "pros": ["+15 Magazine Capacity"], "cons": ["+4% ADS Time", "+8% Reload Time"], "modifiers": { "magSizeAdd": 15, "adsTimePct": 4, "reloadTimePct": 8 } },
+        { "id": "smg_mag_fast", "name": "Fast Extended Mag", "visualType": "mag_extended", "pros": ["+10 Magazine Capacity", "-10% Reload Time"], "cons": ["+4% ADS Time"], "modifiers": { "magSizeAdd": 10, "reloadTimePct": -10, "adsTimePct": 4 } }
+      ],
+      "rear_grip": [
+        { "id": "smg_grp_gran", "name": "Granulated Grip Tape", "visualType": "grip_tape", "pros": ["-14% ADS Spread"], "cons": ["-4% ADS Strafe"], "modifiers": { "adsSpreadPct": -14, "adsMovementSpeedPct": -4 } },
+        { "id": "smg_grp_stip", "name": "Stippled Grip Tape", "visualType": "grip_tape", "pros": ["-7% ADS Time", "-18% Sprint-to-Fire"], "cons": ["+12% ADS Spread"], "modifiers": { "adsTimePct": -7, "sprintToFirePct": -18, "adsSpreadPct": 12 } }
+      ]
+    },
+    "SNIPER": {
+      "muzzle": [
+        { "id": "snp_muz_tac", "name": "Tactical Suppressor", "visualType": "suppressor_long", "pros": ["Silenced", "+10% Bullet Speed"], "cons": ["+5% ADS Time"], "modifiers": { "bulletSpeedPct": 10, "adsTimePct": 5, "silenced": true } },
+        { "id": "snp_muz_light", "name": "OWC Light Suppressor", "visualType": "suppressor_short", "pros": ["Silenced", "No ADS Penalty"], "cons": ["-8% Bullet Speed"], "modifiers": { "bulletSpeedPct": -8, "silenced": true } }
+      ],
+      "barrel": [
+        { "id": "snp_bar_light", "name": "MIP Light Barrel", "visualType": "barrel_short", "pros": ["-12% ADS Time", "+3% Movement Speed"], "cons": ["+10% Hit Flinch", "-8% Bullet Speed"], "modifiers": { "adsTimePct": -12, "movementSpeedPct": 3, "hitFlinchPct": 10, "bulletSpeedPct": -8 } },
+        { "id": "snp_bar_heavy", "name": "OWC Heavy Barrel", "visualType": "barrel_long", "pros": ["+26% Bullet Speed", "-18% Hit Flinch", "-12% Vertical Recoil"], "cons": ["+14% ADS Time", "-4% Movement Speed"], "modifiers": { "bulletSpeedPct": 26, "hitFlinchPct": -18, "verticalRecoilPct": -12, "adsTimePct": 14, "movementSpeedPct": -4 } }
+      ],
+      "optic": [
+        { "id": "snp_opt_6x", "name": "6X Tactical Scope C", "visualType": "optic_sniper", "pros": ["Crisp 6x Zoom", "-10% Hit Flinch"], "cons": ["+3% ADS Time"], "modifiers": { "hitFlinchPct": -10, "adsTimePct": 3 } },
+        { "id": "snp_opt_4x", "name": "4.4X Tactical Scope", "visualType": "optic_scope_mid", "pros": ["-4% ADS Time", "Wide FOV"], "cons": [], "modifiers": { "adsTimePct": -4 } }
+      ],
+      "stock": [
+        { "id": "snp_stk_combat", "name": "YKM Combat Stock", "visualType": "stock_skeleton", "pros": ["-14% ADS Time", "-10% Sprint-to-Fire"], "cons": ["+16% Hit Flinch"], "modifiers": { "adsTimePct": -14, "sprintToFirePct": -10, "hitFlinchPct": 16 } },
+        { "id": "snp_stk_steady", "name": "RTC Steady Stock", "visualType": "stock_heavy", "pros": ["-25% Hit Flinch", "-15% Vertical Recoil"], "cons": ["+10% ADS Time"], "modifiers": { "hitFlinchPct": -25, "verticalRecoilPct": -15, "adsTimePct": 10 } }
+      ],
+      "perk": [
+        { "id": "snp_prk_fmj", "name": "FMJ", "visualType": "none", "pros": ["Wallbang Penetration", "+8% Bullet Speed"], "cons": [], "modifiers": { "bulletSpeedPct": 8 } },
+        { "id": "snp_prk_tough", "name": "Toughness", "visualType": "none", "pros": ["-22% Hit Flinch"], "cons": [], "modifiers": { "hitFlinchPct": -22 } }
+      ],
+      "laser": [
+        { "id": "snp_las_owc", "name": "OWC Laser - Tactical", "visualType": "laser_green", "pros": ["-9% ADS Time", "-10% ADS Spread"], "cons": ["Visible ADS Laser"], "modifiers": { "adsTimePct": -9, "adsSpreadPct": -10 } },
+        { "id": "snp_las_mip", "name": "MIP Laser 5mW", "visualType": "laser_red", "pros": ["-18% Sprint-to-Fire", "-20% Hipfire Spread"], "cons": ["Visible Hipfire Laser"], "modifiers": { "sprintToFirePct": -18, "hipfireSpreadPct": -20 } }
+      ],
+      "underbarrel": [
+        { "id": "snp_ub_bipod", "name": "Tactical Bipod", "visualType": "grip_bipod", "pros": ["-20% Vertical Recoil", "-16% Hit Flinch"], "cons": ["+4% ADS Time"], "modifiers": { "verticalRecoilPct": -20, "hitFlinchPct": -16, "adsTimePct": 4 } },
+        { "id": "snp_ub_stop", "name": "Precision Handstop", "visualType": "grip_angled", "pros": ["-5% ADS Time", "+6% ADS Strafe"], "cons": [], "modifiers": { "adsTimePct": -5, "adsMovementSpeedPct": 6 } }
+      ],
+      "ammunition": [
+        { "id": "snp_mag_ext", "name": "Extended Mag A", "visualType": "mag_extended", "pros": ["+3 Magazine Capacity"], "cons": ["+4% ADS Time"], "modifiers": { "magSizeAdd": 3, "adsTimePct": 4 } },
+        { "id": "snp_mag_fast", "name": "Fast Reload Mag", "visualType": "mag_standard", "pros": ["-16% Reload Time"], "cons": [], "modifiers": { "reloadTimePct": -16 } }
+      ],
+      "rear_grip": [
+        { "id": "snp_grp_stip", "name": "Stippled Grip Tape", "visualType": "grip_tape", "pros": ["-6% ADS Time", "-14% Sprint-to-Fire"], "cons": ["+10% Hit Flinch"], "modifiers": { "adsTimePct": -6, "sprintToFirePct": -14, "hitFlinchPct": 10 } },
+        { "id": "snp_grp_gran", "name": "Granulated Grip Tape", "visualType": "grip_tape", "pros": ["-14% Hit Flinch", "-10% ADS Spread"], "cons": [], "modifiers": { "hitFlinchPct": -14, "adsSpreadPct": -10 } }
+      ]
+    },
+    "LMG": {
+      "muzzle": [
+        { "id": "lmg_muz_mono", "name": "Monolithic Suppressor", "visualType": "suppressor_long", "pros": ["Silenced", "+25% Damage Range"], "cons": ["+10% ADS Time"], "modifiers": { "rangePct": 25, "adsTimePct": 10, "silenced": true } },
+        { "id": "lmg_muz_comp", "name": "RTC Compensator", "visualType": "muzzle_brake", "pros": ["-16% Vertical Recoil", "-12% Horizontal Recoil"], "cons": ["+6% ADS Time"], "modifiers": { "verticalRecoilPct": -16, "horizontalRecoilPct": -12, "adsTimePct": 6 } }
+      ],
+      "barrel": [
+        { "id": "lmg_bar_heavy", "name": "Heavy Long Barrel", "visualType": "barrel_long", "pros": ["+30% Damage Range", "+25% Bullet Speed", "-12% Vertical Recoil"], "cons": ["+14% ADS Time", "-4% Movement Speed"], "modifiers": { "rangePct": 30, "bulletSpeedPct": 25, "verticalRecoilPct": -12, "adsTimePct": 14, "movementSpeedPct": -4 } },
+        { "id": "lmg_bar_light", "name": "MIP Light Short Barrel", "visualType": "barrel_short", "pros": ["-14% ADS Time", "+5% Movement Speed"], "cons": ["-12% Damage Range", "+10% Vertical Recoil"], "modifiers": { "adsTimePct": -14, "movementSpeedPct": 5, "rangePct": -12, "verticalRecoilPct": 10 } }
+      ],
+      "optic": [
+        { "id": "lmg_opt_reddot", "name": "Classic Red Dot Sight", "visualType": "optic_reddot", "pros": ["Clean 1x Sight"], "cons": ["+3% ADS Time"], "modifiers": { "adsTimePct": 3 } },
+        { "id": "lmg_opt_holo", "name": "Holographic Sight 2", "visualType": "optic_holo", "pros": ["1.5x Sight", "-5% ADS Spread"], "cons": ["+5% ADS Time"], "modifiers": { "adsSpreadPct": -5, "adsTimePct": 5 } }
+      ],
+      "stock": [
+        { "id": "lmg_stk_none", "name": "No Stock", "visualType": "stock_none", "pros": ["-16% ADS Time", "+6% Movement Speed", "+14% ADS Strafe"], "cons": ["+14% Vertical Recoil", "+12% Hit Flinch"], "modifiers": { "adsTimePct": -16, "movementSpeedPct": 6, "adsMovementSpeedPct": 14, "verticalRecoilPct": 14, "hitFlinchPct": 12 } },
+        { "id": "lmg_stk_steady", "name": "RTC Steady Stock", "visualType": "stock_heavy", "pros": ["-14% Vertical Recoil", "-14% Horizontal Recoil", "-20% Hit Flinch"], "cons": ["+8% ADS Time"], "modifiers": { "verticalRecoilPct": -14, "horizontalRecoilPct": -14, "hitFlinchPct": -20, "adsTimePct": 8 } }
+      ],
+      "perk": [
+        { "id": "lmg_prk_disable", "name": "Disable", "visualType": "none", "pros": ["Slows Hit Targets", "-10% Hit Flinch"], "cons": [], "modifiers": { "hitFlinchPct": -10 } },
+        { "id": "lmg_prk_sleight", "name": "Sleight of Hand", "visualType": "none", "pros": ["-20% Reload Time"], "cons": [], "modifiers": { "reloadTimePct": -20 } }
+      ],
+      "laser": [
+        { "id": "lmg_las_owc", "name": "OWC Laser - Tactical", "visualType": "laser_green", "pros": ["-9% ADS Time", "-14% ADS Spread"], "cons": ["Visible ADS Laser"], "modifiers": { "adsTimePct": -9, "adsSpreadPct": -14 } }
+      ],
+      "underbarrel": [
+        { "id": "lmg_ub_ranger", "name": "Ranger Foregrip", "visualType": "grip_vertical", "pros": ["-16% Vertical Recoil", "-12% ADS Spread"], "cons": ["+8% ADS Time"], "modifiers": { "verticalRecoilPct": -16, "adsSpreadPct": -12, "adsTimePct": 8 } },
+        { "id": "lmg_ub_op", "name": "Operator Foregrip", "visualType": "grip_stubby", "pros": ["-14% Vertical Recoil"], "cons": ["+6% ADS Time"], "modifiers": { "verticalRecoilPct": -14, "adsTimePct": 6 } }
+      ],
+      "ammunition": [
+        { "id": "lmg_mag_carbine", "name": "Light Carbine Mag", "visualType": "mag_extended", "pros": ["-14% ADS Time", "+6% Movement Speed", "-25% Reload Time"], "cons": ["-40 Magazine Capacity"], "modifiers": { "adsTimePct": -14, "movementSpeedPct": 6, "reloadTimePct": -25, "magSizeAdd": -40 } },
+        { "id": "lmg_mag_belt", "name": "Extended Belt Box", "visualType": "mag_drum", "pros": ["+40 Magazine Capacity"], "cons": ["+8% ADS Time", "-3% Movement Speed"], "modifiers": { "magSizeAdd": 40, "adsTimePct": 8, "movementSpeedPct": -3 } }
+      ],
+      "rear_grip": [
+        { "id": "lmg_grp_gran", "name": "Granulated Grip Tape", "visualType": "grip_tape", "pros": ["-14% ADS Spread"], "cons": ["-4% ADS Strafe"], "modifiers": { "adsSpreadPct": -14, "adsMovementSpeedPct": -4 } },
+        { "id": "lmg_grp_stip", "name": "Stippled Grip Tape", "visualType": "grip_tape", "pros": ["-7% ADS Time", "-16% Sprint-to-Fire"], "cons": ["+10% ADS Spread"], "modifiers": { "adsTimePct": -7, "sprintToFirePct": -16, "adsSpreadPct": 10 } }
+      ]
+    },
+    "SHOTGUN": {
+      "muzzle": [
+        { "id": "sg_muz_marauder", "name": "Marauder Suppressor", "visualType": "suppressor_long", "pros": ["Silenced", "+20% Damage Range", "-18% ADS & Hip Spread"], "cons": ["+10% ADS Time"], "modifiers": { "rangePct": 20, "adsSpreadPct": -18, "hipfireSpreadPct": -18, "adsTimePct": 10, "silenced": true } },
+        { "id": "sg_muz_choke", "name": "Choke", "visualType": "muzzle_brake", "pros": ["+15% Damage Range", "-16% Pellet Spread"], "cons": ["+6% ADS Time"], "modifiers": { "rangePct": 15, "adsSpreadPct": -16, "hipfireSpreadPct": -14, "adsTimePct": 6 } }
+      ],
+      "barrel": [
+        { "id": "sg_bar_ext", "name": "RTC Extended Light Barrel", "visualType": "barrel_long", "pros": ["+25% Damage Range", "-14% Pellet Spread"], "cons": ["+10% ADS Time", "-3% Movement Speed"], "modifiers": { "rangePct": 25, "adsSpreadPct": -14, "hipfireSpreadPct": -12, "adsTimePct": 10, "movementSpeedPct": -3 } },
+        { "id": "sg_bar_short", "name": "Sawed-Off Barrel", "visualType": "barrel_short", "pros": ["-14% ADS Time", "+6% Movement Speed"], "cons": ["-18% Damage Range", "+16% Hipfire Spread"], "modifiers": { "adsTimePct": -14, "movementSpeedPct": 6, "rangePct": -18, "hipfireSpreadPct": 16 } }
+      ],
+      "optic": [
+        { "id": "sg_opt_reddot", "name": "Classic Red Dot Sight", "visualType": "optic_reddot", "pros": ["Clean 1x Sight"], "cons": ["+3% ADS Time"], "modifiers": { "adsTimePct": 3 } }
+      ],
+      "stock": [
+        { "id": "sg_stk_none", "name": "No Stock", "visualType": "stock_none", "pros": ["-14% ADS Time", "+6% Movement Speed"], "cons": ["+12% Vertical Recoil", "+10% Hit Flinch"], "modifiers": { "adsTimePct": -14, "movementSpeedPct": 6, "verticalRecoilPct": 12, "hitFlinchPct": 10 } },
+        { "id": "sg_stk_steady", "name": "Tactical Stock", "visualType": "stock_heavy", "pros": ["-12% ADS Spread", "-14% Hit Flinch"], "cons": ["+6% ADS Time"], "modifiers": { "adsSpreadPct": -12, "hitFlinchPct": -14, "adsTimePct": 6 } }
+      ],
+      "perk": [
+        { "id": "sg_prk_speed", "name": "Speed Up Kill", "visualType": "none", "pros": ["+4% Movement Speed"], "cons": [], "modifiers": { "movementSpeedPct": 4 } },
+        { "id": "sg_prk_sleight", "name": "Sleight of Hand", "visualType": "none", "pros": ["-18% Reload Time"], "cons": [], "modifiers": { "reloadTimePct": -18 } }
+      ],
+      "laser": [
+        { "id": "sg_las_mip", "name": "MIP Laser 5mW", "visualType": "laser_red", "pros": ["-25% Hipfire Spread", "-22% Sprint-to-Fire"], "cons": ["Visible Hipfire Laser"], "modifiers": { "hipfireSpreadPct": -25, "sprintToFirePct": -22 } },
+        { "id": "sg_las_owc", "name": "OWC Laser - Tactical", "visualType": "laser_green", "pros": ["-8% ADS Time", "-14% ADS Spread"], "cons": ["Visible ADS Laser"], "modifiers": { "adsTimePct": -8, "adsSpreadPct": -14 } }
+      ],
+      "underbarrel": [
+        { "id": "sg_ub_merc", "name": "Merc Foregrip", "visualType": "grip_vertical", "pros": ["-18% Hipfire Spread", "-10% Vertical Recoil"], "cons": ["+6% ADS Time"], "modifiers": { "hipfireSpreadPct": -18, "verticalRecoilPct": -10, "adsTimePct": 6 } }
+      ],
+      "ammunition": [
+        { "id": "sg_mag_slug", "name": "500gr Slug Reload", "visualType": "mag_extended", "pros": ["+45% Damage Range", "-35% ADS Spread"], "cons": ["+15% Vertical Recoil"], "modifiers": { "rangePct": 45, "adsSpreadPct": -35, "verticalRecoilPct": 15 } },
+        { "id": "sg_mag_ext", "name": "Extended Tube (+2)", "visualType": "mag_extended", "pros": ["+2 Shell Capacity"], "cons": ["+6% Reload Time"], "modifiers": { "magSizeAdd": 2, "reloadTimePct": 6 } }
+      ],
+      "rear_grip": [
+        { "id": "sg_grp_stip", "name": "Stippled Grip Tape", "visualType": "grip_tape", "pros": ["-8% ADS Time", "-18% Sprint-to-Fire"], "cons": ["+8% ADS Spread"], "modifiers": { "adsTimePct": -8, "sprintToFirePct": -18, "adsSpreadPct": 8 } },
+        { "id": "sg_grp_gran", "name": "Granulated Grip Tape", "visualType": "grip_tape", "pros": ["-15% ADS Spread"], "cons": ["-4% ADS Strafe"], "modifiers": { "adsSpreadPct": -15, "adsMovementSpeedPct": -4 } }
+      ]
+    },
+    "MARKSMAN": {
+      "muzzle": [
+        { "id": "mrk_muz_tac", "name": "Tactical Suppressor", "visualType": "suppressor_long", "pros": ["Silenced", "+12% Damage Range"], "cons": ["+5% ADS Time"], "modifiers": { "rangePct": 12, "adsTimePct": 5, "silenced": true } },
+        { "id": "mrk_muz_comp", "name": "RTC Compensator", "visualType": "muzzle_brake", "pros": ["-16% Vertical Recoil", "-12% Horizontal Recoil"], "cons": ["+5% ADS Time"], "modifiers": { "verticalRecoilPct": -16, "horizontalRecoilPct": -12, "adsTimePct": 5 } }
+      ],
+      "barrel": [
+        { "id": "mrk_bar_ext", "name": "MIP Extended Light Barrel", "visualType": "barrel_long", "pros": ["+28% Damage Range", "+25% Bullet Speed", "-12% Hit Flinch"], "cons": ["+10% ADS Time"], "modifiers": { "rangePct": 28, "bulletSpeedPct": 25, "hitFlinchPct": -12, "adsTimePct": 10 } },
+        { "id": "mrk_bar_light", "name": "MIP Light Barrel", "visualType": "barrel_short", "pros": ["-12% ADS Time", "+4% Movement Speed"], "cons": ["-10% Bullet Speed", "+10% Hit Flinch"], "modifiers": { "adsTimePct": -12, "movementSpeedPct": 4, "bulletSpeedPct": -10, "hitFlinchPct": 10 } }
+      ],
+      "optic": [
+        { "id": "mrk_opt_reddot", "name": "Classic Red Dot Sight", "visualType": "optic_reddot", "pros": ["Clean 1x Sight"], "cons": ["+3% ADS Time"], "modifiers": { "adsTimePct": 3 } },
+        { "id": "mrk_opt_3x", "name": "3X Tactical Scope 1", "visualType": "optic_scope_mid", "pros": ["3x Precision Zoom"], "cons": ["+7% ADS Time"], "modifiers": { "adsTimePct": 7 } }
+      ],
+      "stock": [
+        { "id": "mrk_stk_steady", "name": "MIP Stalker / Steady Stock", "visualType": "stock_heavy", "pros": ["-24% Hit Flinch", "-14% Vertical Recoil"], "cons": ["+6% ADS Time"], "modifiers": { "hitFlinchPct": -24, "verticalRecoilPct": -14, "adsTimePct": 6 } },
+        { "id": "mrk_stk_light", "name": "YKM Light Stock", "visualType": "stock_skeleton", "pros": ["-10% ADS Time", "+12% ADS Strafe"], "cons": ["+12% Hit Flinch"], "modifiers": { "adsTimePct": -10, "adsMovementSpeedPct": 12, "hitFlinchPct": 12 } }
+      ],
+      "perk": [
+        { "id": "mrk_prk_disable", "name": "Disable", "visualType": "none", "pros": ["Slows Hit Targets"], "cons": [], "modifiers": {} },
+        { "id": "mrk_prk_tough", "name": "Toughness", "visualType": "none", "pros": ["-20% Hit Flinch"], "cons": [], "modifiers": { "hitFlinchPct": -20 } }
+      ],
+      "laser": [
+        { "id": "mrk_las_owc", "name": "OWC Laser - Tactical", "visualType": "laser_green", "pros": ["-8% ADS Time", "-12% ADS Spread"], "cons": ["Visible ADS Laser"], "modifiers": { "adsTimePct": -8, "adsSpreadPct": -12 } }
+      ],
+      "underbarrel": [
+        { "id": "mrk_ub_op", "name": "Tactical Foregrip A", "visualType": "grip_angled", "pros": ["-14% ADS Spread", "-10% Hit Flinch"], "cons": ["-4% ADS Strafe"], "modifiers": { "adsSpreadPct": -14, "hitFlinchPct": -10, "adsMovementSpeedPct": -4 } }
+      ],
+      "ammunition": [
+        { "id": "mrk_mag_ext", "name": "30 Round Extended Mag", "visualType": "mag_extended", "pros": ["+10 Magazine Capacity"], "cons": ["+5% ADS Time"], "modifiers": { "magSizeAdd": 10, "adsTimePct": 5 } }
+      ],
+      "rear_grip": [
+        { "id": "mrk_grp_gran", "name": "Granulated Grip Tape", "visualType": "grip_tape", "pros": ["-14% ADS Spread", "-12% Hit Flinch"], "cons": ["-4% ADS Strafe"], "modifiers": { "adsSpreadPct": -14, "hitFlinchPct": -12, "adsMovementSpeedPct": -4 } }
+      ]
+    },
+    "PISTOL": {
+      "muzzle": [
+        { "id": "pst_muz_mono", "name": "Monolithic Suppressor", "visualType": "suppressor_short", "pros": ["Silenced", "+20% Damage Range"], "cons": ["+8% ADS Time"], "modifiers": { "rangePct": 20, "adsTimePct": 8, "silenced": true } },
+        { "id": "pst_muz_comp", "name": "OWC Compensator", "visualType": "muzzle_brake", "pros": ["-14% Vertical Recoil"], "cons": ["+4% ADS Time"], "modifiers": { "verticalRecoilPct": -14, "adsTimePct": 4 } }
+      ],
+      "barrel": [
+        { "id": "pst_bar_ext", "name": "OWC Marksman Barrel", "visualType": "barrel_long", "pros": ["+28% Damage Range", "-12% ADS Spread", "-10% Vertical Recoil"], "cons": ["+10% ADS Time"], "modifiers": { "rangePct": 28, "adsSpreadPct": -12, "verticalRecoilPct": -10, "adsTimePct": 10 } }
+      ],
+      "optic": [
+        { "id": "pst_opt_reddot", "name": "Classic Red Dot Sight", "visualType": "optic_reddot", "pros": ["Clean 1x Sight"], "cons": ["+3% ADS Time"], "modifiers": { "adsTimePct": 3 } }
+      ],
+      "stock": [
+        { "id": "pst_stk_light", "name": "Tactical Folding Stock", "visualType": "stock_skeleton", "pros": ["-14% Vertical Recoil", "-12% ADS Spread"], "cons": ["+6% ADS Time"], "modifiers": { "verticalRecoilPct": -14, "adsSpreadPct": -12, "adsTimePct": 6 } }
+      ],
+      "perk": [
+        { "id": "pst_prk_akimbo", "name": "Akimbo / Fast Swap", "visualType": "none", "pros": ["-20% Sprint-to-Fire", "+25% Fire Rate"], "cons": ["+30% Hipfire Spread"], "modifiers": { "sprintToFirePct": -20, "rpmPct": 25, "hipfireSpreadPct": 30 } },
+        { "id": "pst_prk_sleight", "name": "Sleight of Hand", "visualType": "none", "pros": ["-18% Reload Time"], "cons": [], "modifiers": { "reloadTimePct": -18 } }
+      ],
+      "laser": [
+        { "id": "pst_las_mip", "name": "MIP Laser 5mW", "visualType": "laser_red", "pros": ["-24% Hipfire Spread", "-18% Sprint-to-Fire"], "cons": ["Visible Hipfire Laser"], "modifiers": { "hipfireSpreadPct": -24, "sprintToFirePct": -18 } },
+        { "id": "pst_las_owc", "name": "OWC Laser - Tactical", "visualType": "laser_green", "pros": ["-8% ADS Time", "-12% ADS Spread"], "cons": ["Visible ADS Laser"], "modifiers": { "adsTimePct": -8, "adsSpreadPct": -12 } }
+      ],
+      "underbarrel": [
+        { "id": "pst_ub_trig", "name": "Lightweight Trigger", "visualType": "none", "pros": ["+15% Fire Rate"], "cons": ["+8% Vertical Recoil"], "modifiers": { "rpmPct": 15, "verticalRecoilPct": 8 } }
+      ],
+      "ammunition": [
+        { "id": "pst_mag_ext", "name": "Extended Mag A", "visualType": "mag_extended", "pros": ["+10 Magazine Capacity"], "cons": ["+4% ADS Time"], "modifiers": { "magSizeAdd": 10, "adsTimePct": 4 } }
+      ],
+      "rear_grip": [
+        { "id": "pst_grp_gran", "name": "Granulated Grip Tape", "visualType": "grip_tape", "pros": ["-14% ADS Spread"], "cons": [], "modifiers": { "adsSpreadPct": -14 } },
+        { "id": "pst_grp_stip", "name": "Stippled Grip Tape", "visualType": "grip_tape", "pros": ["-8% ADS Time", "-16% Sprint-to-Fire"], "cons": ["+8% ADS Spread"], "modifiers": { "adsTimePct": -8, "sprintToFirePct": -16, "adsSpreadPct": 8 } }
+      ]
+    }
+  }
+}

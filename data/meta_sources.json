@@ -1,0 +1,60 @@
+{
+  "season": "Season 11 (Dec 2026)",
+  "redditSubreddits": [
+    "CallOfDutyMobile",
+    "CODMobile_Loadouts"
+  ],
+  "redditKeywords": [
+    "gunsmith",
+    "meta",
+    "loadout",
+    "build",
+    "patch",
+    "buff",
+    "nerf",
+    "ttk",
+    "season",
+    "tier"
+  ],
+  "youtubeChannels": [
+    { "name": "CODM Official", "channelId": "UCF6C0mN8M7N9Y0H2M1f7w2A", "url": "https://www.youtube.com/@CallofDutyMobile" }
+  ],
+  "curatedLinks": [
+    {
+      "title": "r/CODMobile_Loadouts — Community Gunsmith Builds & Discussions",
+      "source": "Reddit",
+      "url": "https://www.reddit.com/r/CODMobile_Loadouts/",
+      "tag": "Loadouts"
+    },
+    {
+      "title": "r/CallOfDutyMobile — Season 11 Patch Notes & Ranked Meta Megathread",
+      "source": "Reddit",
+      "url": "https://www.reddit.com/r/CallOfDutyMobile/",
+      "tag": "Patch Notes"
+    },
+    {
+      "title": "YouTube — CODM Season 11 Top 10 Meta Guns & Gunsmith Analysis",
+      "source": "YouTube",
+      "url": "https://www.youtube.com/results?search_query=CODM+Season+11+meta+gunsmith+loadouts",
+      "tag": "Video Analysis"
+    },
+    {
+      "title": "YouTube — CODM BR 300 HP Kinetic Meta Beams & TTK Testing",
+      "source": "YouTube",
+      "url": "https://www.youtube.com/results?search_query=CODM+BR+meta+gunsmith+builds",
+      "tag": "BR Meta"
+    },
+    {
+      "title": "Call of Duty: Mobile — Official Season Patch Notes & Intel",
+      "source": "Patch Notes",
+      "url": "https://www.callofduty.com/mobile",
+      "tag": "Official"
+    },
+    {
+      "title": "CODM Community Weapon Stats & Gunsmith Discussion Hub",
+      "source": "Forum",
+      "url": "https://www.reddit.com/r/CallOfDutyMobile/search/?q=gunsmith+meta&sort=new",
+      "tag": "Community"
+    }
+  ]
+}

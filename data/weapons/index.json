@@ -1,0 +1,31 @@
+{
+  "weapons": [
+    {
+      "id": "m13",
+      "name": "M13",
+      "class": "Assault Rifle",
+      "archetype": "AR",
+      "fireMode": "full-auto",
+      "verified": false,
+      "file": "./data/weapons/m13.json"
+    },
+    {
+      "id": "qq9",
+      "name": "QQ9",
+      "class": "SMG",
+      "archetype": "SMG",
+      "fireMode": "full-auto",
+      "verified": false,
+      "file": "./data/weapons/qq9.json"
+    },
+    {
+      "id": "dlq33",
+      "name": "DL Q33",
+      "class": "Sniper",
+      "archetype": "SNIPER",
+      "fireMode": "bolt-action",
+      "verified": false,
+      "file": "./data/weapons/dlq33.json"
+    }
+  ]
+}

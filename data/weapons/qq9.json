@@ -1,0 +1,582 @@
+{
+  "id": "qq9",
+  "name": "QQ9",
+  "class": "SMG",
+  "archetype": "SMG",
+  "fireMode": "full-auto",
+  "verified": false,
+  "patchVersion": "Placeholder \u2014 awaiting in-game sync",
+  "description": "Agile close-quarters SMG with blisteringly fast handling, strong strafe speed, and lethal close-range TTK.",
+  "baseStats": {
+    "rpm": 830,
+    "adsTimeMs": 205,
+    "sprintToFireMs": 110,
+    "reloadTimeMs": 1850,
+    "magSize": 30,
+    "movementSpeedMs": 6.85,
+    "adsMovementSpeedMs": 4.1,
+    "bulletSpeedMs": 500,
+    "adsSpreadScore": 0.54,
+    "hipfireSpreadScore": 2.05,
+    "verticalRecoil": 1.18,
+    "horizontalRecoil": 1.05,
+    "hitFlinch": 0.78
+  },
+  "damageRanges": [
+    {
+      "maxMeters": 12,
+      "damage": 28
+    },
+    {
+      "maxMeters": 20,
+      "damage": 22
+    },
+    {
+      "maxMeters": 30,
+      "damage": 18
+    },
+    {
+      "maxMeters": 999,
+      "damage": 16
+    }
+  ],
+  "hitboxMultipliers": {
+    "head": 1.35,
+    "upperChest": 1.1,
+    "lowerChest": 1.0,
+    "arms": 1.0,
+    "legs": 0.85
+  },
+  "attachments": {
+    "muzzle": [
+      {
+        "id": "qq9_muzzle_monolithic",
+        "name": "Monolithic Suppressor",
+        "visualType": "suppressor_long",
+        "pros": [
+          "Silenced",
+          "+25% Damage Range"
+        ],
+        "cons": [
+          "+9% ADS Time",
+          "+7% ADS Spread"
+        ],
+        "modifiers": {
+          "rangePct": 25,
+          "adsTimePct": 9,
+          "adsSpreadPct": 7,
+          "silenced": true
+        }
+      },
+      {
+        "id": "qq9_muzzle_compensator",
+        "name": "OWC Light Compensator",
+        "visualType": "muzzle_brake",
+        "pros": [
+          "-12% Vertical Recoil",
+          "-10% Horizontal Recoil"
+        ],
+        "cons": [
+          "+5% ADS Time"
+        ],
+        "modifiers": {
+          "verticalRecoilPct": -12,
+          "horizontalRecoilPct": -10,
+          "adsTimePct": 5
+        }
+      },
+      {
+        "id": "qq9_muzzle_flashguard",
+        "name": "MIP Light Flash Guard",
+        "visualType": "flash_hider",
+        "pros": [
+          "-12% Hipfire Spread",
+          "-10% ADS Spread"
+        ],
+        "cons": [
+          "+4% ADS Time"
+        ],
+        "modifiers": {
+          "hipfireSpreadPct": -12,
+          "adsSpreadPct": -10,
+          "adsTimePct": 4
+        }
+      }
+    ],
+    "barrel": [
+      {
+        "id": "qq9_barrel_recon",
+        "name": "RTC Recon Tac Long",
+        "visualType": "barrel_long",
+        "pros": [
+          "+30% Damage Range",
+          "+22% Bullet Speed",
+          "-10% Vertical Recoil",
+          "-10% ADS Spread"
+        ],
+        "cons": [
+          "+12% ADS Time",
+          "-3% Movement Speed"
+        ],
+        "modifiers": {
+          "rangePct": 30,
+          "bulletSpeedPct": 22,
+          "verticalRecoilPct": -10,
+          "adsSpreadPct": -10,
+          "adsTimePct": 12,
+          "movementSpeedPct": -3
+        }
+      },
+      {
+        "id": "qq9_barrel_integral",
+        "name": "Monolithic Integral Suppressor",
+        "visualType": "barrel_silenced",
+        "pros": [
+          "Silenced",
+          "+15% Damage Range",
+          "-6% ADS Time"
+        ],
+        "cons": [
+          "+8% ADS Spread"
+        ],
+        "modifiers": {
+          "rangePct": 15,
+          "adsTimePct": -6,
+          "adsSpreadPct": 8,
+          "silenced": true
+        }
+      },
+      {
+        "id": "qq9_barrel_light",
+        "name": "MIP Tactical Barrel",
+        "visualType": "barrel_short",
+        "pros": [
+          "-10% ADS Time",
+          "+3% Movement Speed"
+        ],
+        "cons": [
+          "-12% Damage Range",
+          "+8% Vertical Recoil"
+        ],
+        "modifiers": {
+          "adsTimePct": -10,
+          "movementSpeedPct": 3,
+          "rangePct": -12,
+          "verticalRecoilPct": 8
+        }
+      }
+    ],
+    "optic": [
+      {
+        "id": "qq9_optic_reddot",
+        "name": "Classic Red Dot Sight",
+        "visualType": "optic_reddot",
+        "pros": [
+          "Clean 1x Sight Picture"
+        ],
+        "cons": [
+          "+3% ADS Time"
+        ],
+        "modifiers": {
+          "adsTimePct": 3
+        }
+      },
+      {
+        "id": "qq9_optic_holo",
+        "name": "Holographic Sight 1",
+        "visualType": "optic_holo",
+        "pros": [
+          "1.5x Clear Sight",
+          "-4% ADS Spread"
+        ],
+        "cons": [
+          "+5% ADS Time"
+        ],
+        "modifiers": {
+          "adsSpreadPct": -4,
+          "adsTimePct": 5
+        }
+      },
+      {
+        "id": "qq9_optic_tac",
+        "name": "Tactical Scope",
+        "visualType": "optic_scope_mid",
+        "pros": [
+          "2x Zoom",
+          "-5% Horizontal Recoil"
+        ],
+        "cons": [
+          "+8% ADS Time"
+        ],
+        "modifiers": {
+          "horizontalRecoilPct": -5,
+          "adsTimePct": 8
+        }
+      }
+    ],
+    "stock": [
+      {
+        "id": "qq9_stock_nostock",
+        "name": "No Stock",
+        "visualType": "stock_none",
+        "pros": [
+          "-15% ADS Time",
+          "+6% Movement Speed",
+          "+14% ADS Movement Speed"
+        ],
+        "cons": [
+          "+16% Vertical Recoil",
+          "+14% ADS Spread",
+          "+15% Hit Flinch"
+        ],
+        "modifiers": {
+          "adsTimePct": -15,
+          "movementSpeedPct": 6,
+          "adsMovementSpeedPct": 14,
+          "verticalRecoilPct": 16,
+          "adsSpreadPct": 14,
+          "hitFlinchPct": 15
+        }
+      },
+      {
+        "id": "qq9_stock_strike",
+        "name": "MIP Strike Stock",
+        "visualType": "stock_heavy",
+        "pros": [
+          "-12% Horizontal Recoil",
+          "-12% ADS Spread",
+          "-16% Hit Flinch"
+        ],
+        "cons": [
+          "-10% ADS Movement Speed"
+        ],
+        "modifiers": {
+          "horizontalRecoilPct": -12,
+          "adsSpreadPct": -12,
+          "hitFlinchPct": -16,
+          "adsMovementSpeedPct": -10
+        }
+      },
+      {
+        "id": "qq9_stock_light",
+        "name": "YKM Light Stock",
+        "visualType": "stock_skeleton",
+        "pros": [
+          "+12% ADS Movement Speed",
+          "-6% ADS Time"
+        ],
+        "cons": [
+          "+8% Hit Flinch",
+          "+6% Horizontal Recoil"
+        ],
+        "modifiers": {
+          "adsMovementSpeedPct": 12,
+          "adsTimePct": -6,
+          "hitFlinchPct": 8,
+          "horizontalRecoilPct": 6
+        }
+      }
+    ],
+    "perk": [
+      {
+        "id": "qq9_perk_sleight",
+        "name": "Sleight of Hand",
+        "visualType": "none",
+        "pros": [
+          "-18% Reload Time"
+        ],
+        "cons": [],
+        "modifiers": {
+          "reloadTimePct": -18
+        }
+      },
+      {
+        "id": "qq9_perk_fastads",
+        "name": "Fast Recover / Agility",
+        "visualType": "none",
+        "pros": [
+          "-10% Sprint-to-Fire"
+        ],
+        "cons": [],
+        "modifiers": {
+          "sprintToFirePct": -10
+        }
+      },
+      {
+        "id": "qq9_perk_longshot",
+        "name": "Long Shot",
+        "visualType": "none",
+        "pros": [
+          "+10% Damage Range"
+        ],
+        "cons": [],
+        "modifiers": {
+          "rangePct": 10
+        }
+      }
+    ],
+    "laser": [
+      {
+        "id": "qq9_laser_owc",
+        "name": "OWC Laser - Tactical",
+        "visualType": "laser_green",
+        "pros": [
+          "-8% ADS Time",
+          "-12% ADS Bullet Spread"
+        ],
+        "cons": [
+          "Visible ADS Laser"
+        ],
+        "modifiers": {
+          "adsTimePct": -8,
+          "adsSpreadPct": -12
+        }
+      },
+      {
+        "id": "qq9_laser_mip",
+        "name": "MIP Laser 5mW",
+        "visualType": "laser_red",
+        "pros": [
+          "-25% Hipfire Spread",
+          "-20% Sprint-to-Fire"
+        ],
+        "cons": [
+          "Visible Hipfire Laser"
+        ],
+        "modifiers": {
+          "hipfireSpreadPct": -25,
+          "sprintToFirePct": -20
+        }
+      },
+      {
+        "id": "qq9_laser_rtc",
+        "name": "RTC Laser 1mW",
+        "visualType": "laser_cyan",
+        "pros": [
+          "-16% Hipfire Spread"
+        ],
+        "cons": [],
+        "modifiers": {
+          "hipfireSpreadPct": -16
+        }
+      }
+    ],
+    "underbarrel": [
+      {
+        "id": "qq9_ub_merc",
+        "name": "Merc Foregrip",
+        "visualType": "grip_vertical",
+        "pros": [
+          "-20% Hipfire Spread",
+          "-12% Vertical Recoil"
+        ],
+        "cons": [
+          "+6% ADS Time",
+          "-2% Movement Speed"
+        ],
+        "modifiers": {
+          "hipfireSpreadPct": -20,
+          "verticalRecoilPct": -12,
+          "adsTimePct": 6,
+          "movementSpeedPct": -2
+        }
+      },
+      {
+        "id": "qq9_ub_operator",
+        "name": "Operator Foregrip",
+        "visualType": "grip_stubby",
+        "pros": [
+          "-15% Vertical Recoil",
+          "-6% Horizontal Recoil"
+        ],
+        "cons": [
+          "+6% ADS Time"
+        ],
+        "modifiers": {
+          "verticalRecoilPct": -15,
+          "horizontalRecoilPct": -6,
+          "adsTimePct": 6
+        }
+      },
+      {
+        "id": "qq9_ub_angled",
+        "name": "Tactical Foregrip A",
+        "visualType": "grip_angled",
+        "pros": [
+          "-12% ADS Bullet Spread",
+          "-8% Horizontal Recoil"
+        ],
+        "cons": [
+          "-4% ADS Movement Speed"
+        ],
+        "modifiers": {
+          "adsSpreadPct": -12,
+          "horizontalRecoilPct": -8,
+          "adsMovementSpeedPct": -4
+        }
+      }
+    ],
+    "ammunition": [
+      {
+        "id": "qq9_mag_ext45",
+        "name": "45 Round Extended Mag",
+        "visualType": "mag_extended",
+        "pros": [
+          "+15 Magazine Capacity"
+        ],
+        "cons": [
+          "+5% ADS Time",
+          "+8% Reload Time",
+          "-2% Movement Speed"
+        ],
+        "modifiers": {
+          "magSizeAdd": 15,
+          "adsTimePct": 5,
+          "reloadTimePct": 8,
+          "movementSpeedPct": -2
+        }
+      },
+      {
+        "id": "qq9_mag_10mm",
+        "name": "10mm 30-Round Reload",
+        "visualType": "mag_extended",
+        "pros": [
+          "+14% Damage",
+          "+20% Damage Range",
+          "+15% Bullet Speed"
+        ],
+        "cons": [
+          "-5% Fire Rate",
+          "+10% Vertical Recoil",
+          "+5% Reload Time"
+        ],
+        "modifiers": {
+          "damagePct": 14,
+          "rangePct": 20,
+          "bulletSpeedPct": 15,
+          "rpmPct": -5,
+          "verticalRecoilPct": 10,
+          "reloadTimePct": 5
+        }
+      },
+      {
+        "id": "qq9_mag_fast",
+        "name": "Fast Reload",
+        "visualType": "mag_standard",
+        "pros": [
+          "-16% Reload Time"
+        ],
+        "cons": [],
+        "modifiers": {
+          "reloadTimePct": -16
+        }
+      }
+    ],
+    "rear_grip": [
+      {
+        "id": "qq9_grip_granulated",
+        "name": "Granulated Grip Tape",
+        "visualType": "grip_tape",
+        "pros": [
+          "-14% ADS Bullet Spread"
+        ],
+        "cons": [
+          "-4% ADS Movement Speed"
+        ],
+        "modifiers": {
+          "adsSpreadPct": -14,
+          "adsMovementSpeedPct": -4
+        }
+      },
+      {
+        "id": "qq9_grip_stippled",
+        "name": "Stippled Grip Tape",
+        "visualType": "grip_tape",
+        "pros": [
+          "-7% ADS Time",
+          "-18% Sprint-to-Fire"
+        ],
+        "cons": [
+          "+12% ADS Bullet Spread"
+        ],
+        "modifiers": {
+          "adsTimePct": -7,
+          "sprintToFirePct": -18,
+          "adsSpreadPct": 12
+        }
+      },
+      {
+        "id": "qq9_grip_rubberized",
+        "name": "Rubberized Grip Tape",
+        "visualType": "grip_tape",
+        "pros": [
+          "-14% Vertical Recoil"
+        ],
+        "cons": [
+          "+8% ADS Bullet Spread"
+        ],
+        "modifiers": {
+          "verticalRecoilPct": -14,
+          "adsSpreadPct": 8
+        }
+      }
+    ]
+  },
+  "modelUrl": "./assets/models/qq9.glb",
+  "mpTier": "S",
+  "brTier": "A",
+  "perfectBuilds": {
+    "MP": {
+      "equipped": {
+        "muzzle": "qq9_muzzle_monolithic",
+        "barrel": "qq9_barrel_recon",
+        "stock": "qq9_stock_nostock",
+        "laser": "qq9_laser_owc",
+        "ammunition": "qq9_mag_ext45"
+      },
+      "why": "Suppressed extended range with No Stock strafe speed, OWC Laser snap, and 45-round sustain."
+    },
+    "BR_250": {
+      "equipped": {
+        "muzzle": "qq9_muzzle_monolithic",
+        "barrel": "qq9_barrel_recon",
+        "laser": "qq9_laser_mip",
+        "underbarrel": "qq9_ub_merc",
+        "ammunition": "qq9_mag_ext45"
+      },
+      "why": "Ultra-tight hipfire cone and 45 rounds for aggressive close-quarters BR pushes."
+    },
+    "BR_300": {
+      "equipped": {
+        "muzzle": "qq9_muzzle_monolithic",
+        "barrel": "qq9_barrel_recon",
+        "laser": "qq9_laser_mip",
+        "underbarrel": "qq9_ub_merc",
+        "ammunition": "qq9_mag_ext45"
+      },
+      "why": "CQC hipfire laser with extended 45-round mag to shred 300 HP Kinetic targets."
+    }
+  },
+  "modelTransform": {
+    "rotationDeg": [0, 180, 0],
+    "scale": 0.86,
+    "offset": [-0.18, 0, 0]
+  },
+  "modelSockets": {
+    "muzzle": [1.26, 0.14, 0],
+    "barrel": [1.06, 0.14, 0],
+    "optic": [0.16, 0.36, 0],
+    "stock": [-1.08, 0.06, 0],
+    "perk": [-0.22, 0.12, 0.12],
+    "laser": [0.80, 0.18, 0.13],
+    "underbarrel": [0.82, -0.08, 0],
+    "ammunition": [0.38, -0.30, 0],
+    "rear_grip": [-0.26, -0.24, 0]
+  },
+  "modelCredit": {
+    "title": "HK MP5 (9mm submachine gun)",
+    "author": "quick_loop",
+    "url": "https://sketchfab.com/3d-models/none-c503d96157614fb78b5953d49e643b78",
+    "license": "CC Attribution"
+  }
+}

@@ -1,0 +1,220 @@
+{
+  "archetypes": {
+    "ak": {
+      "id": "ak",
+      "label": "AK Platform (AK-47 / AK117 / KN-44)",
+      "modelUrl": "./assets/models/archetypes/ak.glb",
+      "modelTransform": {
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": 0.9,
+        "offset": [
+          -0.15,
+          0,
+          0
+        ]
+      },
+      "credit": {
+        "title": "Assault Rifle / AK-47",
+        "author": "ApfelTV",
+        "url": "https://sketchfab.com/3d-models/none-b85cc2acb3274f45967df708c0b3bf8e",
+        "license": "CC Attribution"
+      }
+    },
+    "scar": {
+      "id": "scar",
+      "label": "SCAR Heavy AR (DR-H / Heavy Rifle)",
+      "modelUrl": "./assets/models/archetypes/scar.glb",
+      "modelTransform": {
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": 0.9,
+        "offset": [
+          -0.15,
+          0,
+          0
+        ]
+      },
+      "credit": {
+        "title": "FN SCAR MK-17 Rifle",
+        "author": "Socksthecat",
+        "url": "https://sketchfab.com/3d-models/none-8b6d05a9f7ca464fac840b37e8e9e144",
+        "license": "CC Attribution"
+      }
+    },
+    "bullpup": {
+      "id": "bullpup",
+      "label": "Bullpup AR (BP50 / Type 25 / FFAR 1)",
+      "modelUrl": "./assets/models/archetypes/bullpup.glb",
+      "modelTransform": {
+        "rotationDeg": [
+          0,
+          90,
+          0
+        ],
+        "scale": 0.9,
+        "offset": [
+          -0.15,
+          0,
+          0
+        ]
+      },
+      "credit": {
+        "title": "Burst Assault Rifle (FAMAS)",
+        "author": "Ultra Magnus",
+        "url": "https://sketchfab.com/3d-models/none-6a573c19b8f74595894826f81be50ef7",
+        "license": "CC Attribution"
+      }
+    },
+    "vector": {
+      "id": "vector",
+      "label": "Compact SMG (Fennec / Switchblade / MAC-10)",
+      "modelUrl": "./assets/models/archetypes/vector.glb",
+      "modelTransform": {
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": 0.9,
+        "offset": [
+          -0.15,
+          0,
+          0
+        ]
+      },
+      "credit": {
+        "title": "KRISS Vector-SubMachine Gun",
+        "author": "CastleBravo",
+        "url": "https://sketchfab.com/3d-models/none-87b326e5bc384dd7992021c1d512e7d1",
+        "license": "CC Attribution"
+      }
+    },
+    "p90": {
+      "id": "p90",
+      "label": "P90 PDW (CBR4 / FSS Hurricane)",
+      "modelUrl": "./assets/models/archetypes/p90.glb",
+      "modelTransform": {
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": 0.9,
+        "offset": [
+          -0.15,
+          0,
+          0
+        ]
+      },
+      "credit": {
+        "title": "FN P90 SMG",
+        "author": "datucarl",
+        "url": "https://sketchfab.com/3d-models/none-39ef289b3e4247f28950cf63b1a175dd",
+        "license": "CC Attribution"
+      }
+    },
+    "lmg": {
+      "id": "lmg",
+      "label": "Light Machine Gun (MG42 / Holger 26 / PKM)",
+      "modelUrl": "./assets/models/archetypes/lmg.glb",
+      "modelTransform": {
+        "rotationDeg": [
+          0,
+          90,
+          0
+        ],
+        "scale": 0.9,
+        "offset": [
+          -0.15,
+          0,
+          0
+        ]
+      },
+      "credit": {
+        "title": "PKM Machine Gun",
+        "author": "Li Zheng",
+        "url": "https://sketchfab.com/3d-models/none-79bc67a78b434e65950f0257fe5f09a5",
+        "license": "CC Attribution"
+      }
+    },
+    "shotgun": {
+      "id": "shotgun",
+      "label": "Tactical Shotgun (BY15 / KRM-262 / R9-0)",
+      "modelUrl": "./assets/models/archetypes/shotgun.glb",
+      "modelTransform": {
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": 0.9,
+        "offset": [
+          -0.15,
+          0,
+          0
+        ]
+      },
+      "credit": {
+        "title": "Benelli M4 Shotgun",
+        "author": "Long Nguy\u1ec5n",
+        "url": "https://sketchfab.com/3d-models/none-fb22836dd9f44d139238e8d58f212bd7",
+        "license": "CC Attribution"
+      }
+    },
+    "marksman": {
+      "id": "marksman",
+      "label": "Marksman DMR (SKS / Type 63 / SO-14)",
+      "modelUrl": "./assets/models/archetypes/marksman.glb",
+      "modelTransform": {
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": 0.9,
+        "offset": [
+          -0.15,
+          0,
+          0
+        ]
+      },
+      "credit": {
+        "title": "SKS Civilian Model",
+        "author": "calico16",
+        "url": "https://sketchfab.com/3d-models/none-e6427acd6cc54b588d13cfc12fd373d8",
+        "license": "CC Attribution"
+      }
+    },
+    "pistol": {
+      "id": "pistol",
+      "label": "Sidearm Pistol (.50 GS / L-CAR 9 / MW11)",
+      "modelUrl": "./assets/models/archetypes/pistol.glb",
+      "modelTransform": {
+        "rotationDeg": [
+          0,
+          90,
+          0
+        ],
+        "scale": 0.72,
+        "offset": [
+          -0.15,
+          0,
+          0
+        ]
+      },
+      "credit": {
+        "title": "desert eagle  (FREE MODEL)",
+        "author": "javadbayat",
+        "url": "https://sketchfab.com/3d-models/none-32838f1430494894911b077ab281b6a7",
+        "license": "CC Attribution"
+      }
+    }
+  }
+}

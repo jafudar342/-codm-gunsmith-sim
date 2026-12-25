@@ -1,0 +1,37 @@
+name: Sync CODM Season Meta & Community Intel
+
+on:
+  schedule:
+    # Weekly on Mondays at 08:00 UTC
+    - cron: '0 8 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync-meta:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Run meta sync script
+        run: python scripts/sync_meta.py
+
+      - name: Commit updated meta_feed.json if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if ! git diff --quiet data/meta_feed.json; then
+            git add data/meta_feed.json
+            git commit -m "chore(meta): sync CODM Season Meta & Community Intel feed"
+            git push
+          else
+            echo "No changes to data/meta_feed.json"
+          fi

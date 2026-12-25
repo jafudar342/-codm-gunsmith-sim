@@ -1,0 +1,100 @@
+{
+  "attachments": {
+    "suppressor_long": {
+      "id": "suppressor",
+      "modelUrl": "./assets/models/attachments/suppressor.glb",
+      "scale": 0.42,
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "credit": {
+        "title": "Hexagon DTKP AR-15 .223Rem Suppressor/Silencer",
+        "author": "valterjherson1",
+        "url": "https://sketchfab.com/3d-models/none-2c8477f1ab0b49e5acff4ba01c27380a",
+        "license": "CC Attribution"
+      }
+    },
+    "suppressor_short": {
+      "id": "suppressor",
+      "modelUrl": "./assets/models/attachments/suppressor.glb",
+      "scale": 0.42,
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "credit": {
+        "title": "Hexagon DTKP AR-15 .223Rem Suppressor/Silencer",
+        "author": "valterjherson1",
+        "url": "https://sketchfab.com/3d-models/none-2c8477f1ab0b49e5acff4ba01c27380a",
+        "license": "CC Attribution"
+      }
+    },
+    "optic_holo": {
+      "id": "holo",
+      "modelUrl": "./assets/models/attachments/holo.glb",
+      "scale": 0.34,
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "credit": {
+        "title": "( FREE ) EOTECH HWS EXPS3\u2122 Holographic Sight",
+        "author": "NIXO",
+        "url": "https://sketchfab.com/3d-models/none-9067cce773a84154ae7dcd4e09430df5",
+        "license": "CC Attribution"
+      }
+    },
+    "optic_reddot": {
+      "id": "reddot",
+      "modelUrl": "./assets/models/attachments/reddot.glb",
+      "scale": 0.28,
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "credit": {
+        "title": "Crimson Trace CTS-1550 Red Dot Sight",
+        "author": "Orshia 3D",
+        "url": "https://sketchfab.com/3d-models/none-a29f7326e13c454a9de1a027c74dd8ae",
+        "license": "CC Attribution"
+      }
+    },
+    "grip_vertical": {
+      "id": "foregrip",
+      "modelUrl": "./assets/models/attachments/foregrip.glb",
+      "scale": 0.3,
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "credit": {
+        "title": "( FREE ) DANIEL DEFENCE VERTICAL FOREGRIP COMBO",
+        "author": "NIXO",
+        "url": "https://sketchfab.com/3d-models/none-4406a5f0833046aaa5b4568ab523c48f",
+        "license": "CC Attribution"
+      }
+    },
+    "grip_stubby": {
+      "id": "foregrip",
+      "modelUrl": "./assets/models/attachments/foregrip.glb",
+      "scale": 0.3,
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "credit": {
+        "title": "( FREE ) DANIEL DEFENCE VERTICAL FOREGRIP COMBO",
+        "author": "NIXO",
+        "url": "https://sketchfab.com/3d-models/none-4406a5f0833046aaa5b4568ab523c48f",
+        "license": "CC Attribution"
+      }
+    }
+  }
+}

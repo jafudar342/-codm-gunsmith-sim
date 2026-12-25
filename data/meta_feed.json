@@ -1,0 +1,121 @@
+{
+  "updatedAt": "2026-12-25T20:04:53Z",
+  "season": "Season 11 (Dec 2026)",
+  "summary": "Fast-handling ARs (BP50, Type 19, DR-H, XM4, Oden), high-mobility SMGs (USS 9, Switchblade X9, Fennec), and quickscope/high-velocity snipers (LW3-Tundra, DL Q33) lead Ranked MP & BR.",
+  "mpMetaTop": [
+    "bp50",
+    "uss9",
+    "type19",
+    "drh",
+    "xm4",
+    "oden",
+    "lw3tundra",
+    "mg42",
+    "type63",
+    "qq9",
+    "fennec",
+    "by15"
+  ],
+  "brMetaTop": [
+    "ak117",
+    "m13",
+    "bp50",
+    "type19",
+    "oden",
+    "ak47",
+    "mg42",
+    "bruenmk9",
+    "fennec",
+    "hs0405",
+    "dlq33",
+    "lw3tundra"
+  ],
+  "balanceHighlights": [
+    {
+      "weaponId": "bp50",
+      "weaponName": "BP50",
+      "change": "Meta Watch",
+      "note": "Top-tier fire rate & flex versatility across MP and BR 300 HP."
+    },
+    {
+      "weaponId": "uss9",
+      "weaponName": "USS 9",
+      "change": "Dominant",
+      "note": "3-tap close-mid consistency with AR-like effective range in MP."
+    },
+    {
+      "weaponId": "type19",
+      "weaponName": "Type 19",
+      "change": "S-Tier",
+      "note": "Zero-recoil flex AR dominating both Ranked MP and BR 300 HP beams."
+    },
+    {
+      "weaponId": "lw3tundra",
+      "weaponName": "LW3-Tundra",
+      "change": "S-Tier",
+      "note": "Fastest lethal quickscope chassis alongside classic DL Q33."
+    },
+    {
+      "weaponId": "mg42",
+      "weaponName": "MG42",
+      "change": "S-Tier",
+      "note": "1150+ RPM suppression powerhouse in both MP anchor roles and BR."
+    },
+    {
+      "weaponId": "type63",
+      "weaponName": "Type 63",
+      "change": "S-Tier",
+      "note": "Elite 2-tap / 1-tap headshot DMR rivaling SKS in skilled hands."
+    }
+  ],
+  "feed": [
+    {
+      "title": "r/CODMobile_Loadouts \u2014 Community Gunsmith Builds & Discussions",
+      "source": "Reddit",
+      "channel": "Reddit",
+      "url": "https://www.reddit.com/r/CODMobile_Loadouts/",
+      "publishedAt": "2026-12-25",
+      "tag": "Loadouts"
+    },
+    {
+      "title": "r/CallOfDutyMobile \u2014 Season 11 Patch Notes & Ranked Meta Megathread",
+      "source": "Reddit",
+      "channel": "Reddit",
+      "url": "https://www.reddit.com/r/CallOfDutyMobile/",
+      "publishedAt": "2026-12-25",
+      "tag": "Patch Notes"
+    },
+    {
+      "title": "YouTube \u2014 CODM Season 11 Top 10 Meta Guns & Gunsmith Analysis",
+      "source": "YouTube",
+      "channel": "YouTube",
+      "url": "https://www.youtube.com/results?search_query=CODM+Season+11+meta+gunsmith+loadouts",
+      "publishedAt": "2026-12-25",
+      "tag": "Video Analysis"
+    },
+    {
+      "title": "YouTube \u2014 CODM BR 300 HP Kinetic Meta Beams & TTK Testing",
+      "source": "YouTube",
+      "channel": "YouTube",
+      "url": "https://www.youtube.com/results?search_query=CODM+BR+meta+gunsmith+builds",
+      "publishedAt": "2026-12-25",
+      "tag": "BR Meta"
+    },
+    {
+      "title": "Call of Duty: Mobile \u2014 Official Season Patch Notes & Intel",
+      "source": "Patch Notes",
+      "channel": "Patch Notes",
+      "url": "https://www.callofduty.com/mobile",
+      "publishedAt": "2026-12-25",
+      "tag": "Official"
+    },
+    {
+      "title": "CODM Community Weapon Stats & Gunsmith Discussion Hub",
+      "source": "Forum",
+      "channel": "Forum",
+      "url": "https://www.reddit.com/r/CallOfDutyMobile/search/?q=gunsmith+meta&sort=new",
+      "publishedAt": "2026-12-25",
+      "tag": "Community"
+    }
+  ]
+}
