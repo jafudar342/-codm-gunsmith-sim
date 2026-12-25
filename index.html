@@ -476,7 +476,13 @@
       </div>
 
       <div class="armory-filters">
-        <div id="armoryClassTabs" class="armory-class-tabs"></div>
+        <div class="armory-top-filter-row">
+          <div id="armoryClassTabs" class="armory-class-tabs"></div>
+          <div id="armoryVerifiedToggle" class="ref-seg" role="group" aria-label="Verified Filter">
+            <button class="ref-btn active" data-armory-scope="verified">VERIFIED ONLY (15)</button>
+            <button class="ref-btn" data-armory-scope="all">ALL WEAPONS</button>
+          </div>
+        </div>
         <div class="armory-search-row">
           <input id="armorySearchInput" type="search" class="hud-input" placeholder="Search weapons (e.g., BP50, USS 9, LW3-Tundra, MG42)..." />
           <div id="armoryTierFilters" class="ref-seg">

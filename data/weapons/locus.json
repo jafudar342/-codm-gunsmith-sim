@@ -1,0 +1,288 @@
+{
+  "id": "locus",
+  "name": "Locus",
+  "class": "Sniper",
+  "archetype": "SNIPER",
+  "ecosystem": "classic_codm",
+  "fireMode": "bolt-action",
+  "mpTier": "S",
+  "brTier": "A",
+  "verified": false,
+  "verifiedBuild": true,
+  "attachmentsSource": "verified",
+  "patchVersion": "Season 11 (Dec 2026) \u2014 Verified Attachments & Builds (Estimated Stats)",
+  "baseStats": {
+    "rpm": 54,
+    "adsTimeMs": 395,
+    "sprintToFireMs": 245,
+    "reloadTimeMs": 2850,
+    "magSize": 6,
+    "movementSpeedMs": 5.88,
+    "adsMovementSpeedMs": 2.3,
+    "bulletSpeedMs": 1120,
+    "adsSpreadScore": 0.04,
+    "hipfireSpreadScore": 5.3,
+    "verticalRecoil": 2.35,
+    "horizontalRecoil": 0.44,
+    "hitFlinch": 1.6
+  },
+  "damageRanges": [
+    {
+      "maxMeters": 999,
+      "damage": 95
+    }
+  ],
+  "hitboxMultipliers": {
+    "head": 3.4,
+    "upperChest": 1.4,
+    "lowerChest": 1.15,
+    "arms": 1.1,
+    "legs": 0.9
+  },
+  "attachments": {
+    "muzzle": [
+      {
+        "id": "loc_muz_light",
+        "name": "OWC Light Suppressor",
+        "visualType": "suppressor_short",
+        "pros": [
+          "Silenced",
+          "No ADS Penalty"
+        ],
+        "cons": [
+          "-8% Bullet Speed"
+        ],
+        "modifiers": {
+          "bulletSpeedPct": -8,
+          "silenced": true
+        }
+      }
+    ],
+    "barrel": [
+      {
+        "id": "loc_bar_short",
+        "name": "YKM Lightweight Short",
+        "visualType": "barrel_short",
+        "pros": [
+          "-14% ADS Time",
+          "+4% Movement Speed"
+        ],
+        "cons": [
+          "+12% Hit Flinch"
+        ],
+        "modifiers": {
+          "adsTimePct": -14,
+          "movementSpeedPct": 4,
+          "hitFlinchPct": 12
+        }
+      }
+    ],
+    "optic": [
+      {
+        "id": "loc_opt_default",
+        "name": "Default Sniper Scope",
+        "visualType": "optic_sniper",
+        "pros": [
+          "Crisp 8x Sniper Scope"
+        ],
+        "cons": [],
+        "modifiers": {}
+      }
+    ],
+    "stock": [
+      {
+        "id": "loc_stk_skel",
+        "name": "OWC Skeleton Stock",
+        "visualType": "stock_skeleton",
+        "pros": [
+          "-12% ADS Time",
+          "+10% ADS Strafe"
+        ],
+        "cons": [
+          "+12% Hit Flinch"
+        ],
+        "modifiers": {
+          "adsTimePct": -12,
+          "adsMovementSpeedPct": 10,
+          "hitFlinchPct": 12
+        }
+      }
+    ],
+    "perk": [
+      {
+        "id": "loc_prk_fmj",
+        "name": "FMJ",
+        "visualType": "none",
+        "pros": [
+          "Wallbang Penetration",
+          "+8% Bullet Speed"
+        ],
+        "cons": [],
+        "modifiers": {
+          "bulletSpeedPct": 8
+        }
+      }
+    ],
+    "laser": [
+      {
+        "id": "loc_las_owc",
+        "name": "OWC Laser - Tactical",
+        "visualType": "laser_green",
+        "pros": [
+          "-9% ADS Time",
+          "-10% ADS Spread"
+        ],
+        "cons": [
+          "Visible ADS Laser"
+        ],
+        "modifiers": {
+          "adsTimePct": -9,
+          "adsSpreadPct": -10
+        }
+      }
+    ],
+    "underbarrel": [],
+    "ammunition": [
+      {
+        "id": "loc_mag_sp",
+        "name": "OWC Stopping Power Reload",
+        "visualType": "mag_extended",
+        "pros": [
+          "Expanded 1-Shot Lethal Zone",
+          "+14% Damage"
+        ],
+        "cons": [
+          "+10% ADS Time",
+          "+10% Vertical Recoil"
+        ],
+        "modifiers": {
+          "magSizeSet": 6,
+          "damagePct": 14,
+          "adsTimePct": 10,
+          "verticalRecoilPct": 10
+        }
+      }
+    ],
+    "rear_grip": [
+      {
+        "id": "loc_grp_stip",
+        "name": "Stippled Grip Tape",
+        "visualType": "grip_tape",
+        "pros": [
+          "-7% ADS Time",
+          "-14% Sprint-to-Fire"
+        ],
+        "cons": [
+          "+10% Hit Flinch"
+        ],
+        "modifiers": {
+          "adsTimePct": -7,
+          "sprintToFirePct": -14,
+          "hitFlinchPct": 10
+        }
+      }
+    ]
+  },
+  "perfectBuilds": {
+    "MP": {
+      "verified": true,
+      "equipped": {
+        "barrel": "loc_bar_short",
+        "stock": "loc_stk_skel",
+        "perk": "loc_prk_fmj",
+        "ammunition": "loc_mag_sp",
+        "rear_grip": "loc_grp_stip"
+      },
+      "why": "Classic aggressive MP Locus: YKM Lightweight Short + OWC Skeleton Stock + Stopping Power 1-shot consistency."
+    },
+    "BR_250": {
+      "verified": true,
+      "equipped": {
+        "muzzle": "loc_muz_light",
+        "barrel": "loc_bar_short",
+        "stock": "loc_stk_skel",
+        "perk": "loc_prk_fmj",
+        "ammunition": "loc_mag_sp"
+      },
+      "why": "Silenced Stopping Power Locus for quick BR follow-ups."
+    },
+    "BR_300": {
+      "verified": true,
+      "equipped": {
+        "muzzle": "loc_muz_light",
+        "barrel": "loc_bar_short",
+        "stock": "loc_stk_skel",
+        "perk": "loc_prk_fmj",
+        "ammunition": "loc_mag_sp"
+      },
+      "why": "High-damage Stopping Power rounds with silenced mobility for BR 300 HP."
+    }
+  },
+  "modelUrl": "./assets/models/dlq33.glb",
+  "modelTransform": {
+    "rotationDeg": [
+      0,
+      0,
+      0
+    ],
+    "scale": 0.94,
+    "offset": [
+      -0.14,
+      0,
+      0
+    ]
+  },
+  "modelSockets": {
+    "muzzle": [
+      1.36,
+      0.14,
+      0
+    ],
+    "barrel": [
+      0.92,
+      0.14,
+      0
+    ],
+    "optic": [
+      -0.18,
+      0.38,
+      0
+    ],
+    "stock": [
+      -1.12,
+      0.04,
+      0
+    ],
+    "perk": [
+      -0.36,
+      0.1,
+      0.12
+    ],
+    "laser": [
+      0.52,
+      0.18,
+      0.12
+    ],
+    "underbarrel": [
+      0.42,
+      -0.04,
+      0
+    ],
+    "ammunition": [
+      -0.12,
+      -0.26,
+      0
+    ],
+    "rear_grip": [
+      -0.64,
+      -0.24,
+      0
+    ]
+  },
+  "modelCredit": {
+    "title": "Sniper M2000 Intervention Cheytac",
+    "author": "Romain DI CORATO",
+    "url": "https://sketchfab.com/3d-models/none-76c578516bb54e13859c8737473a2310",
+    "license": "CC Attribution"
+  }
+}

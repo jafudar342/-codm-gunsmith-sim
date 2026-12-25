@@ -6,11 +6,14 @@
       "name": "M13",
       "class": "Assault Rifle",
       "archetype": "AR",
+      "ecosystem": "mw19",
       "modelArchetype": "m13",
       "fireMode": "full-auto",
       "mpTier": "A",
       "brTier": "S",
       "verified": false,
+      "verifiedBuild": false,
+      "attachmentsSource": "ecosystem_fallback",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
         "rpm": 880,
@@ -49,49 +52,21 @@
         "legs": 0.9
       },
       "attachmentPool": "AR",
-      "perfectBuilds": {
-        "MP": {
-          "equipped": {
-            "muzzle": "ar_muz_mono",
-            "barrel": "ar_bar_ranger",
-            "stock": "ar_stk_none",
-            "laser": "ar_las_owc",
-            "rear_grip": "ar_grp_gran"
-          },
-          "why": "Silenced 4-shot range extension with snappy No Stock + OWC Laser ADS speed and tight Granulated BSA."
-        },
-        "BR_250": {
-          "equipped": {
-            "muzzle": "ar_muz_mono",
-            "barrel": "ar_bar_marksman",
-            "underbarrel": "ar_ub_ranger",
-            "ammunition": "ar_mag_large",
-            "rear_grip": "ar_grp_gran"
-          },
-          "why": "Maximum bullet speed, range, recoil stability, and extended capacity for 250 HP BR mid-long duels."
-        },
-        "BR_300": {
-          "equipped": {
-            "muzzle": "ar_muz_mono",
-            "barrel": "ar_bar_marksman",
-            "underbarrel": "ar_ub_ranger",
-            "ammunition": "ar_mag_large",
-            "rear_grip": "ar_grp_gran"
-          },
-          "why": "Laser-beam BSA, maximum bullet velocity, and high mag capacity built to melt 300 HP Kinetic Overcharger."
-        }
-      }
+      "perfectBuilds": {}
     },
     {
       "id": "drh",
       "name": "DR-H",
       "class": "Assault Rifle",
       "archetype": "AR",
+      "ecosystem": "mw19",
       "modelArchetype": "scar",
       "fireMode": "full-auto",
       "mpTier": "S",
       "brTier": "A",
       "verified": false,
+      "verifiedBuild": false,
+      "attachmentsSource": "ecosystem_fallback",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
         "rpm": 570,
@@ -130,49 +105,21 @@
         "legs": 0.9
       },
       "attachmentPool": "AR",
-      "perfectBuilds": {
-        "MP": {
-          "equipped": {
-            "muzzle": "ar_muz_mono",
-            "barrel": "ar_bar_ranger",
-            "stock": "ar_stk_none",
-            "laser": "ar_las_owc",
-            "rear_grip": "ar_grp_gran"
-          },
-          "why": "Silenced 4-shot range extension with snappy No Stock + OWC Laser ADS speed and tight Granulated BSA."
-        },
-        "BR_250": {
-          "equipped": {
-            "muzzle": "ar_muz_mono",
-            "barrel": "ar_bar_marksman",
-            "underbarrel": "ar_ub_ranger",
-            "ammunition": "ar_mag_large",
-            "rear_grip": "ar_grp_gran"
-          },
-          "why": "Maximum bullet speed, range, recoil stability, and extended capacity for 250 HP BR mid-long duels."
-        },
-        "BR_300": {
-          "equipped": {
-            "muzzle": "ar_muz_mono",
-            "barrel": "ar_bar_marksman",
-            "underbarrel": "ar_ub_ranger",
-            "ammunition": "ar_mag_large",
-            "rear_grip": "ar_grp_gran"
-          },
-          "why": "Laser-beam BSA, maximum bullet velocity, and high mag capacity built to melt 300 HP Kinetic Overcharger."
-        }
-      }
+      "perfectBuilds": {}
     },
     {
       "id": "bp50",
       "name": "BP50",
       "class": "Assault Rifle",
       "archetype": "AR",
+      "ecosystem": "vanguard",
       "modelArchetype": "bullpup",
       "fireMode": "full-auto",
       "mpTier": "S",
       "brTier": "S",
       "verified": false,
+      "verifiedBuild": false,
+      "attachmentsSource": "ecosystem_fallback",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
         "rpm": 920,
@@ -211,49 +158,21 @@
         "legs": 0.9
       },
       "attachmentPool": "AR",
-      "perfectBuilds": {
-        "MP": {
-          "equipped": {
-            "muzzle": "ar_muz_mono",
-            "barrel": "ar_bar_ranger",
-            "stock": "ar_stk_none",
-            "laser": "ar_las_owc",
-            "rear_grip": "ar_grp_gran"
-          },
-          "why": "Silenced 4-shot range extension with snappy No Stock + OWC Laser ADS speed and tight Granulated BSA."
-        },
-        "BR_250": {
-          "equipped": {
-            "muzzle": "ar_muz_mono",
-            "barrel": "ar_bar_marksman",
-            "underbarrel": "ar_ub_ranger",
-            "ammunition": "ar_mag_large",
-            "rear_grip": "ar_grp_gran"
-          },
-          "why": "Maximum bullet speed, range, recoil stability, and extended capacity for 250 HP BR mid-long duels."
-        },
-        "BR_300": {
-          "equipped": {
-            "muzzle": "ar_muz_mono",
-            "barrel": "ar_bar_marksman",
-            "underbarrel": "ar_ub_ranger",
-            "ammunition": "ar_mag_large",
-            "rear_grip": "ar_grp_gran"
-          },
-          "why": "Laser-beam BSA, maximum bullet velocity, and high mag capacity built to melt 300 HP Kinetic Overcharger."
-        }
-      }
+      "perfectBuilds": {}
     },
     {
       "id": "type19",
       "name": "Type 19",
       "class": "Assault Rifle",
       "archetype": "AR",
+      "ecosystem": "classic_codm",
       "modelArchetype": "m13",
       "fireMode": "full-auto",
       "mpTier": "S",
       "brTier": "S",
       "verified": false,
+      "verifiedBuild": false,
+      "attachmentsSource": "ecosystem_fallback",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
         "rpm": 750,
@@ -292,49 +211,21 @@
         "legs": 0.9
       },
       "attachmentPool": "AR",
-      "perfectBuilds": {
-        "MP": {
-          "equipped": {
-            "muzzle": "ar_muz_mono",
-            "barrel": "ar_bar_ranger",
-            "stock": "ar_stk_none",
-            "laser": "ar_las_owc",
-            "rear_grip": "ar_grp_gran"
-          },
-          "why": "Silenced 4-shot range extension with snappy No Stock + OWC Laser ADS speed and tight Granulated BSA."
-        },
-        "BR_250": {
-          "equipped": {
-            "muzzle": "ar_muz_mono",
-            "barrel": "ar_bar_marksman",
-            "underbarrel": "ar_ub_ranger",
-            "ammunition": "ar_mag_large",
-            "rear_grip": "ar_grp_gran"
-          },
-          "why": "Maximum bullet speed, range, recoil stability, and extended capacity for 250 HP BR mid-long duels."
-        },
-        "BR_300": {
-          "equipped": {
-            "muzzle": "ar_muz_mono",
-            "barrel": "ar_bar_marksman",
-            "underbarrel": "ar_ub_ranger",
-            "ammunition": "ar_mag_large",
-            "rear_grip": "ar_grp_gran"
-          },
-          "why": "Laser-beam BSA, maximum bullet velocity, and high mag capacity built to melt 300 HP Kinetic Overcharger."
-        }
-      }
+      "perfectBuilds": {}
     },
     {
       "id": "hvk30",
       "name": "HVK-30",
       "class": "Assault Rifle",
       "archetype": "AR",
+      "ecosystem": "classic_codm",
       "modelArchetype": "m13",
       "fireMode": "full-auto",
       "mpTier": "S",
       "brTier": "A",
       "verified": false,
+      "verifiedBuild": false,
+      "attachmentsSource": "ecosystem_fallback",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
         "rpm": 710,
@@ -373,49 +264,21 @@
         "legs": 0.9
       },
       "attachmentPool": "AR",
-      "perfectBuilds": {
-        "MP": {
-          "equipped": {
-            "muzzle": "ar_muz_mono",
-            "barrel": "ar_bar_ranger",
-            "stock": "ar_stk_none",
-            "laser": "ar_las_owc",
-            "rear_grip": "ar_grp_gran"
-          },
-          "why": "Silenced 4-shot range extension with snappy No Stock + OWC Laser ADS speed and tight Granulated BSA."
-        },
-        "BR_250": {
-          "equipped": {
-            "muzzle": "ar_muz_mono",
-            "barrel": "ar_bar_marksman",
-            "underbarrel": "ar_ub_ranger",
-            "ammunition": "ar_mag_large",
-            "rear_grip": "ar_grp_gran"
-          },
-          "why": "Maximum bullet speed, range, recoil stability, and extended capacity for 250 HP BR mid-long duels."
-        },
-        "BR_300": {
-          "equipped": {
-            "muzzle": "ar_muz_mono",
-            "barrel": "ar_bar_marksman",
-            "underbarrel": "ar_ub_ranger",
-            "ammunition": "ar_mag_large",
-            "rear_grip": "ar_grp_gran"
-          },
-          "why": "Laser-beam BSA, maximum bullet velocity, and high mag capacity built to melt 300 HP Kinetic Overcharger."
-        }
-      }
+      "perfectBuilds": {}
     },
     {
       "id": "bal27",
       "name": "BAL-27",
       "class": "Assault Rifle",
       "archetype": "AR",
+      "ecosystem": "mw2_mw3",
       "modelArchetype": "bullpup",
       "fireMode": "full-auto",
       "mpTier": "A",
       "brTier": "A",
       "verified": false,
+      "verifiedBuild": false,
+      "attachmentsSource": "ecosystem_fallback",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
         "rpm": 810,
@@ -454,49 +317,21 @@
         "legs": 0.9
       },
       "attachmentPool": "AR",
-      "perfectBuilds": {
-        "MP": {
-          "equipped": {
-            "muzzle": "ar_muz_mono",
-            "barrel": "ar_bar_ranger",
-            "stock": "ar_stk_none",
-            "laser": "ar_las_owc",
-            "rear_grip": "ar_grp_gran"
-          },
-          "why": "Silenced 4-shot range extension with snappy No Stock + OWC Laser ADS speed and tight Granulated BSA."
-        },
-        "BR_250": {
-          "equipped": {
-            "muzzle": "ar_muz_mono",
-            "barrel": "ar_bar_marksman",
-            "underbarrel": "ar_ub_ranger",
-            "ammunition": "ar_mag_large",
-            "rear_grip": "ar_grp_gran"
-          },
-          "why": "Maximum bullet speed, range, recoil stability, and extended capacity for 250 HP BR mid-long duels."
-        },
-        "BR_300": {
-          "equipped": {
-            "muzzle": "ar_muz_mono",
-            "barrel": "ar_bar_marksman",
-            "underbarrel": "ar_ub_ranger",
-            "ammunition": "ar_mag_large",
-            "rear_grip": "ar_grp_gran"
-          },
-          "why": "Laser-beam BSA, maximum bullet velocity, and high mag capacity built to melt 300 HP Kinetic Overcharger."
-        }
-      }
+      "perfectBuilds": {}
     },
     {
       "id": "ak117",
       "name": "AK117",
       "class": "Assault Rifle",
       "archetype": "AR",
+      "ecosystem": "classic_codm",
       "modelArchetype": "ak",
       "fireMode": "full-auto",
       "mpTier": "A",
       "brTier": "S",
       "verified": false,
+      "verifiedBuild": false,
+      "attachmentsSource": "ecosystem_fallback",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
         "rpm": 770,
@@ -535,49 +370,21 @@
         "legs": 0.9
       },
       "attachmentPool": "AR",
-      "perfectBuilds": {
-        "MP": {
-          "equipped": {
-            "muzzle": "ar_muz_mono",
-            "barrel": "ar_bar_ranger",
-            "stock": "ar_stk_none",
-            "laser": "ar_las_owc",
-            "rear_grip": "ar_grp_gran"
-          },
-          "why": "Silenced 4-shot range extension with snappy No Stock + OWC Laser ADS speed and tight Granulated BSA."
-        },
-        "BR_250": {
-          "equipped": {
-            "muzzle": "ar_muz_mono",
-            "barrel": "ar_bar_marksman",
-            "underbarrel": "ar_ub_ranger",
-            "ammunition": "ar_mag_large",
-            "rear_grip": "ar_grp_gran"
-          },
-          "why": "Maximum bullet speed, range, recoil stability, and extended capacity for 250 HP BR mid-long duels."
-        },
-        "BR_300": {
-          "equipped": {
-            "muzzle": "ar_muz_mono",
-            "barrel": "ar_bar_marksman",
-            "underbarrel": "ar_ub_ranger",
-            "ammunition": "ar_mag_large",
-            "rear_grip": "ar_grp_gran"
-          },
-          "why": "Laser-beam BSA, maximum bullet velocity, and high mag capacity built to melt 300 HP Kinetic Overcharger."
-        }
-      }
+      "perfectBuilds": {}
     },
     {
       "id": "ak47",
       "name": "AK-47",
       "class": "Assault Rifle",
       "archetype": "AR",
+      "ecosystem": "classic_codm",
       "modelArchetype": "ak",
       "fireMode": "full-auto",
       "mpTier": "A",
       "brTier": "S",
       "verified": false,
+      "verifiedBuild": false,
+      "attachmentsSource": "ecosystem_fallback",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
         "rpm": 550,
@@ -616,49 +423,21 @@
         "legs": 0.9
       },
       "attachmentPool": "AR",
-      "perfectBuilds": {
-        "MP": {
-          "equipped": {
-            "muzzle": "ar_muz_mono",
-            "barrel": "ar_bar_ranger",
-            "stock": "ar_stk_none",
-            "laser": "ar_las_owc",
-            "rear_grip": "ar_grp_gran"
-          },
-          "why": "Silenced 4-shot range extension with snappy No Stock + OWC Laser ADS speed and tight Granulated BSA."
-        },
-        "BR_250": {
-          "equipped": {
-            "muzzle": "ar_muz_mono",
-            "barrel": "ar_bar_marksman",
-            "underbarrel": "ar_ub_ranger",
-            "ammunition": "ar_mag_large",
-            "rear_grip": "ar_grp_gran"
-          },
-          "why": "Maximum bullet speed, range, recoil stability, and extended capacity for 250 HP BR mid-long duels."
-        },
-        "BR_300": {
-          "equipped": {
-            "muzzle": "ar_muz_mono",
-            "barrel": "ar_bar_marksman",
-            "underbarrel": "ar_ub_ranger",
-            "ammunition": "ar_mag_large",
-            "rear_grip": "ar_grp_gran"
-          },
-          "why": "Laser-beam BSA, maximum bullet velocity, and high mag capacity built to melt 300 HP Kinetic Overcharger."
-        }
-      }
+      "perfectBuilds": {}
     },
     {
       "id": "kilo141",
       "name": "Kilo 141",
       "class": "Assault Rifle",
       "archetype": "AR",
+      "ecosystem": "mw19",
       "modelArchetype": "m13",
       "fireMode": "full-auto",
       "mpTier": "A",
       "brTier": "A",
       "verified": false,
+      "verifiedBuild": false,
+      "attachmentsSource": "ecosystem_fallback",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
         "rpm": 675,
@@ -697,49 +476,21 @@
         "legs": 0.9
       },
       "attachmentPool": "AR",
-      "perfectBuilds": {
-        "MP": {
-          "equipped": {
-            "muzzle": "ar_muz_mono",
-            "barrel": "ar_bar_ranger",
-            "stock": "ar_stk_none",
-            "laser": "ar_las_owc",
-            "rear_grip": "ar_grp_gran"
-          },
-          "why": "Silenced 4-shot range extension with snappy No Stock + OWC Laser ADS speed and tight Granulated BSA."
-        },
-        "BR_250": {
-          "equipped": {
-            "muzzle": "ar_muz_mono",
-            "barrel": "ar_bar_marksman",
-            "underbarrel": "ar_ub_ranger",
-            "ammunition": "ar_mag_large",
-            "rear_grip": "ar_grp_gran"
-          },
-          "why": "Maximum bullet speed, range, recoil stability, and extended capacity for 250 HP BR mid-long duels."
-        },
-        "BR_300": {
-          "equipped": {
-            "muzzle": "ar_muz_mono",
-            "barrel": "ar_bar_marksman",
-            "underbarrel": "ar_ub_ranger",
-            "ammunition": "ar_mag_large",
-            "rear_grip": "ar_grp_gran"
-          },
-          "why": "Laser-beam BSA, maximum bullet velocity, and high mag capacity built to melt 300 HP Kinetic Overcharger."
-        }
-      }
+      "perfectBuilds": {}
     },
     {
       "id": "grau556",
       "name": "Grau 5.56",
       "class": "Assault Rifle",
       "archetype": "AR",
+      "ecosystem": "mw19",
       "modelArchetype": "m13",
       "fireMode": "full-auto",
       "mpTier": "A",
       "brTier": "A",
       "verified": false,
+      "verifiedBuild": false,
+      "attachmentsSource": "ecosystem_fallback",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
         "rpm": 730,
@@ -778,49 +529,21 @@
         "legs": 0.9
       },
       "attachmentPool": "AR",
-      "perfectBuilds": {
-        "MP": {
-          "equipped": {
-            "muzzle": "ar_muz_mono",
-            "barrel": "ar_bar_ranger",
-            "stock": "ar_stk_none",
-            "laser": "ar_las_owc",
-            "rear_grip": "ar_grp_gran"
-          },
-          "why": "Silenced 4-shot range extension with snappy No Stock + OWC Laser ADS speed and tight Granulated BSA."
-        },
-        "BR_250": {
-          "equipped": {
-            "muzzle": "ar_muz_mono",
-            "barrel": "ar_bar_marksman",
-            "underbarrel": "ar_ub_ranger",
-            "ammunition": "ar_mag_large",
-            "rear_grip": "ar_grp_gran"
-          },
-          "why": "Maximum bullet speed, range, recoil stability, and extended capacity for 250 HP BR mid-long duels."
-        },
-        "BR_300": {
-          "equipped": {
-            "muzzle": "ar_muz_mono",
-            "barrel": "ar_bar_marksman",
-            "underbarrel": "ar_ub_ranger",
-            "ammunition": "ar_mag_large",
-            "rear_grip": "ar_grp_gran"
-          },
-          "why": "Laser-beam BSA, maximum bullet velocity, and high mag capacity built to melt 300 HP Kinetic Overcharger."
-        }
-      }
+      "perfectBuilds": {}
     },
     {
       "id": "krig6",
       "name": "Krig 6",
       "class": "Assault Rifle",
       "archetype": "AR",
+      "ecosystem": "bocw",
       "modelArchetype": "scar",
       "fireMode": "full-auto",
       "mpTier": "A",
       "brTier": "A",
       "verified": false,
+      "verifiedBuild": false,
+      "attachmentsSource": "ecosystem_fallback",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
         "rpm": 652,
@@ -859,49 +582,21 @@
         "legs": 0.9
       },
       "attachmentPool": "AR",
-      "perfectBuilds": {
-        "MP": {
-          "equipped": {
-            "muzzle": "ar_muz_mono",
-            "barrel": "ar_bar_ranger",
-            "stock": "ar_stk_none",
-            "laser": "ar_las_owc",
-            "rear_grip": "ar_grp_gran"
-          },
-          "why": "Silenced 4-shot range extension with snappy No Stock + OWC Laser ADS speed and tight Granulated BSA."
-        },
-        "BR_250": {
-          "equipped": {
-            "muzzle": "ar_muz_mono",
-            "barrel": "ar_bar_marksman",
-            "underbarrel": "ar_ub_ranger",
-            "ammunition": "ar_mag_large",
-            "rear_grip": "ar_grp_gran"
-          },
-          "why": "Maximum bullet speed, range, recoil stability, and extended capacity for 250 HP BR mid-long duels."
-        },
-        "BR_300": {
-          "equipped": {
-            "muzzle": "ar_muz_mono",
-            "barrel": "ar_bar_marksman",
-            "underbarrel": "ar_ub_ranger",
-            "ammunition": "ar_mag_large",
-            "rear_grip": "ar_grp_gran"
-          },
-          "why": "Laser-beam BSA, maximum bullet velocity, and high mag capacity built to melt 300 HP Kinetic Overcharger."
-        }
-      }
+      "perfectBuilds": {}
     },
     {
       "id": "xm4",
       "name": "XM4",
       "class": "Assault Rifle",
       "archetype": "AR",
+      "ecosystem": "bocw",
       "modelArchetype": "m13",
       "fireMode": "full-auto",
       "mpTier": "S",
       "brTier": "A",
       "verified": false,
+      "verifiedBuild": false,
+      "attachmentsSource": "ecosystem_fallback",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
         "rpm": 740,
@@ -940,49 +635,21 @@
         "legs": 0.9
       },
       "attachmentPool": "AR",
-      "perfectBuilds": {
-        "MP": {
-          "equipped": {
-            "muzzle": "ar_muz_mono",
-            "barrel": "ar_bar_ranger",
-            "stock": "ar_stk_none",
-            "laser": "ar_las_owc",
-            "rear_grip": "ar_grp_gran"
-          },
-          "why": "Silenced 4-shot range extension with snappy No Stock + OWC Laser ADS speed and tight Granulated BSA."
-        },
-        "BR_250": {
-          "equipped": {
-            "muzzle": "ar_muz_mono",
-            "barrel": "ar_bar_marksman",
-            "underbarrel": "ar_ub_ranger",
-            "ammunition": "ar_mag_large",
-            "rear_grip": "ar_grp_gran"
-          },
-          "why": "Maximum bullet speed, range, recoil stability, and extended capacity for 250 HP BR mid-long duels."
-        },
-        "BR_300": {
-          "equipped": {
-            "muzzle": "ar_muz_mono",
-            "barrel": "ar_bar_marksman",
-            "underbarrel": "ar_ub_ranger",
-            "ammunition": "ar_mag_large",
-            "rear_grip": "ar_grp_gran"
-          },
-          "why": "Laser-beam BSA, maximum bullet velocity, and high mag capacity built to melt 300 HP Kinetic Overcharger."
-        }
-      }
+      "perfectBuilds": {}
     },
     {
       "id": "oden",
       "name": "Oden",
       "class": "Assault Rifle",
       "archetype": "AR",
+      "ecosystem": "mw19",
       "modelArchetype": "bullpup",
       "fireMode": "full-auto",
       "mpTier": "S",
       "brTier": "S",
       "verified": false,
+      "verifiedBuild": false,
+      "attachmentsSource": "ecosystem_fallback",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
         "rpm": 415,
@@ -1021,49 +688,21 @@
         "legs": 0.9
       },
       "attachmentPool": "AR",
-      "perfectBuilds": {
-        "MP": {
-          "equipped": {
-            "muzzle": "ar_muz_mono",
-            "barrel": "ar_bar_ranger",
-            "stock": "ar_stk_none",
-            "laser": "ar_las_owc",
-            "rear_grip": "ar_grp_gran"
-          },
-          "why": "Silenced 4-shot range extension with snappy No Stock + OWC Laser ADS speed and tight Granulated BSA."
-        },
-        "BR_250": {
-          "equipped": {
-            "muzzle": "ar_muz_mono",
-            "barrel": "ar_bar_marksman",
-            "underbarrel": "ar_ub_ranger",
-            "ammunition": "ar_mag_large",
-            "rear_grip": "ar_grp_gran"
-          },
-          "why": "Maximum bullet speed, range, recoil stability, and extended capacity for 250 HP BR mid-long duels."
-        },
-        "BR_300": {
-          "equipped": {
-            "muzzle": "ar_muz_mono",
-            "barrel": "ar_bar_marksman",
-            "underbarrel": "ar_ub_ranger",
-            "ammunition": "ar_mag_large",
-            "rear_grip": "ar_grp_gran"
-          },
-          "why": "Laser-beam BSA, maximum bullet velocity, and high mag capacity built to melt 300 HP Kinetic Overcharger."
-        }
-      }
+      "perfectBuilds": {}
     },
     {
       "id": "asval",
       "name": "AS VAL",
       "class": "Assault Rifle",
       "archetype": "AR",
+      "ecosystem": "mw19",
       "modelArchetype": "ak",
       "fireMode": "full-auto",
       "mpTier": "B",
       "brTier": "B",
       "verified": false,
+      "verifiedBuild": false,
+      "attachmentsSource": "ecosystem_fallback",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
         "rpm": 800,
@@ -1102,49 +741,21 @@
         "legs": 0.9
       },
       "attachmentPool": "AR",
-      "perfectBuilds": {
-        "MP": {
-          "equipped": {
-            "muzzle": "ar_muz_mono",
-            "barrel": "ar_bar_ranger",
-            "stock": "ar_stk_none",
-            "laser": "ar_las_owc",
-            "rear_grip": "ar_grp_gran"
-          },
-          "why": "Silenced 4-shot range extension with snappy No Stock + OWC Laser ADS speed and tight Granulated BSA."
-        },
-        "BR_250": {
-          "equipped": {
-            "muzzle": "ar_muz_mono",
-            "barrel": "ar_bar_marksman",
-            "underbarrel": "ar_ub_ranger",
-            "ammunition": "ar_mag_large",
-            "rear_grip": "ar_grp_gran"
-          },
-          "why": "Maximum bullet speed, range, recoil stability, and extended capacity for 250 HP BR mid-long duels."
-        },
-        "BR_300": {
-          "equipped": {
-            "muzzle": "ar_muz_mono",
-            "barrel": "ar_bar_marksman",
-            "underbarrel": "ar_ub_ranger",
-            "ammunition": "ar_mag_large",
-            "rear_grip": "ar_grp_gran"
-          },
-          "why": "Laser-beam BSA, maximum bullet velocity, and high mag capacity built to melt 300 HP Kinetic Overcharger."
-        }
-      }
+      "perfectBuilds": {}
     },
     {
       "id": "icr1",
       "name": "ICR-1",
       "class": "Assault Rifle",
       "archetype": "AR",
+      "ecosystem": "classic_codm",
       "modelArchetype": "m13",
       "fireMode": "full-auto",
       "mpTier": "B",
       "brTier": "A",
       "verified": false,
+      "verifiedBuild": false,
+      "attachmentsSource": "ecosystem_fallback",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
         "rpm": 600,
@@ -1183,49 +794,21 @@
         "legs": 0.9
       },
       "attachmentPool": "AR",
-      "perfectBuilds": {
-        "MP": {
-          "equipped": {
-            "muzzle": "ar_muz_mono",
-            "barrel": "ar_bar_ranger",
-            "stock": "ar_stk_none",
-            "laser": "ar_las_owc",
-            "rear_grip": "ar_grp_gran"
-          },
-          "why": "Silenced 4-shot range extension with snappy No Stock + OWC Laser ADS speed and tight Granulated BSA."
-        },
-        "BR_250": {
-          "equipped": {
-            "muzzle": "ar_muz_mono",
-            "barrel": "ar_bar_marksman",
-            "underbarrel": "ar_ub_ranger",
-            "ammunition": "ar_mag_large",
-            "rear_grip": "ar_grp_gran"
-          },
-          "why": "Maximum bullet speed, range, recoil stability, and extended capacity for 250 HP BR mid-long duels."
-        },
-        "BR_300": {
-          "equipped": {
-            "muzzle": "ar_muz_mono",
-            "barrel": "ar_bar_marksman",
-            "underbarrel": "ar_ub_ranger",
-            "ammunition": "ar_mag_large",
-            "rear_grip": "ar_grp_gran"
-          },
-          "why": "Laser-beam BSA, maximum bullet velocity, and high mag capacity built to melt 300 HP Kinetic Overcharger."
-        }
-      }
+      "perfectBuilds": {}
     },
     {
       "id": "m4",
       "name": "M4",
       "class": "Assault Rifle",
       "archetype": "AR",
+      "ecosystem": "classic_codm",
       "modelArchetype": "m13",
       "fireMode": "full-auto",
       "mpTier": "B",
       "brTier": "A",
       "verified": false,
+      "verifiedBuild": false,
+      "attachmentsSource": "ecosystem_fallback",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
         "rpm": 680,
@@ -1264,49 +847,21 @@
         "legs": 0.9
       },
       "attachmentPool": "AR",
-      "perfectBuilds": {
-        "MP": {
-          "equipped": {
-            "muzzle": "ar_muz_mono",
-            "barrel": "ar_bar_ranger",
-            "stock": "ar_stk_none",
-            "laser": "ar_las_owc",
-            "rear_grip": "ar_grp_gran"
-          },
-          "why": "Silenced 4-shot range extension with snappy No Stock + OWC Laser ADS speed and tight Granulated BSA."
-        },
-        "BR_250": {
-          "equipped": {
-            "muzzle": "ar_muz_mono",
-            "barrel": "ar_bar_marksman",
-            "underbarrel": "ar_ub_ranger",
-            "ammunition": "ar_mag_large",
-            "rear_grip": "ar_grp_gran"
-          },
-          "why": "Maximum bullet speed, range, recoil stability, and extended capacity for 250 HP BR mid-long duels."
-        },
-        "BR_300": {
-          "equipped": {
-            "muzzle": "ar_muz_mono",
-            "barrel": "ar_bar_marksman",
-            "underbarrel": "ar_ub_ranger",
-            "ammunition": "ar_mag_large",
-            "rear_grip": "ar_grp_gran"
-          },
-          "why": "Laser-beam BSA, maximum bullet velocity, and high mag capacity built to melt 300 HP Kinetic Overcharger."
-        }
-      }
+      "perfectBuilds": {}
     },
     {
       "id": "type25",
       "name": "Type 25",
       "class": "Assault Rifle",
       "archetype": "AR",
+      "ecosystem": "classic_codm",
       "modelArchetype": "bullpup",
       "fireMode": "full-auto",
       "mpTier": "B",
       "brTier": "B",
       "verified": false,
+      "verifiedBuild": false,
+      "attachmentsSource": "ecosystem_fallback",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
         "rpm": 855,
@@ -1345,49 +900,21 @@
         "legs": 0.9
       },
       "attachmentPool": "AR",
-      "perfectBuilds": {
-        "MP": {
-          "equipped": {
-            "muzzle": "ar_muz_mono",
-            "barrel": "ar_bar_ranger",
-            "stock": "ar_stk_none",
-            "laser": "ar_las_owc",
-            "rear_grip": "ar_grp_gran"
-          },
-          "why": "Silenced 4-shot range extension with snappy No Stock + OWC Laser ADS speed and tight Granulated BSA."
-        },
-        "BR_250": {
-          "equipped": {
-            "muzzle": "ar_muz_mono",
-            "barrel": "ar_bar_marksman",
-            "underbarrel": "ar_ub_ranger",
-            "ammunition": "ar_mag_large",
-            "rear_grip": "ar_grp_gran"
-          },
-          "why": "Maximum bullet speed, range, recoil stability, and extended capacity for 250 HP BR mid-long duels."
-        },
-        "BR_300": {
-          "equipped": {
-            "muzzle": "ar_muz_mono",
-            "barrel": "ar_bar_marksman",
-            "underbarrel": "ar_ub_ranger",
-            "ammunition": "ar_mag_large",
-            "rear_grip": "ar_grp_gran"
-          },
-          "why": "Laser-beam BSA, maximum bullet velocity, and high mag capacity built to melt 300 HP Kinetic Overcharger."
-        }
-      }
+      "perfectBuilds": {}
     },
     {
       "id": "lk24",
       "name": "LK24",
       "class": "Assault Rifle",
       "archetype": "AR",
+      "ecosystem": "classic_codm",
       "modelArchetype": "scar",
       "fireMode": "full-auto",
       "mpTier": "A",
       "brTier": "A",
       "verified": false,
+      "verifiedBuild": false,
+      "attachmentsSource": "ecosystem_fallback",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
         "rpm": 630,
@@ -1426,49 +953,21 @@
         "legs": 0.9
       },
       "attachmentPool": "AR",
-      "perfectBuilds": {
-        "MP": {
-          "equipped": {
-            "muzzle": "ar_muz_mono",
-            "barrel": "ar_bar_ranger",
-            "stock": "ar_stk_none",
-            "laser": "ar_las_owc",
-            "rear_grip": "ar_grp_gran"
-          },
-          "why": "Silenced 4-shot range extension with snappy No Stock + OWC Laser ADS speed and tight Granulated BSA."
-        },
-        "BR_250": {
-          "equipped": {
-            "muzzle": "ar_muz_mono",
-            "barrel": "ar_bar_marksman",
-            "underbarrel": "ar_ub_ranger",
-            "ammunition": "ar_mag_large",
-            "rear_grip": "ar_grp_gran"
-          },
-          "why": "Maximum bullet speed, range, recoil stability, and extended capacity for 250 HP BR mid-long duels."
-        },
-        "BR_300": {
-          "equipped": {
-            "muzzle": "ar_muz_mono",
-            "barrel": "ar_bar_marksman",
-            "underbarrel": "ar_ub_ranger",
-            "ammunition": "ar_mag_large",
-            "rear_grip": "ar_grp_gran"
-          },
-          "why": "Laser-beam BSA, maximum bullet velocity, and high mag capacity built to melt 300 HP Kinetic Overcharger."
-        }
-      }
+      "perfectBuilds": {}
     },
     {
       "id": "kn44",
       "name": "KN-44",
       "class": "Assault Rifle",
       "archetype": "AR",
+      "ecosystem": "classic_codm",
       "modelArchetype": "ak",
       "fireMode": "full-auto",
       "mpTier": "A",
       "brTier": "A",
       "verified": false,
+      "verifiedBuild": false,
+      "attachmentsSource": "ecosystem_fallback",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
         "rpm": 625,
@@ -1507,49 +1006,21 @@
         "legs": 0.9
       },
       "attachmentPool": "AR",
-      "perfectBuilds": {
-        "MP": {
-          "equipped": {
-            "muzzle": "ar_muz_mono",
-            "barrel": "ar_bar_ranger",
-            "stock": "ar_stk_none",
-            "laser": "ar_las_owc",
-            "rear_grip": "ar_grp_gran"
-          },
-          "why": "Silenced 4-shot range extension with snappy No Stock + OWC Laser ADS speed and tight Granulated BSA."
-        },
-        "BR_250": {
-          "equipped": {
-            "muzzle": "ar_muz_mono",
-            "barrel": "ar_bar_marksman",
-            "underbarrel": "ar_ub_ranger",
-            "ammunition": "ar_mag_large",
-            "rear_grip": "ar_grp_gran"
-          },
-          "why": "Maximum bullet speed, range, recoil stability, and extended capacity for 250 HP BR mid-long duels."
-        },
-        "BR_300": {
-          "equipped": {
-            "muzzle": "ar_muz_mono",
-            "barrel": "ar_bar_marksman",
-            "underbarrel": "ar_ub_ranger",
-            "ammunition": "ar_mag_large",
-            "rear_grip": "ar_grp_gran"
-          },
-          "why": "Laser-beam BSA, maximum bullet velocity, and high mag capacity built to melt 300 HP Kinetic Overcharger."
-        }
-      }
+      "perfectBuilds": {}
     },
     {
       "id": "peacekeeper",
       "name": "Peacekeeper MK2",
       "class": "Assault Rifle",
       "archetype": "AR",
+      "ecosystem": "classic_codm",
       "modelArchetype": "m13",
       "fireMode": "full-auto",
       "mpTier": "A",
       "brTier": "B",
       "verified": false,
+      "verifiedBuild": false,
+      "attachmentsSource": "ecosystem_fallback",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
         "rpm": 650,
@@ -1588,49 +1059,21 @@
         "legs": 0.9
       },
       "attachmentPool": "AR",
-      "perfectBuilds": {
-        "MP": {
-          "equipped": {
-            "muzzle": "ar_muz_mono",
-            "barrel": "ar_bar_ranger",
-            "stock": "ar_stk_none",
-            "laser": "ar_las_owc",
-            "rear_grip": "ar_grp_gran"
-          },
-          "why": "Silenced 4-shot range extension with snappy No Stock + OWC Laser ADS speed and tight Granulated BSA."
-        },
-        "BR_250": {
-          "equipped": {
-            "muzzle": "ar_muz_mono",
-            "barrel": "ar_bar_marksman",
-            "underbarrel": "ar_ub_ranger",
-            "ammunition": "ar_mag_large",
-            "rear_grip": "ar_grp_gran"
-          },
-          "why": "Maximum bullet speed, range, recoil stability, and extended capacity for 250 HP BR mid-long duels."
-        },
-        "BR_300": {
-          "equipped": {
-            "muzzle": "ar_muz_mono",
-            "barrel": "ar_bar_marksman",
-            "underbarrel": "ar_ub_ranger",
-            "ammunition": "ar_mag_large",
-            "rear_grip": "ar_grp_gran"
-          },
-          "why": "Laser-beam BSA, maximum bullet velocity, and high mag capacity built to melt 300 HP Kinetic Overcharger."
-        }
-      }
+      "perfectBuilds": {}
     },
     {
       "id": "ffar1",
       "name": "FFAR 1",
       "class": "Assault Rifle",
       "archetype": "AR",
+      "ecosystem": "bocw",
       "modelArchetype": "bullpup",
       "fireMode": "full-auto",
       "mpTier": "A",
       "brTier": "A",
       "verified": false,
+      "verifiedBuild": false,
+      "attachmentsSource": "ecosystem_fallback",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
         "rpm": 910,
@@ -1669,49 +1112,21 @@
         "legs": 0.9
       },
       "attachmentPool": "AR",
-      "perfectBuilds": {
-        "MP": {
-          "equipped": {
-            "muzzle": "ar_muz_mono",
-            "barrel": "ar_bar_ranger",
-            "stock": "ar_stk_none",
-            "laser": "ar_las_owc",
-            "rear_grip": "ar_grp_gran"
-          },
-          "why": "Silenced 4-shot range extension with snappy No Stock + OWC Laser ADS speed and tight Granulated BSA."
-        },
-        "BR_250": {
-          "equipped": {
-            "muzzle": "ar_muz_mono",
-            "barrel": "ar_bar_marksman",
-            "underbarrel": "ar_ub_ranger",
-            "ammunition": "ar_mag_large",
-            "rear_grip": "ar_grp_gran"
-          },
-          "why": "Maximum bullet speed, range, recoil stability, and extended capacity for 250 HP BR mid-long duels."
-        },
-        "BR_300": {
-          "equipped": {
-            "muzzle": "ar_muz_mono",
-            "barrel": "ar_bar_marksman",
-            "underbarrel": "ar_ub_ranger",
-            "ammunition": "ar_mag_large",
-            "rear_grip": "ar_grp_gran"
-          },
-          "why": "Laser-beam BSA, maximum bullet velocity, and high mag capacity built to melt 300 HP Kinetic Overcharger."
-        }
-      }
+      "perfectBuilds": {}
     },
     {
       "id": "maddox",
       "name": "Maddox",
       "class": "Assault Rifle",
       "archetype": "AR",
+      "ecosystem": "classic_codm",
       "modelArchetype": "bullpup",
       "fireMode": "full-auto",
       "mpTier": "B",
       "brTier": "B",
       "verified": false,
+      "verifiedBuild": false,
+      "attachmentsSource": "ecosystem_fallback",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
         "rpm": 735,
@@ -1750,49 +1165,21 @@
         "legs": 0.9
       },
       "attachmentPool": "AR",
-      "perfectBuilds": {
-        "MP": {
-          "equipped": {
-            "muzzle": "ar_muz_mono",
-            "barrel": "ar_bar_ranger",
-            "stock": "ar_stk_none",
-            "laser": "ar_las_owc",
-            "rear_grip": "ar_grp_gran"
-          },
-          "why": "Silenced 4-shot range extension with snappy No Stock + OWC Laser ADS speed and tight Granulated BSA."
-        },
-        "BR_250": {
-          "equipped": {
-            "muzzle": "ar_muz_mono",
-            "barrel": "ar_bar_marksman",
-            "underbarrel": "ar_ub_ranger",
-            "ammunition": "ar_mag_large",
-            "rear_grip": "ar_grp_gran"
-          },
-          "why": "Maximum bullet speed, range, recoil stability, and extended capacity for 250 HP BR mid-long duels."
-        },
-        "BR_300": {
-          "equipped": {
-            "muzzle": "ar_muz_mono",
-            "barrel": "ar_bar_marksman",
-            "underbarrel": "ar_ub_ranger",
-            "ammunition": "ar_mag_large",
-            "rear_grip": "ar_grp_gran"
-          },
-          "why": "Laser-beam BSA, maximum bullet velocity, and high mag capacity built to melt 300 HP Kinetic Overcharger."
-        }
-      }
+      "perfectBuilds": {}
     },
     {
       "id": "em2",
       "name": "EM2",
       "class": "Assault Rifle",
       "archetype": "AR",
+      "ecosystem": "bocw",
       "modelArchetype": "bullpup",
       "fireMode": "full-auto",
       "mpTier": "A",
       "brTier": "A",
       "verified": false,
+      "verifiedBuild": false,
+      "attachmentsSource": "ecosystem_fallback",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
         "rpm": 540,
@@ -1831,49 +1218,21 @@
         "legs": 0.9
       },
       "attachmentPool": "AR",
-      "perfectBuilds": {
-        "MP": {
-          "equipped": {
-            "muzzle": "ar_muz_mono",
-            "barrel": "ar_bar_ranger",
-            "stock": "ar_stk_none",
-            "laser": "ar_las_owc",
-            "rear_grip": "ar_grp_gran"
-          },
-          "why": "Silenced 4-shot range extension with snappy No Stock + OWC Laser ADS speed and tight Granulated BSA."
-        },
-        "BR_250": {
-          "equipped": {
-            "muzzle": "ar_muz_mono",
-            "barrel": "ar_bar_marksman",
-            "underbarrel": "ar_ub_ranger",
-            "ammunition": "ar_mag_large",
-            "rear_grip": "ar_grp_gran"
-          },
-          "why": "Maximum bullet speed, range, recoil stability, and extended capacity for 250 HP BR mid-long duels."
-        },
-        "BR_300": {
-          "equipped": {
-            "muzzle": "ar_muz_mono",
-            "barrel": "ar_bar_marksman",
-            "underbarrel": "ar_ub_ranger",
-            "ammunition": "ar_mag_large",
-            "rear_grip": "ar_grp_gran"
-          },
-          "why": "Laser-beam BSA, maximum bullet velocity, and high mag capacity built to melt 300 HP Kinetic Overcharger."
-        }
-      }
+      "perfectBuilds": {}
     },
     {
       "id": "groza",
       "name": "Groza",
       "class": "Assault Rifle",
       "archetype": "AR",
+      "ecosystem": "bocw",
       "modelArchetype": "bullpup",
       "fireMode": "full-auto",
       "mpTier": "B",
       "brTier": "B",
       "verified": false,
+      "verifiedBuild": false,
+      "attachmentsSource": "ecosystem_fallback",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
         "rpm": 750,
@@ -1912,49 +1271,21 @@
         "legs": 0.9
       },
       "attachmentPool": "AR",
-      "perfectBuilds": {
-        "MP": {
-          "equipped": {
-            "muzzle": "ar_muz_mono",
-            "barrel": "ar_bar_ranger",
-            "stock": "ar_stk_none",
-            "laser": "ar_las_owc",
-            "rear_grip": "ar_grp_gran"
-          },
-          "why": "Silenced 4-shot range extension with snappy No Stock + OWC Laser ADS speed and tight Granulated BSA."
-        },
-        "BR_250": {
-          "equipped": {
-            "muzzle": "ar_muz_mono",
-            "barrel": "ar_bar_marksman",
-            "underbarrel": "ar_ub_ranger",
-            "ammunition": "ar_mag_large",
-            "rear_grip": "ar_grp_gran"
-          },
-          "why": "Maximum bullet speed, range, recoil stability, and extended capacity for 250 HP BR mid-long duels."
-        },
-        "BR_300": {
-          "equipped": {
-            "muzzle": "ar_muz_mono",
-            "barrel": "ar_bar_marksman",
-            "underbarrel": "ar_ub_ranger",
-            "ammunition": "ar_mag_large",
-            "rear_grip": "ar_grp_gran"
-          },
-          "why": "Laser-beam BSA, maximum bullet velocity, and high mag capacity built to melt 300 HP Kinetic Overcharger."
-        }
-      }
+      "perfectBuilds": {}
     },
     {
       "id": "grav",
       "name": "Grav",
       "class": "Assault Rifle",
       "archetype": "AR",
+      "ecosystem": "bocw",
       "modelArchetype": "ak",
       "fireMode": "full-auto",
       "mpTier": "B",
       "brTier": "B",
       "verified": false,
+      "verifiedBuild": false,
+      "attachmentsSource": "ecosystem_fallback",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
         "rpm": 690,
@@ -1993,49 +1324,21 @@
         "legs": 0.9
       },
       "attachmentPool": "AR",
-      "perfectBuilds": {
-        "MP": {
-          "equipped": {
-            "muzzle": "ar_muz_mono",
-            "barrel": "ar_bar_ranger",
-            "stock": "ar_stk_none",
-            "laser": "ar_las_owc",
-            "rear_grip": "ar_grp_gran"
-          },
-          "why": "Silenced 4-shot range extension with snappy No Stock + OWC Laser ADS speed and tight Granulated BSA."
-        },
-        "BR_250": {
-          "equipped": {
-            "muzzle": "ar_muz_mono",
-            "barrel": "ar_bar_marksman",
-            "underbarrel": "ar_ub_ranger",
-            "ammunition": "ar_mag_large",
-            "rear_grip": "ar_grp_gran"
-          },
-          "why": "Maximum bullet speed, range, recoil stability, and extended capacity for 250 HP BR mid-long duels."
-        },
-        "BR_300": {
-          "equipped": {
-            "muzzle": "ar_muz_mono",
-            "barrel": "ar_bar_marksman",
-            "underbarrel": "ar_ub_ranger",
-            "ammunition": "ar_mag_large",
-            "rear_grip": "ar_grp_gran"
-          },
-          "why": "Laser-beam BSA, maximum bullet velocity, and high mag capacity built to melt 300 HP Kinetic Overcharger."
-        }
-      }
+      "perfectBuilds": {}
     },
     {
       "id": "ram7",
       "name": "RAM-7",
       "class": "Assault Rifle",
       "archetype": "AR",
+      "ecosystem": "mw2_mw3",
       "modelArchetype": "bullpup",
       "fireMode": "full-auto",
       "mpTier": "A",
       "brTier": "A",
       "verified": false,
+      "verifiedBuild": false,
+      "attachmentsSource": "ecosystem_fallback",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
         "rpm": 860,
@@ -2074,49 +1377,21 @@
         "legs": 0.9
       },
       "attachmentPool": "AR",
-      "perfectBuilds": {
-        "MP": {
-          "equipped": {
-            "muzzle": "ar_muz_mono",
-            "barrel": "ar_bar_ranger",
-            "stock": "ar_stk_none",
-            "laser": "ar_las_owc",
-            "rear_grip": "ar_grp_gran"
-          },
-          "why": "Silenced 4-shot range extension with snappy No Stock + OWC Laser ADS speed and tight Granulated BSA."
-        },
-        "BR_250": {
-          "equipped": {
-            "muzzle": "ar_muz_mono",
-            "barrel": "ar_bar_marksman",
-            "underbarrel": "ar_ub_ranger",
-            "ammunition": "ar_mag_large",
-            "rear_grip": "ar_grp_gran"
-          },
-          "why": "Maximum bullet speed, range, recoil stability, and extended capacity for 250 HP BR mid-long duels."
-        },
-        "BR_300": {
-          "equipped": {
-            "muzzle": "ar_muz_mono",
-            "barrel": "ar_bar_marksman",
-            "underbarrel": "ar_ub_ranger",
-            "ammunition": "ar_mag_large",
-            "rear_grip": "ar_grp_gran"
-          },
-          "why": "Laser-beam BSA, maximum bullet velocity, and high mag capacity built to melt 300 HP Kinetic Overcharger."
-        }
-      }
+      "perfectBuilds": {}
     },
     {
       "id": "uss9",
       "name": "USS 9",
       "class": "SMG",
       "archetype": "SMG",
+      "ecosystem": "mw19",
       "modelArchetype": "qq9",
       "fireMode": "full-auto",
       "mpTier": "S",
       "brTier": "S",
       "verified": false,
+      "verifiedBuild": false,
+      "attachmentsSource": "ecosystem_fallback",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
         "rpm": 600,
@@ -2155,49 +1430,21 @@
         "legs": 0.85
       },
       "attachmentPool": "SMG",
-      "perfectBuilds": {
-        "MP": {
-          "equipped": {
-            "muzzle": "smg_muz_mono",
-            "barrel": "smg_bar_ext",
-            "stock": "smg_stk_none",
-            "laser": "smg_las_owc",
-            "ammunition": "smg_mag_ext"
-          },
-          "why": "Suppressed extended range with ultra-fast No Stock strafe and OWC Laser ADS snap."
-        },
-        "BR_250": {
-          "equipped": {
-            "muzzle": "smg_muz_mono",
-            "barrel": "smg_bar_ext",
-            "laser": "smg_las_mip",
-            "underbarrel": "smg_ub_merc",
-            "ammunition": "smg_mag_ext"
-          },
-          "why": "Tight hipfire cone + extended mag for aggressive close-quarters BR 250 HP pushes."
-        },
-        "BR_300": {
-          "equipped": {
-            "muzzle": "smg_muz_mono",
-            "barrel": "smg_bar_ext",
-            "laser": "smg_las_mip",
-            "underbarrel": "smg_ub_merc",
-            "ammunition": "smg_mag_ext"
-          },
-          "why": "Elite close-range hipfire control and expanded capacity to down 300 HP Kinetic targets in one mag."
-        }
-      }
+      "perfectBuilds": {}
     },
     {
       "id": "switchblade",
       "name": "Switchblade X9",
       "class": "SMG",
       "archetype": "SMG",
+      "ecosystem": "classic_codm",
       "modelArchetype": "vector",
       "fireMode": "full-auto",
       "mpTier": "S",
       "brTier": "A",
       "verified": false,
+      "verifiedBuild": false,
+      "attachmentsSource": "ecosystem_fallback",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
         "rpm": 860,
@@ -2236,49 +1483,21 @@
         "legs": 0.85
       },
       "attachmentPool": "SMG",
-      "perfectBuilds": {
-        "MP": {
-          "equipped": {
-            "muzzle": "smg_muz_mono",
-            "barrel": "smg_bar_ext",
-            "stock": "smg_stk_none",
-            "laser": "smg_las_owc",
-            "ammunition": "smg_mag_ext"
-          },
-          "why": "Suppressed extended range with ultra-fast No Stock strafe and OWC Laser ADS snap."
-        },
-        "BR_250": {
-          "equipped": {
-            "muzzle": "smg_muz_mono",
-            "barrel": "smg_bar_ext",
-            "laser": "smg_las_mip",
-            "underbarrel": "smg_ub_merc",
-            "ammunition": "smg_mag_ext"
-          },
-          "why": "Tight hipfire cone + extended mag for aggressive close-quarters BR 250 HP pushes."
-        },
-        "BR_300": {
-          "equipped": {
-            "muzzle": "smg_muz_mono",
-            "barrel": "smg_bar_ext",
-            "laser": "smg_las_mip",
-            "underbarrel": "smg_ub_merc",
-            "ammunition": "smg_mag_ext"
-          },
-          "why": "Elite close-range hipfire control and expanded capacity to down 300 HP Kinetic targets in one mag."
-        }
-      }
+      "perfectBuilds": {}
     },
     {
       "id": "qq9",
       "name": "QQ9",
       "class": "SMG",
       "archetype": "SMG",
+      "ecosystem": "mw19",
       "modelArchetype": "qq9",
       "fireMode": "full-auto",
       "mpTier": "S",
       "brTier": "A",
       "verified": false,
+      "verifiedBuild": false,
+      "attachmentsSource": "ecosystem_fallback",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
         "rpm": 830,
@@ -2317,49 +1536,21 @@
         "legs": 0.85
       },
       "attachmentPool": "SMG",
-      "perfectBuilds": {
-        "MP": {
-          "equipped": {
-            "muzzle": "smg_muz_mono",
-            "barrel": "smg_bar_ext",
-            "stock": "smg_stk_none",
-            "laser": "smg_las_owc",
-            "ammunition": "smg_mag_ext"
-          },
-          "why": "Suppressed extended range with ultra-fast No Stock strafe and OWC Laser ADS snap."
-        },
-        "BR_250": {
-          "equipped": {
-            "muzzle": "smg_muz_mono",
-            "barrel": "smg_bar_ext",
-            "laser": "smg_las_mip",
-            "underbarrel": "smg_ub_merc",
-            "ammunition": "smg_mag_ext"
-          },
-          "why": "Tight hipfire cone + extended mag for aggressive close-quarters BR 250 HP pushes."
-        },
-        "BR_300": {
-          "equipped": {
-            "muzzle": "smg_muz_mono",
-            "barrel": "smg_bar_ext",
-            "laser": "smg_las_mip",
-            "underbarrel": "smg_ub_merc",
-            "ammunition": "smg_mag_ext"
-          },
-          "why": "Elite close-range hipfire control and expanded capacity to down 300 HP Kinetic targets in one mag."
-        }
-      }
+      "perfectBuilds": {}
     },
     {
       "id": "fennec",
       "name": "Fennec",
       "class": "SMG",
       "archetype": "SMG",
+      "ecosystem": "mw19",
       "modelArchetype": "vector",
       "fireMode": "full-auto",
       "mpTier": "S",
       "brTier": "S",
       "verified": false,
+      "verifiedBuild": false,
+      "attachmentsSource": "ecosystem_fallback",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
         "rpm": 1110,
@@ -2398,49 +1589,21 @@
         "legs": 0.85
       },
       "attachmentPool": "SMG",
-      "perfectBuilds": {
-        "MP": {
-          "equipped": {
-            "muzzle": "smg_muz_mono",
-            "barrel": "smg_bar_ext",
-            "stock": "smg_stk_none",
-            "laser": "smg_las_owc",
-            "ammunition": "smg_mag_ext"
-          },
-          "why": "Suppressed extended range with ultra-fast No Stock strafe and OWC Laser ADS snap."
-        },
-        "BR_250": {
-          "equipped": {
-            "muzzle": "smg_muz_mono",
-            "barrel": "smg_bar_ext",
-            "laser": "smg_las_mip",
-            "underbarrel": "smg_ub_merc",
-            "ammunition": "smg_mag_ext"
-          },
-          "why": "Tight hipfire cone + extended mag for aggressive close-quarters BR 250 HP pushes."
-        },
-        "BR_300": {
-          "equipped": {
-            "muzzle": "smg_muz_mono",
-            "barrel": "smg_bar_ext",
-            "laser": "smg_las_mip",
-            "underbarrel": "smg_ub_merc",
-            "ammunition": "smg_mag_ext"
-          },
-          "why": "Elite close-range hipfire control and expanded capacity to down 300 HP Kinetic targets in one mag."
-        }
-      }
+      "perfectBuilds": {}
     },
     {
       "id": "cx9",
       "name": "CX-9",
       "class": "SMG",
       "archetype": "SMG",
+      "ecosystem": "mw19",
       "modelArchetype": "vector",
       "fireMode": "full-auto",
       "mpTier": "S",
       "brTier": "A",
       "verified": false,
+      "verifiedBuild": false,
+      "attachmentsSource": "ecosystem_fallback",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
         "rpm": 1030,
@@ -2479,49 +1642,21 @@
         "legs": 0.85
       },
       "attachmentPool": "SMG",
-      "perfectBuilds": {
-        "MP": {
-          "equipped": {
-            "muzzle": "smg_muz_mono",
-            "barrel": "smg_bar_ext",
-            "stock": "smg_stk_none",
-            "laser": "smg_las_owc",
-            "ammunition": "smg_mag_ext"
-          },
-          "why": "Suppressed extended range with ultra-fast No Stock strafe and OWC Laser ADS snap."
-        },
-        "BR_250": {
-          "equipped": {
-            "muzzle": "smg_muz_mono",
-            "barrel": "smg_bar_ext",
-            "laser": "smg_las_mip",
-            "underbarrel": "smg_ub_merc",
-            "ammunition": "smg_mag_ext"
-          },
-          "why": "Tight hipfire cone + extended mag for aggressive close-quarters BR 250 HP pushes."
-        },
-        "BR_300": {
-          "equipped": {
-            "muzzle": "smg_muz_mono",
-            "barrel": "smg_bar_ext",
-            "laser": "smg_las_mip",
-            "underbarrel": "smg_ub_merc",
-            "ammunition": "smg_mag_ext"
-          },
-          "why": "Elite close-range hipfire control and expanded capacity to down 300 HP Kinetic targets in one mag."
-        }
-      }
+      "perfectBuilds": {}
     },
     {
       "id": "vmp",
       "name": "VMP",
       "class": "SMG",
       "archetype": "SMG",
+      "ecosystem": "bocw",
       "modelArchetype": "vector",
       "fireMode": "full-auto",
       "mpTier": "S",
       "brTier": "A",
       "verified": false,
+      "verifiedBuild": false,
+      "attachmentsSource": "ecosystem_fallback",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
         "rpm": 910,
@@ -2560,49 +1695,21 @@
         "legs": 0.85
       },
       "attachmentPool": "SMG",
-      "perfectBuilds": {
-        "MP": {
-          "equipped": {
-            "muzzle": "smg_muz_mono",
-            "barrel": "smg_bar_ext",
-            "stock": "smg_stk_none",
-            "laser": "smg_las_owc",
-            "ammunition": "smg_mag_ext"
-          },
-          "why": "Suppressed extended range with ultra-fast No Stock strafe and OWC Laser ADS snap."
-        },
-        "BR_250": {
-          "equipped": {
-            "muzzle": "smg_muz_mono",
-            "barrel": "smg_bar_ext",
-            "laser": "smg_las_mip",
-            "underbarrel": "smg_ub_merc",
-            "ammunition": "smg_mag_ext"
-          },
-          "why": "Tight hipfire cone + extended mag for aggressive close-quarters BR 250 HP pushes."
-        },
-        "BR_300": {
-          "equipped": {
-            "muzzle": "smg_muz_mono",
-            "barrel": "smg_bar_ext",
-            "laser": "smg_las_mip",
-            "underbarrel": "smg_ub_merc",
-            "ammunition": "smg_mag_ext"
-          },
-          "why": "Elite close-range hipfire control and expanded capacity to down 300 HP Kinetic targets in one mag."
-        }
-      }
+      "perfectBuilds": {}
     },
     {
       "id": "statichv",
       "name": "Static HV",
       "class": "SMG",
       "archetype": "SMG",
+      "ecosystem": "mw2_mw3",
       "modelArchetype": "p90",
       "fireMode": "full-auto",
       "mpTier": "A",
       "brTier": "A",
       "verified": false,
+      "verifiedBuild": false,
+      "attachmentsSource": "ecosystem_fallback",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
         "rpm": 940,
@@ -2641,49 +1748,21 @@
         "legs": 0.85
       },
       "attachmentPool": "SMG",
-      "perfectBuilds": {
-        "MP": {
-          "equipped": {
-            "muzzle": "smg_muz_mono",
-            "barrel": "smg_bar_ext",
-            "stock": "smg_stk_none",
-            "laser": "smg_las_owc",
-            "ammunition": "smg_mag_ext"
-          },
-          "why": "Suppressed extended range with ultra-fast No Stock strafe and OWC Laser ADS snap."
-        },
-        "BR_250": {
-          "equipped": {
-            "muzzle": "smg_muz_mono",
-            "barrel": "smg_bar_ext",
-            "laser": "smg_las_mip",
-            "underbarrel": "smg_ub_merc",
-            "ammunition": "smg_mag_ext"
-          },
-          "why": "Tight hipfire cone + extended mag for aggressive close-quarters BR 250 HP pushes."
-        },
-        "BR_300": {
-          "equipped": {
-            "muzzle": "smg_muz_mono",
-            "barrel": "smg_bar_ext",
-            "laser": "smg_las_mip",
-            "underbarrel": "smg_ub_merc",
-            "ammunition": "smg_mag_ext"
-          },
-          "why": "Elite close-range hipfire control and expanded capacity to down 300 HP Kinetic targets in one mag."
-        }
-      }
+      "perfectBuilds": {}
     },
     {
       "id": "cbr4",
       "name": "CBR4",
       "class": "SMG",
       "archetype": "SMG",
+      "ecosystem": "classic_codm",
       "modelArchetype": "p90",
       "fireMode": "full-auto",
       "mpTier": "A",
       "brTier": "A",
       "verified": false,
+      "verifiedBuild": false,
+      "attachmentsSource": "ecosystem_fallback",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
         "rpm": 800,
@@ -2722,49 +1801,21 @@
         "legs": 0.85
       },
       "attachmentPool": "SMG",
-      "perfectBuilds": {
-        "MP": {
-          "equipped": {
-            "muzzle": "smg_muz_mono",
-            "barrel": "smg_bar_ext",
-            "stock": "smg_stk_none",
-            "laser": "smg_las_owc",
-            "ammunition": "smg_mag_ext"
-          },
-          "why": "Suppressed extended range with ultra-fast No Stock strafe and OWC Laser ADS snap."
-        },
-        "BR_250": {
-          "equipped": {
-            "muzzle": "smg_muz_mono",
-            "barrel": "smg_bar_ext",
-            "laser": "smg_las_mip",
-            "underbarrel": "smg_ub_merc",
-            "ammunition": "smg_mag_ext"
-          },
-          "why": "Tight hipfire cone + extended mag for aggressive close-quarters BR 250 HP pushes."
-        },
-        "BR_300": {
-          "equipped": {
-            "muzzle": "smg_muz_mono",
-            "barrel": "smg_bar_ext",
-            "laser": "smg_las_mip",
-            "underbarrel": "smg_ub_merc",
-            "ammunition": "smg_mag_ext"
-          },
-          "why": "Elite close-range hipfire control and expanded capacity to down 300 HP Kinetic targets in one mag."
-        }
-      }
+      "perfectBuilds": {}
     },
     {
       "id": "fsshurricane",
       "name": "FSS Hurricane",
       "class": "SMG",
       "archetype": "SMG",
+      "ecosystem": "mw2_mw3",
       "modelArchetype": "p90",
       "fireMode": "full-auto",
       "mpTier": "A",
       "brTier": "A",
       "verified": false,
+      "verifiedBuild": false,
+      "attachmentsSource": "ecosystem_fallback",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
         "rpm": 750,
@@ -2803,49 +1854,21 @@
         "legs": 0.85
       },
       "attachmentPool": "SMG",
-      "perfectBuilds": {
-        "MP": {
-          "equipped": {
-            "muzzle": "smg_muz_mono",
-            "barrel": "smg_bar_ext",
-            "stock": "smg_stk_none",
-            "laser": "smg_las_owc",
-            "ammunition": "smg_mag_ext"
-          },
-          "why": "Suppressed extended range with ultra-fast No Stock strafe and OWC Laser ADS snap."
-        },
-        "BR_250": {
-          "equipped": {
-            "muzzle": "smg_muz_mono",
-            "barrel": "smg_bar_ext",
-            "laser": "smg_las_mip",
-            "underbarrel": "smg_ub_merc",
-            "ammunition": "smg_mag_ext"
-          },
-          "why": "Tight hipfire cone + extended mag for aggressive close-quarters BR 250 HP pushes."
-        },
-        "BR_300": {
-          "equipped": {
-            "muzzle": "smg_muz_mono",
-            "barrel": "smg_bar_ext",
-            "laser": "smg_las_mip",
-            "underbarrel": "smg_ub_merc",
-            "ammunition": "smg_mag_ext"
-          },
-          "why": "Elite close-range hipfire control and expanded capacity to down 300 HP Kinetic targets in one mag."
-        }
-      }
+      "perfectBuilds": {}
     },
     {
       "id": "bizon",
       "name": "PP19 Bizon",
       "class": "SMG",
       "archetype": "SMG",
+      "ecosystem": "classic_codm",
       "modelArchetype": "ak",
       "fireMode": "full-auto",
       "mpTier": "A",
       "brTier": "A",
       "verified": false,
+      "verifiedBuild": false,
+      "attachmentsSource": "ecosystem_fallback",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
         "rpm": 650,
@@ -2884,49 +1907,21 @@
         "legs": 0.85
       },
       "attachmentPool": "SMG",
-      "perfectBuilds": {
-        "MP": {
-          "equipped": {
-            "muzzle": "smg_muz_mono",
-            "barrel": "smg_bar_ext",
-            "stock": "smg_stk_none",
-            "laser": "smg_las_owc",
-            "ammunition": "smg_mag_ext"
-          },
-          "why": "Suppressed extended range with ultra-fast No Stock strafe and OWC Laser ADS snap."
-        },
-        "BR_250": {
-          "equipped": {
-            "muzzle": "smg_muz_mono",
-            "barrel": "smg_bar_ext",
-            "laser": "smg_las_mip",
-            "underbarrel": "smg_ub_merc",
-            "ammunition": "smg_mag_ext"
-          },
-          "why": "Tight hipfire cone + extended mag for aggressive close-quarters BR 250 HP pushes."
-        },
-        "BR_300": {
-          "equipped": {
-            "muzzle": "smg_muz_mono",
-            "barrel": "smg_bar_ext",
-            "laser": "smg_las_mip",
-            "underbarrel": "smg_ub_merc",
-            "ammunition": "smg_mag_ext"
-          },
-          "why": "Elite close-range hipfire control and expanded capacity to down 300 HP Kinetic targets in one mag."
-        }
-      }
+      "perfectBuilds": {}
     },
     {
       "id": "rus79u",
       "name": "RUS-79U",
       "class": "SMG",
       "archetype": "SMG",
+      "ecosystem": "classic_codm",
       "modelArchetype": "ak",
       "fireMode": "full-auto",
       "mpTier": "B",
       "brTier": "B",
       "verified": false,
+      "verifiedBuild": false,
+      "attachmentsSource": "ecosystem_fallback",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
         "rpm": 770,
@@ -2965,49 +1960,21 @@
         "legs": 0.85
       },
       "attachmentPool": "SMG",
-      "perfectBuilds": {
-        "MP": {
-          "equipped": {
-            "muzzle": "smg_muz_mono",
-            "barrel": "smg_bar_ext",
-            "stock": "smg_stk_none",
-            "laser": "smg_las_owc",
-            "ammunition": "smg_mag_ext"
-          },
-          "why": "Suppressed extended range with ultra-fast No Stock strafe and OWC Laser ADS snap."
-        },
-        "BR_250": {
-          "equipped": {
-            "muzzle": "smg_muz_mono",
-            "barrel": "smg_bar_ext",
-            "laser": "smg_las_mip",
-            "underbarrel": "smg_ub_merc",
-            "ammunition": "smg_mag_ext"
-          },
-          "why": "Tight hipfire cone + extended mag for aggressive close-quarters BR 250 HP pushes."
-        },
-        "BR_300": {
-          "equipped": {
-            "muzzle": "smg_muz_mono",
-            "barrel": "smg_bar_ext",
-            "laser": "smg_las_mip",
-            "underbarrel": "smg_ub_merc",
-            "ammunition": "smg_mag_ext"
-          },
-          "why": "Elite close-range hipfire control and expanded capacity to down 300 HP Kinetic targets in one mag."
-        }
-      }
+      "perfectBuilds": {}
     },
     {
       "id": "qxr",
       "name": "QXR",
       "class": "SMG",
       "archetype": "SMG",
+      "ecosystem": "classic_codm",
       "modelArchetype": "vector",
       "fireMode": "full-auto",
       "mpTier": "A",
       "brTier": "B",
       "verified": false,
+      "verifiedBuild": false,
+      "attachmentsSource": "ecosystem_fallback",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
         "rpm": 860,
@@ -3046,49 +2013,21 @@
         "legs": 0.85
       },
       "attachmentPool": "SMG",
-      "perfectBuilds": {
-        "MP": {
-          "equipped": {
-            "muzzle": "smg_muz_mono",
-            "barrel": "smg_bar_ext",
-            "stock": "smg_stk_none",
-            "laser": "smg_las_owc",
-            "ammunition": "smg_mag_ext"
-          },
-          "why": "Suppressed extended range with ultra-fast No Stock strafe and OWC Laser ADS snap."
-        },
-        "BR_250": {
-          "equipped": {
-            "muzzle": "smg_muz_mono",
-            "barrel": "smg_bar_ext",
-            "laser": "smg_las_mip",
-            "underbarrel": "smg_ub_merc",
-            "ammunition": "smg_mag_ext"
-          },
-          "why": "Tight hipfire cone + extended mag for aggressive close-quarters BR 250 HP pushes."
-        },
-        "BR_300": {
-          "equipped": {
-            "muzzle": "smg_muz_mono",
-            "barrel": "smg_bar_ext",
-            "laser": "smg_las_mip",
-            "underbarrel": "smg_ub_merc",
-            "ammunition": "smg_mag_ext"
-          },
-          "why": "Elite close-range hipfire control and expanded capacity to down 300 HP Kinetic targets in one mag."
-        }
-      }
+      "perfectBuilds": {}
     },
     {
       "id": "mx9",
       "name": "MX9",
       "class": "SMG",
       "archetype": "SMG",
+      "ecosystem": "classic_codm",
       "modelArchetype": "vector",
       "fireMode": "full-auto",
       "mpTier": "B",
       "brTier": "B",
       "verified": false,
+      "verifiedBuild": false,
+      "attachmentsSource": "ecosystem_fallback",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
         "rpm": 860,
@@ -3127,49 +2066,21 @@
         "legs": 0.85
       },
       "attachmentPool": "SMG",
-      "perfectBuilds": {
-        "MP": {
-          "equipped": {
-            "muzzle": "smg_muz_mono",
-            "barrel": "smg_bar_ext",
-            "stock": "smg_stk_none",
-            "laser": "smg_las_owc",
-            "ammunition": "smg_mag_ext"
-          },
-          "why": "Suppressed extended range with ultra-fast No Stock strafe and OWC Laser ADS snap."
-        },
-        "BR_250": {
-          "equipped": {
-            "muzzle": "smg_muz_mono",
-            "barrel": "smg_bar_ext",
-            "laser": "smg_las_mip",
-            "underbarrel": "smg_ub_merc",
-            "ammunition": "smg_mag_ext"
-          },
-          "why": "Tight hipfire cone + extended mag for aggressive close-quarters BR 250 HP pushes."
-        },
-        "BR_300": {
-          "equipped": {
-            "muzzle": "smg_muz_mono",
-            "barrel": "smg_bar_ext",
-            "laser": "smg_las_mip",
-            "underbarrel": "smg_ub_merc",
-            "ammunition": "smg_mag_ext"
-          },
-          "why": "Elite close-range hipfire control and expanded capacity to down 300 HP Kinetic targets in one mag."
-        }
-      }
+      "perfectBuilds": {}
     },
     {
       "id": "striker45",
       "name": "Striker 45",
       "class": "SMG",
       "archetype": "SMG",
+      "ecosystem": "mw19",
       "modelArchetype": "qq9",
       "fireMode": "full-auto",
       "mpTier": "A",
       "brTier": "A",
       "verified": false,
+      "verifiedBuild": false,
+      "attachmentsSource": "ecosystem_fallback",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
         "rpm": 600,
@@ -3208,49 +2119,21 @@
         "legs": 0.85
       },
       "attachmentPool": "SMG",
-      "perfectBuilds": {
-        "MP": {
-          "equipped": {
-            "muzzle": "smg_muz_mono",
-            "barrel": "smg_bar_ext",
-            "stock": "smg_stk_none",
-            "laser": "smg_las_owc",
-            "ammunition": "smg_mag_ext"
-          },
-          "why": "Suppressed extended range with ultra-fast No Stock strafe and OWC Laser ADS snap."
-        },
-        "BR_250": {
-          "equipped": {
-            "muzzle": "smg_muz_mono",
-            "barrel": "smg_bar_ext",
-            "laser": "smg_las_mip",
-            "underbarrel": "smg_ub_merc",
-            "ammunition": "smg_mag_ext"
-          },
-          "why": "Tight hipfire cone + extended mag for aggressive close-quarters BR 250 HP pushes."
-        },
-        "BR_300": {
-          "equipped": {
-            "muzzle": "smg_muz_mono",
-            "barrel": "smg_bar_ext",
-            "laser": "smg_las_mip",
-            "underbarrel": "smg_ub_merc",
-            "ammunition": "smg_mag_ext"
-          },
-          "why": "Elite close-range hipfire control and expanded capacity to down 300 HP Kinetic targets in one mag."
-        }
-      }
+      "perfectBuilds": {}
     },
     {
       "id": "iso",
       "name": "ISO",
       "class": "SMG",
       "archetype": "SMG",
+      "ecosystem": "mw2_mw3",
       "modelArchetype": "vector",
       "fireMode": "full-auto",
       "mpTier": "A",
       "brTier": "A",
       "verified": false,
+      "verifiedBuild": false,
+      "attachmentsSource": "ecosystem_fallback",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
         "rpm": 880,
@@ -3289,49 +2172,21 @@
         "legs": 0.85
       },
       "attachmentPool": "SMG",
-      "perfectBuilds": {
-        "MP": {
-          "equipped": {
-            "muzzle": "smg_muz_mono",
-            "barrel": "smg_bar_ext",
-            "stock": "smg_stk_none",
-            "laser": "smg_las_owc",
-            "ammunition": "smg_mag_ext"
-          },
-          "why": "Suppressed extended range with ultra-fast No Stock strafe and OWC Laser ADS snap."
-        },
-        "BR_250": {
-          "equipped": {
-            "muzzle": "smg_muz_mono",
-            "barrel": "smg_bar_ext",
-            "laser": "smg_las_mip",
-            "underbarrel": "smg_ub_merc",
-            "ammunition": "smg_mag_ext"
-          },
-          "why": "Tight hipfire cone + extended mag for aggressive close-quarters BR 250 HP pushes."
-        },
-        "BR_300": {
-          "equipped": {
-            "muzzle": "smg_muz_mono",
-            "barrel": "smg_bar_ext",
-            "laser": "smg_las_mip",
-            "underbarrel": "smg_ub_merc",
-            "ammunition": "smg_mag_ext"
-          },
-          "why": "Elite close-range hipfire control and expanded capacity to down 300 HP Kinetic targets in one mag."
-        }
-      }
+      "perfectBuilds": {}
     },
     {
       "id": "tec9",
       "name": "TEC-9",
       "class": "SMG",
       "archetype": "SMG",
+      "ecosystem": "classic_codm",
       "modelArchetype": "qq9",
       "fireMode": "full-auto",
       "mpTier": "A",
       "brTier": "B",
       "verified": false,
+      "verifiedBuild": false,
+      "attachmentsSource": "ecosystem_fallback",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
         "rpm": 680,
@@ -3370,49 +2225,21 @@
         "legs": 0.85
       },
       "attachmentPool": "SMG",
-      "perfectBuilds": {
-        "MP": {
-          "equipped": {
-            "muzzle": "smg_muz_mono",
-            "barrel": "smg_bar_ext",
-            "stock": "smg_stk_none",
-            "laser": "smg_las_owc",
-            "ammunition": "smg_mag_ext"
-          },
-          "why": "Suppressed extended range with ultra-fast No Stock strafe and OWC Laser ADS snap."
-        },
-        "BR_250": {
-          "equipped": {
-            "muzzle": "smg_muz_mono",
-            "barrel": "smg_bar_ext",
-            "laser": "smg_las_mip",
-            "underbarrel": "smg_ub_merc",
-            "ammunition": "smg_mag_ext"
-          },
-          "why": "Tight hipfire cone + extended mag for aggressive close-quarters BR 250 HP pushes."
-        },
-        "BR_300": {
-          "equipped": {
-            "muzzle": "smg_muz_mono",
-            "barrel": "smg_bar_ext",
-            "laser": "smg_las_mip",
-            "underbarrel": "smg_ub_merc",
-            "ammunition": "smg_mag_ext"
-          },
-          "why": "Elite close-range hipfire control and expanded capacity to down 300 HP Kinetic targets in one mag."
-        }
-      }
+      "perfectBuilds": {}
     },
     {
       "id": "ksp45",
       "name": "KSP 45",
       "class": "SMG",
       "archetype": "SMG",
+      "ecosystem": "bocw",
       "modelArchetype": "qq9",
       "fireMode": "full-auto",
       "mpTier": "B",
       "brTier": "B",
       "verified": false,
+      "verifiedBuild": false,
+      "attachmentsSource": "ecosystem_fallback",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
         "rpm": 680,
@@ -3451,49 +2278,21 @@
         "legs": 0.85
       },
       "attachmentPool": "SMG",
-      "perfectBuilds": {
-        "MP": {
-          "equipped": {
-            "muzzle": "smg_muz_mono",
-            "barrel": "smg_bar_ext",
-            "stock": "smg_stk_none",
-            "laser": "smg_las_owc",
-            "ammunition": "smg_mag_ext"
-          },
-          "why": "Suppressed extended range with ultra-fast No Stock strafe and OWC Laser ADS snap."
-        },
-        "BR_250": {
-          "equipped": {
-            "muzzle": "smg_muz_mono",
-            "barrel": "smg_bar_ext",
-            "laser": "smg_las_mip",
-            "underbarrel": "smg_ub_merc",
-            "ammunition": "smg_mag_ext"
-          },
-          "why": "Tight hipfire cone + extended mag for aggressive close-quarters BR 250 HP pushes."
-        },
-        "BR_300": {
-          "equipped": {
-            "muzzle": "smg_muz_mono",
-            "barrel": "smg_bar_ext",
-            "laser": "smg_las_mip",
-            "underbarrel": "smg_ub_merc",
-            "ammunition": "smg_mag_ext"
-          },
-          "why": "Elite close-range hipfire control and expanded capacity to down 300 HP Kinetic targets in one mag."
-        }
-      }
+      "perfectBuilds": {}
     },
     {
       "id": "gks",
       "name": "GKS",
       "class": "SMG",
       "archetype": "SMG",
+      "ecosystem": "classic_codm",
       "modelArchetype": "qq9",
       "fireMode": "full-auto",
       "mpTier": "A",
       "brTier": "A",
       "verified": false,
+      "verifiedBuild": false,
+      "attachmentsSource": "ecosystem_fallback",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
         "rpm": 600,
@@ -3532,49 +2331,21 @@
         "legs": 0.85
       },
       "attachmentPool": "SMG",
-      "perfectBuilds": {
-        "MP": {
-          "equipped": {
-            "muzzle": "smg_muz_mono",
-            "barrel": "smg_bar_ext",
-            "stock": "smg_stk_none",
-            "laser": "smg_las_owc",
-            "ammunition": "smg_mag_ext"
-          },
-          "why": "Suppressed extended range with ultra-fast No Stock strafe and OWC Laser ADS snap."
-        },
-        "BR_250": {
-          "equipped": {
-            "muzzle": "smg_muz_mono",
-            "barrel": "smg_bar_ext",
-            "laser": "smg_las_mip",
-            "underbarrel": "smg_ub_merc",
-            "ammunition": "smg_mag_ext"
-          },
-          "why": "Tight hipfire cone + extended mag for aggressive close-quarters BR 250 HP pushes."
-        },
-        "BR_300": {
-          "equipped": {
-            "muzzle": "smg_muz_mono",
-            "barrel": "smg_bar_ext",
-            "laser": "smg_las_mip",
-            "underbarrel": "smg_ub_merc",
-            "ammunition": "smg_mag_ext"
-          },
-          "why": "Elite close-range hipfire control and expanded capacity to down 300 HP Kinetic targets in one mag."
-        }
-      }
+      "perfectBuilds": {}
     },
     {
       "id": "pdw57",
       "name": "PDW-57",
       "class": "SMG",
       "archetype": "SMG",
+      "ecosystem": "classic_codm",
       "modelArchetype": "p90",
       "fireMode": "full-auto",
       "mpTier": "B",
       "brTier": "B",
       "verified": false,
+      "verifiedBuild": false,
+      "attachmentsSource": "ecosystem_fallback",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
         "rpm": 750,
@@ -3613,49 +2384,21 @@
         "legs": 0.85
       },
       "attachmentPool": "SMG",
-      "perfectBuilds": {
-        "MP": {
-          "equipped": {
-            "muzzle": "smg_muz_mono",
-            "barrel": "smg_bar_ext",
-            "stock": "smg_stk_none",
-            "laser": "smg_las_owc",
-            "ammunition": "smg_mag_ext"
-          },
-          "why": "Suppressed extended range with ultra-fast No Stock strafe and OWC Laser ADS snap."
-        },
-        "BR_250": {
-          "equipped": {
-            "muzzle": "smg_muz_mono",
-            "barrel": "smg_bar_ext",
-            "laser": "smg_las_mip",
-            "underbarrel": "smg_ub_merc",
-            "ammunition": "smg_mag_ext"
-          },
-          "why": "Tight hipfire cone + extended mag for aggressive close-quarters BR 250 HP pushes."
-        },
-        "BR_300": {
-          "equipped": {
-            "muzzle": "smg_muz_mono",
-            "barrel": "smg_bar_ext",
-            "laser": "smg_las_mip",
-            "underbarrel": "smg_ub_merc",
-            "ammunition": "smg_mag_ext"
-          },
-          "why": "Elite close-range hipfire control and expanded capacity to down 300 HP Kinetic targets in one mag."
-        }
-      }
+      "perfectBuilds": {}
     },
     {
       "id": "cordite",
       "name": "Cordite",
       "class": "SMG",
       "archetype": "SMG",
+      "ecosystem": "classic_codm",
       "modelArchetype": "p90",
       "fireMode": "full-auto",
       "mpTier": "B",
       "brTier": "A",
       "verified": false,
+      "verifiedBuild": false,
+      "attachmentsSource": "ecosystem_fallback",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
         "rpm": 800,
@@ -3694,49 +2437,21 @@
         "legs": 0.85
       },
       "attachmentPool": "SMG",
-      "perfectBuilds": {
-        "MP": {
-          "equipped": {
-            "muzzle": "smg_muz_mono",
-            "barrel": "smg_bar_ext",
-            "stock": "smg_stk_none",
-            "laser": "smg_las_owc",
-            "ammunition": "smg_mag_ext"
-          },
-          "why": "Suppressed extended range with ultra-fast No Stock strafe and OWC Laser ADS snap."
-        },
-        "BR_250": {
-          "equipped": {
-            "muzzle": "smg_muz_mono",
-            "barrel": "smg_bar_ext",
-            "laser": "smg_las_mip",
-            "underbarrel": "smg_ub_merc",
-            "ammunition": "smg_mag_ext"
-          },
-          "why": "Tight hipfire cone + extended mag for aggressive close-quarters BR 250 HP pushes."
-        },
-        "BR_300": {
-          "equipped": {
-            "muzzle": "smg_muz_mono",
-            "barrel": "smg_bar_ext",
-            "laser": "smg_las_mip",
-            "underbarrel": "smg_ub_merc",
-            "ammunition": "smg_mag_ext"
-          },
-          "why": "Elite close-range hipfire control and expanded capacity to down 300 HP Kinetic targets in one mag."
-        }
-      }
+      "perfectBuilds": {}
     },
     {
       "id": "ppsh41",
       "name": "PPSh-41",
       "class": "SMG",
       "archetype": "SMG",
+      "ecosystem": "bocw",
       "modelArchetype": "ak",
       "fireMode": "full-auto",
       "mpTier": "B",
       "brTier": "A",
       "verified": false,
+      "verifiedBuild": false,
+      "attachmentsSource": "ecosystem_fallback",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
         "rpm": 880,
@@ -3775,49 +2490,21 @@
         "legs": 0.85
       },
       "attachmentPool": "SMG",
-      "perfectBuilds": {
-        "MP": {
-          "equipped": {
-            "muzzle": "smg_muz_mono",
-            "barrel": "smg_bar_ext",
-            "stock": "smg_stk_none",
-            "laser": "smg_las_owc",
-            "ammunition": "smg_mag_ext"
-          },
-          "why": "Suppressed extended range with ultra-fast No Stock strafe and OWC Laser ADS snap."
-        },
-        "BR_250": {
-          "equipped": {
-            "muzzle": "smg_muz_mono",
-            "barrel": "smg_bar_ext",
-            "laser": "smg_las_mip",
-            "underbarrel": "smg_ub_merc",
-            "ammunition": "smg_mag_ext"
-          },
-          "why": "Tight hipfire cone + extended mag for aggressive close-quarters BR 250 HP pushes."
-        },
-        "BR_300": {
-          "equipped": {
-            "muzzle": "smg_muz_mono",
-            "barrel": "smg_bar_ext",
-            "laser": "smg_las_mip",
-            "underbarrel": "smg_ub_merc",
-            "ammunition": "smg_mag_ext"
-          },
-          "why": "Elite close-range hipfire control and expanded capacity to down 300 HP Kinetic targets in one mag."
-        }
-      }
+      "perfectBuilds": {}
     },
     {
       "id": "ots9",
       "name": "OTs 9",
       "class": "SMG",
       "archetype": "SMG",
+      "ecosystem": "bocw",
       "modelArchetype": "vector",
       "fireMode": "full-auto",
       "mpTier": "A",
       "brTier": "B",
       "verified": false,
+      "verifiedBuild": false,
+      "attachmentsSource": "ecosystem_fallback",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
         "rpm": 857,
@@ -3856,49 +2543,21 @@
         "legs": 0.85
       },
       "attachmentPool": "SMG",
-      "perfectBuilds": {
-        "MP": {
-          "equipped": {
-            "muzzle": "smg_muz_mono",
-            "barrel": "smg_bar_ext",
-            "stock": "smg_stk_none",
-            "laser": "smg_las_owc",
-            "ammunition": "smg_mag_ext"
-          },
-          "why": "Suppressed extended range with ultra-fast No Stock strafe and OWC Laser ADS snap."
-        },
-        "BR_250": {
-          "equipped": {
-            "muzzle": "smg_muz_mono",
-            "barrel": "smg_bar_ext",
-            "laser": "smg_las_mip",
-            "underbarrel": "smg_ub_merc",
-            "ammunition": "smg_mag_ext"
-          },
-          "why": "Tight hipfire cone + extended mag for aggressive close-quarters BR 250 HP pushes."
-        },
-        "BR_300": {
-          "equipped": {
-            "muzzle": "smg_muz_mono",
-            "barrel": "smg_bar_ext",
-            "laser": "smg_las_mip",
-            "underbarrel": "smg_ub_merc",
-            "ammunition": "smg_mag_ext"
-          },
-          "why": "Elite close-range hipfire control and expanded capacity to down 300 HP Kinetic targets in one mag."
-        }
-      }
+      "perfectBuilds": {}
     },
     {
       "id": "lapa",
       "name": "LAPA",
       "class": "SMG",
       "archetype": "SMG",
+      "ecosystem": "bocw",
       "modelArchetype": "qq9",
       "fireMode": "full-auto",
       "mpTier": "B",
       "brTier": "B",
       "verified": false,
+      "verifiedBuild": false,
+      "attachmentsSource": "ecosystem_fallback",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
         "rpm": 700,
@@ -3937,49 +2596,21 @@
         "legs": 0.85
       },
       "attachmentPool": "SMG",
-      "perfectBuilds": {
-        "MP": {
-          "equipped": {
-            "muzzle": "smg_muz_mono",
-            "barrel": "smg_bar_ext",
-            "stock": "smg_stk_none",
-            "laser": "smg_las_owc",
-            "ammunition": "smg_mag_ext"
-          },
-          "why": "Suppressed extended range with ultra-fast No Stock strafe and OWC Laser ADS snap."
-        },
-        "BR_250": {
-          "equipped": {
-            "muzzle": "smg_muz_mono",
-            "barrel": "smg_bar_ext",
-            "laser": "smg_las_mip",
-            "underbarrel": "smg_ub_merc",
-            "ammunition": "smg_mag_ext"
-          },
-          "why": "Tight hipfire cone + extended mag for aggressive close-quarters BR 250 HP pushes."
-        },
-        "BR_300": {
-          "equipped": {
-            "muzzle": "smg_muz_mono",
-            "barrel": "smg_bar_ext",
-            "laser": "smg_las_mip",
-            "underbarrel": "smg_ub_merc",
-            "ammunition": "smg_mag_ext"
-          },
-          "why": "Elite close-range hipfire control and expanded capacity to down 300 HP Kinetic targets in one mag."
-        }
-      }
+      "perfectBuilds": {}
     },
     {
       "id": "mac10",
       "name": "MAC-10",
       "class": "SMG",
       "archetype": "SMG",
+      "ecosystem": "bocw",
       "modelArchetype": "vector",
       "fireMode": "full-auto",
       "mpTier": "A",
       "brTier": "S",
       "verified": false,
+      "verifiedBuild": false,
+      "attachmentsSource": "ecosystem_fallback",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
         "rpm": 1200,
@@ -4018,49 +2649,21 @@
         "legs": 0.85
       },
       "attachmentPool": "SMG",
-      "perfectBuilds": {
-        "MP": {
-          "equipped": {
-            "muzzle": "smg_muz_mono",
-            "barrel": "smg_bar_ext",
-            "stock": "smg_stk_none",
-            "laser": "smg_las_owc",
-            "ammunition": "smg_mag_ext"
-          },
-          "why": "Suppressed extended range with ultra-fast No Stock strafe and OWC Laser ADS snap."
-        },
-        "BR_250": {
-          "equipped": {
-            "muzzle": "smg_muz_mono",
-            "barrel": "smg_bar_ext",
-            "laser": "smg_las_mip",
-            "underbarrel": "smg_ub_merc",
-            "ammunition": "smg_mag_ext"
-          },
-          "why": "Tight hipfire cone + extended mag for aggressive close-quarters BR 250 HP pushes."
-        },
-        "BR_300": {
-          "equipped": {
-            "muzzle": "smg_muz_mono",
-            "barrel": "smg_bar_ext",
-            "laser": "smg_las_mip",
-            "underbarrel": "smg_ub_merc",
-            "ammunition": "smg_mag_ext"
-          },
-          "why": "Elite close-range hipfire control and expanded capacity to down 300 HP Kinetic targets in one mag."
-        }
-      }
+      "perfectBuilds": {}
     },
     {
       "id": "msmc",
       "name": "MSMC",
       "class": "SMG",
       "archetype": "SMG",
+      "ecosystem": "classic_codm",
       "modelArchetype": "vector",
       "fireMode": "full-auto",
       "mpTier": "C",
       "brTier": "C",
       "verified": false,
+      "verifiedBuild": false,
+      "attachmentsSource": "ecosystem_fallback",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
         "rpm": 920,
@@ -4099,49 +2702,21 @@
         "legs": 0.85
       },
       "attachmentPool": "SMG",
-      "perfectBuilds": {
-        "MP": {
-          "equipped": {
-            "muzzle": "smg_muz_mono",
-            "barrel": "smg_bar_ext",
-            "stock": "smg_stk_none",
-            "laser": "smg_las_owc",
-            "ammunition": "smg_mag_ext"
-          },
-          "why": "Suppressed extended range with ultra-fast No Stock strafe and OWC Laser ADS snap."
-        },
-        "BR_250": {
-          "equipped": {
-            "muzzle": "smg_muz_mono",
-            "barrel": "smg_bar_ext",
-            "laser": "smg_las_mip",
-            "underbarrel": "smg_ub_merc",
-            "ammunition": "smg_mag_ext"
-          },
-          "why": "Tight hipfire cone + extended mag for aggressive close-quarters BR 250 HP pushes."
-        },
-        "BR_300": {
-          "equipped": {
-            "muzzle": "smg_muz_mono",
-            "barrel": "smg_bar_ext",
-            "laser": "smg_las_mip",
-            "underbarrel": "smg_ub_merc",
-            "ammunition": "smg_mag_ext"
-          },
-          "why": "Elite close-range hipfire control and expanded capacity to down 300 HP Kinetic targets in one mag."
-        }
-      }
+      "perfectBuilds": {}
     },
     {
       "id": "hg40",
       "name": "HG 40",
       "class": "SMG",
       "archetype": "SMG",
+      "ecosystem": "classic_codm",
       "modelArchetype": "qq9",
       "fireMode": "full-auto",
       "mpTier": "C",
       "brTier": "B",
       "verified": false,
+      "verifiedBuild": false,
+      "attachmentsSource": "ecosystem_fallback",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
         "rpm": 670,
@@ -4180,49 +2755,21 @@
         "legs": 0.85
       },
       "attachmentPool": "SMG",
-      "perfectBuilds": {
-        "MP": {
-          "equipped": {
-            "muzzle": "smg_muz_mono",
-            "barrel": "smg_bar_ext",
-            "stock": "smg_stk_none",
-            "laser": "smg_las_owc",
-            "ammunition": "smg_mag_ext"
-          },
-          "why": "Suppressed extended range with ultra-fast No Stock strafe and OWC Laser ADS snap."
-        },
-        "BR_250": {
-          "equipped": {
-            "muzzle": "smg_muz_mono",
-            "barrel": "smg_bar_ext",
-            "laser": "smg_las_mip",
-            "underbarrel": "smg_ub_merc",
-            "ammunition": "smg_mag_ext"
-          },
-          "why": "Tight hipfire cone + extended mag for aggressive close-quarters BR 250 HP pushes."
-        },
-        "BR_300": {
-          "equipped": {
-            "muzzle": "smg_muz_mono",
-            "barrel": "smg_bar_ext",
-            "laser": "smg_las_mip",
-            "underbarrel": "smg_ub_merc",
-            "ammunition": "smg_mag_ext"
-          },
-          "why": "Elite close-range hipfire control and expanded capacity to down 300 HP Kinetic targets in one mag."
-        }
-      }
+      "perfectBuilds": {}
     },
     {
       "id": "lw3tundra",
       "name": "LW3-Tundra",
       "class": "Sniper",
       "archetype": "SNIPER",
+      "ecosystem": "bocw",
       "modelArchetype": "dlq33",
       "fireMode": "bolt-action",
       "mpTier": "S",
       "brTier": "S",
       "verified": false,
+      "verifiedBuild": false,
+      "attachmentsSource": "ecosystem_fallback",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
         "rpm": 52,
@@ -4253,49 +2800,21 @@
         "legs": 0.9
       },
       "attachmentPool": "SNIPER",
-      "perfectBuilds": {
-        "MP": {
-          "equipped": {
-            "muzzle": "snp_muz_light",
-            "barrel": "snp_bar_light",
-            "stock": "snp_stk_combat",
-            "laser": "snp_las_owc",
-            "rear_grip": "snp_grp_stip"
-          },
-          "why": "Maximum quickscope ADS speed with silenced light barrel and Combat Stock."
-        },
-        "BR_250": {
-          "equipped": {
-            "muzzle": "snp_muz_tac",
-            "barrel": "snp_bar_heavy",
-            "stock": "snp_stk_steady",
-            "perk": "snp_prk_fmj",
-            "ammunition": "snp_mag_ext"
-          },
-          "why": "Peak bullet velocity and minimal hit flinch for long-range BR headshots."
-        },
-        "BR_300": {
-          "equipped": {
-            "muzzle": "snp_muz_tac",
-            "barrel": "snp_bar_heavy",
-            "stock": "snp_stk_steady",
-            "perk": "snp_prk_fmj",
-            "ammunition": "snp_mag_ext"
-          },
-          "why": "Highest velocity and rock-steady flinch resistance for 100m+ Kinetic Overcharger headshots."
-        }
-      }
+      "perfectBuilds": {}
     },
     {
       "id": "dlq33",
       "name": "DL Q33",
       "class": "Sniper",
       "archetype": "SNIPER",
+      "ecosystem": "classic_codm",
       "modelArchetype": "dlq33",
       "fireMode": "bolt-action",
       "mpTier": "S",
       "brTier": "S",
       "verified": false,
+      "verifiedBuild": false,
+      "attachmentsSource": "ecosystem_fallback",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
         "rpm": 48,
@@ -4326,49 +2845,21 @@
         "legs": 0.9
       },
       "attachmentPool": "SNIPER",
-      "perfectBuilds": {
-        "MP": {
-          "equipped": {
-            "muzzle": "snp_muz_light",
-            "barrel": "snp_bar_light",
-            "stock": "snp_stk_combat",
-            "laser": "snp_las_owc",
-            "rear_grip": "snp_grp_stip"
-          },
-          "why": "Maximum quickscope ADS speed with silenced light barrel and Combat Stock."
-        },
-        "BR_250": {
-          "equipped": {
-            "muzzle": "snp_muz_tac",
-            "barrel": "snp_bar_heavy",
-            "stock": "snp_stk_steady",
-            "perk": "snp_prk_fmj",
-            "ammunition": "snp_mag_ext"
-          },
-          "why": "Peak bullet velocity and minimal hit flinch for long-range BR headshots."
-        },
-        "BR_300": {
-          "equipped": {
-            "muzzle": "snp_muz_tac",
-            "barrel": "snp_bar_heavy",
-            "stock": "snp_stk_steady",
-            "perk": "snp_prk_fmj",
-            "ammunition": "snp_mag_ext"
-          },
-          "why": "Highest velocity and rock-steady flinch resistance for 100m+ Kinetic Overcharger headshots."
-        }
-      }
+      "perfectBuilds": {}
     },
     {
       "id": "locus",
       "name": "Locus",
       "class": "Sniper",
       "archetype": "SNIPER",
+      "ecosystem": "classic_codm",
       "modelArchetype": "dlq33",
       "fireMode": "bolt-action",
       "mpTier": "S",
       "brTier": "A",
       "verified": false,
+      "verifiedBuild": false,
+      "attachmentsSource": "ecosystem_fallback",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
         "rpm": 54,
@@ -4399,49 +2890,21 @@
         "legs": 0.9
       },
       "attachmentPool": "SNIPER",
-      "perfectBuilds": {
-        "MP": {
-          "equipped": {
-            "muzzle": "snp_muz_light",
-            "barrel": "snp_bar_light",
-            "stock": "snp_stk_combat",
-            "laser": "snp_las_owc",
-            "rear_grip": "snp_grp_stip"
-          },
-          "why": "Maximum quickscope ADS speed with silenced light barrel and Combat Stock."
-        },
-        "BR_250": {
-          "equipped": {
-            "muzzle": "snp_muz_tac",
-            "barrel": "snp_bar_heavy",
-            "stock": "snp_stk_steady",
-            "perk": "snp_prk_fmj",
-            "ammunition": "snp_mag_ext"
-          },
-          "why": "Peak bullet velocity and minimal hit flinch for long-range BR headshots."
-        },
-        "BR_300": {
-          "equipped": {
-            "muzzle": "snp_muz_tac",
-            "barrel": "snp_bar_heavy",
-            "stock": "snp_stk_steady",
-            "perk": "snp_prk_fmj",
-            "ammunition": "snp_mag_ext"
-          },
-          "why": "Highest velocity and rock-steady flinch resistance for 100m+ Kinetic Overcharger headshots."
-        }
-      }
+      "perfectBuilds": {}
     },
     {
       "id": "hdr",
       "name": "HDR",
       "class": "Sniper",
       "archetype": "SNIPER",
+      "ecosystem": "mw19",
       "modelArchetype": "dlq33",
       "fireMode": "bolt-action",
       "mpTier": "A",
       "brTier": "S",
       "verified": false,
+      "verifiedBuild": false,
+      "attachmentsSource": "ecosystem_fallback",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
         "rpm": 42,
@@ -4472,49 +2935,21 @@
         "legs": 0.9
       },
       "attachmentPool": "SNIPER",
-      "perfectBuilds": {
-        "MP": {
-          "equipped": {
-            "muzzle": "snp_muz_light",
-            "barrel": "snp_bar_light",
-            "stock": "snp_stk_combat",
-            "laser": "snp_las_owc",
-            "rear_grip": "snp_grp_stip"
-          },
-          "why": "Maximum quickscope ADS speed with silenced light barrel and Combat Stock."
-        },
-        "BR_250": {
-          "equipped": {
-            "muzzle": "snp_muz_tac",
-            "barrel": "snp_bar_heavy",
-            "stock": "snp_stk_steady",
-            "perk": "snp_prk_fmj",
-            "ammunition": "snp_mag_ext"
-          },
-          "why": "Peak bullet velocity and minimal hit flinch for long-range BR headshots."
-        },
-        "BR_300": {
-          "equipped": {
-            "muzzle": "snp_muz_tac",
-            "barrel": "snp_bar_heavy",
-            "stock": "snp_stk_steady",
-            "perk": "snp_prk_fmj",
-            "ammunition": "snp_mag_ext"
-          },
-          "why": "Highest velocity and rock-steady flinch resistance for 100m+ Kinetic Overcharger headshots."
-        }
-      }
+      "perfectBuilds": {}
     },
     {
       "id": "zrg20mm",
       "name": "ZRG 20mm",
       "class": "Sniper",
       "archetype": "SNIPER",
+      "ecosystem": "bocw",
       "modelArchetype": "dlq33",
       "fireMode": "bolt-action",
       "mpTier": "A",
       "brTier": "S",
       "verified": false,
+      "verifiedBuild": false,
+      "attachmentsSource": "ecosystem_fallback",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
         "rpm": 45,
@@ -4545,49 +2980,21 @@
         "legs": 0.9
       },
       "attachmentPool": "SNIPER",
-      "perfectBuilds": {
-        "MP": {
-          "equipped": {
-            "muzzle": "snp_muz_light",
-            "barrel": "snp_bar_light",
-            "stock": "snp_stk_combat",
-            "laser": "snp_las_owc",
-            "rear_grip": "snp_grp_stip"
-          },
-          "why": "Maximum quickscope ADS speed with silenced light barrel and Combat Stock."
-        },
-        "BR_250": {
-          "equipped": {
-            "muzzle": "snp_muz_tac",
-            "barrel": "snp_bar_heavy",
-            "stock": "snp_stk_steady",
-            "perk": "snp_prk_fmj",
-            "ammunition": "snp_mag_ext"
-          },
-          "why": "Peak bullet velocity and minimal hit flinch for long-range BR headshots."
-        },
-        "BR_300": {
-          "equipped": {
-            "muzzle": "snp_muz_tac",
-            "barrel": "snp_bar_heavy",
-            "stock": "snp_stk_steady",
-            "perk": "snp_prk_fmj",
-            "ammunition": "snp_mag_ext"
-          },
-          "why": "Highest velocity and rock-steady flinch resistance for 100m+ Kinetic Overcharger headshots."
-        }
-      }
+      "perfectBuilds": {}
     },
     {
       "id": "koshka",
       "name": "Koshka",
       "class": "Sniper",
       "archetype": "SNIPER",
+      "ecosystem": "classic_codm",
       "modelArchetype": "dlq33",
       "fireMode": "bolt-action",
       "mpTier": "A",
       "brTier": "A",
       "verified": false,
+      "verifiedBuild": false,
+      "attachmentsSource": "ecosystem_fallback",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
         "rpm": 49,
@@ -4618,49 +3025,21 @@
         "legs": 0.9
       },
       "attachmentPool": "SNIPER",
-      "perfectBuilds": {
-        "MP": {
-          "equipped": {
-            "muzzle": "snp_muz_light",
-            "barrel": "snp_bar_light",
-            "stock": "snp_stk_combat",
-            "laser": "snp_las_owc",
-            "rear_grip": "snp_grp_stip"
-          },
-          "why": "Maximum quickscope ADS speed with silenced light barrel and Combat Stock."
-        },
-        "BR_250": {
-          "equipped": {
-            "muzzle": "snp_muz_tac",
-            "barrel": "snp_bar_heavy",
-            "stock": "snp_stk_steady",
-            "perk": "snp_prk_fmj",
-            "ammunition": "snp_mag_ext"
-          },
-          "why": "Peak bullet velocity and minimal hit flinch for long-range BR headshots."
-        },
-        "BR_300": {
-          "equipped": {
-            "muzzle": "snp_muz_tac",
-            "barrel": "snp_bar_heavy",
-            "stock": "snp_stk_steady",
-            "perk": "snp_prk_fmj",
-            "ammunition": "snp_mag_ext"
-          },
-          "why": "Highest velocity and rock-steady flinch resistance for 100m+ Kinetic Overcharger headshots."
-        }
-      }
+      "perfectBuilds": {}
     },
     {
       "id": "svd",
       "name": "SVD",
       "class": "Sniper",
       "archetype": "SNIPER",
+      "ecosystem": "classic_codm",
       "modelArchetype": "marksman",
       "fireMode": "full-auto",
       "mpTier": "A",
       "brTier": "A",
       "verified": false,
+      "verifiedBuild": false,
+      "attachmentsSource": "ecosystem_fallback",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
         "rpm": 180,
@@ -4699,49 +3078,21 @@
         "legs": 0.9
       },
       "attachmentPool": "SNIPER",
-      "perfectBuilds": {
-        "MP": {
-          "equipped": {
-            "muzzle": "snp_muz_light",
-            "barrel": "snp_bar_light",
-            "stock": "snp_stk_combat",
-            "laser": "snp_las_owc",
-            "rear_grip": "snp_grp_stip"
-          },
-          "why": "Maximum quickscope ADS speed with silenced light barrel and Combat Stock."
-        },
-        "BR_250": {
-          "equipped": {
-            "muzzle": "snp_muz_tac",
-            "barrel": "snp_bar_heavy",
-            "stock": "snp_stk_steady",
-            "perk": "snp_prk_fmj",
-            "ammunition": "snp_mag_ext"
-          },
-          "why": "Peak bullet velocity and minimal hit flinch for long-range BR headshots."
-        },
-        "BR_300": {
-          "equipped": {
-            "muzzle": "snp_muz_tac",
-            "barrel": "snp_bar_heavy",
-            "stock": "snp_stk_steady",
-            "perk": "snp_prk_fmj",
-            "ammunition": "snp_mag_ext"
-          },
-          "why": "Highest velocity and rock-steady flinch resistance for 100m+ Kinetic Overcharger headshots."
-        }
-      }
+      "perfectBuilds": {}
     },
     {
       "id": "arctic50",
       "name": "Arctic .50",
       "class": "Sniper",
       "archetype": "SNIPER",
+      "ecosystem": "classic_codm",
       "modelArchetype": "dlq33",
       "fireMode": "full-auto",
       "mpTier": "B",
       "brTier": "A",
       "verified": false,
+      "verifiedBuild": false,
+      "attachmentsSource": "ecosystem_fallback",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
         "rpm": 130,
@@ -4772,49 +3123,21 @@
         "legs": 0.9
       },
       "attachmentPool": "SNIPER",
-      "perfectBuilds": {
-        "MP": {
-          "equipped": {
-            "muzzle": "snp_muz_light",
-            "barrel": "snp_bar_light",
-            "stock": "snp_stk_combat",
-            "laser": "snp_las_owc",
-            "rear_grip": "snp_grp_stip"
-          },
-          "why": "Maximum quickscope ADS speed with silenced light barrel and Combat Stock."
-        },
-        "BR_250": {
-          "equipped": {
-            "muzzle": "snp_muz_tac",
-            "barrel": "snp_bar_heavy",
-            "stock": "snp_stk_steady",
-            "perk": "snp_prk_fmj",
-            "ammunition": "snp_mag_ext"
-          },
-          "why": "Peak bullet velocity and minimal hit flinch for long-range BR headshots."
-        },
-        "BR_300": {
-          "equipped": {
-            "muzzle": "snp_muz_tac",
-            "barrel": "snp_bar_heavy",
-            "stock": "snp_stk_steady",
-            "perk": "snp_prk_fmj",
-            "ammunition": "snp_mag_ext"
-          },
-          "why": "Highest velocity and rock-steady flinch resistance for 100m+ Kinetic Overcharger headshots."
-        }
-      }
+      "perfectBuilds": {}
     },
     {
       "id": "rytec",
       "name": "Rytec AMR",
       "class": "Sniper",
       "archetype": "SNIPER",
+      "ecosystem": "mw19",
       "modelArchetype": "dlq33",
       "fireMode": "full-auto",
       "mpTier": "B",
       "brTier": "S",
       "verified": false,
+      "verifiedBuild": false,
+      "attachmentsSource": "ecosystem_fallback",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
         "rpm": 115,
@@ -4845,49 +3168,21 @@
         "legs": 0.9
       },
       "attachmentPool": "SNIPER",
-      "perfectBuilds": {
-        "MP": {
-          "equipped": {
-            "muzzle": "snp_muz_light",
-            "barrel": "snp_bar_light",
-            "stock": "snp_stk_combat",
-            "laser": "snp_las_owc",
-            "rear_grip": "snp_grp_stip"
-          },
-          "why": "Maximum quickscope ADS speed with silenced light barrel and Combat Stock."
-        },
-        "BR_250": {
-          "equipped": {
-            "muzzle": "snp_muz_tac",
-            "barrel": "snp_bar_heavy",
-            "stock": "snp_stk_steady",
-            "perk": "snp_prk_fmj",
-            "ammunition": "snp_mag_ext"
-          },
-          "why": "Peak bullet velocity and minimal hit flinch for long-range BR headshots."
-        },
-        "BR_300": {
-          "equipped": {
-            "muzzle": "snp_muz_tac",
-            "barrel": "snp_bar_heavy",
-            "stock": "snp_stk_steady",
-            "perk": "snp_prk_fmj",
-            "ammunition": "snp_mag_ext"
-          },
-          "why": "Highest velocity and rock-steady flinch resistance for 100m+ Kinetic Overcharger headshots."
-        }
-      }
+      "perfectBuilds": {}
     },
     {
       "id": "outlaw",
       "name": "Outlaw",
       "class": "Sniper",
       "archetype": "SNIPER",
+      "ecosystem": "classic_codm",
       "modelArchetype": "dlq33",
       "fireMode": "bolt-action",
       "mpTier": "A",
       "brTier": "C",
       "verified": false,
+      "verifiedBuild": false,
+      "attachmentsSource": "ecosystem_fallback",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
         "rpm": 62,
@@ -4918,49 +3213,21 @@
         "legs": 0.9
       },
       "attachmentPool": "SNIPER",
-      "perfectBuilds": {
-        "MP": {
-          "equipped": {
-            "muzzle": "snp_muz_light",
-            "barrel": "snp_bar_light",
-            "stock": "snp_stk_combat",
-            "laser": "snp_las_owc",
-            "rear_grip": "snp_grp_stip"
-          },
-          "why": "Maximum quickscope ADS speed with silenced light barrel and Combat Stock."
-        },
-        "BR_250": {
-          "equipped": {
-            "muzzle": "snp_muz_tac",
-            "barrel": "snp_bar_heavy",
-            "stock": "snp_stk_steady",
-            "perk": "snp_prk_fmj",
-            "ammunition": "snp_mag_ext"
-          },
-          "why": "Peak bullet velocity and minimal hit flinch for long-range BR headshots."
-        },
-        "BR_300": {
-          "equipped": {
-            "muzzle": "snp_muz_tac",
-            "barrel": "snp_bar_heavy",
-            "stock": "snp_stk_steady",
-            "perk": "snp_prk_fmj",
-            "ammunition": "snp_mag_ext"
-          },
-          "why": "Highest velocity and rock-steady flinch resistance for 100m+ Kinetic Overcharger headshots."
-        }
-      }
+      "perfectBuilds": {}
     },
     {
       "id": "xpr50",
       "name": "XPR-50",
       "class": "Sniper",
       "archetype": "SNIPER",
+      "ecosystem": "classic_codm",
       "modelArchetype": "marksman",
       "fireMode": "full-auto",
       "mpTier": "A",
       "brTier": "S",
       "verified": false,
+      "verifiedBuild": false,
+      "attachmentsSource": "ecosystem_fallback",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
         "rpm": 230,
@@ -4991,49 +3258,21 @@
         "legs": 0.9
       },
       "attachmentPool": "SNIPER",
-      "perfectBuilds": {
-        "MP": {
-          "equipped": {
-            "muzzle": "snp_muz_light",
-            "barrel": "snp_bar_light",
-            "stock": "snp_stk_combat",
-            "laser": "snp_las_owc",
-            "rear_grip": "snp_grp_stip"
-          },
-          "why": "Maximum quickscope ADS speed with silenced light barrel and Combat Stock."
-        },
-        "BR_250": {
-          "equipped": {
-            "muzzle": "snp_muz_tac",
-            "barrel": "snp_bar_heavy",
-            "stock": "snp_stk_steady",
-            "perk": "snp_prk_fmj",
-            "ammunition": "snp_mag_ext"
-          },
-          "why": "Peak bullet velocity and minimal hit flinch for long-range BR headshots."
-        },
-        "BR_300": {
-          "equipped": {
-            "muzzle": "snp_muz_tac",
-            "barrel": "snp_bar_heavy",
-            "stock": "snp_stk_steady",
-            "perk": "snp_prk_fmj",
-            "ammunition": "snp_mag_ext"
-          },
-          "why": "Highest velocity and rock-steady flinch resistance for 100m+ Kinetic Overcharger headshots."
-        }
-      }
+      "perfectBuilds": {}
     },
     {
       "id": "m21ebr",
       "name": "M21 EBR",
       "class": "Sniper",
       "archetype": "SNIPER",
+      "ecosystem": "classic_codm",
       "modelArchetype": "marksman",
       "fireMode": "full-auto",
       "mpTier": "C",
       "brTier": "S",
       "verified": false,
+      "verifiedBuild": false,
+      "attachmentsSource": "ecosystem_fallback",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
         "rpm": 240,
@@ -5064,49 +3303,21 @@
         "legs": 0.9
       },
       "attachmentPool": "SNIPER",
-      "perfectBuilds": {
-        "MP": {
-          "equipped": {
-            "muzzle": "snp_muz_light",
-            "barrel": "snp_bar_light",
-            "stock": "snp_stk_combat",
-            "laser": "snp_las_owc",
-            "rear_grip": "snp_grp_stip"
-          },
-          "why": "Maximum quickscope ADS speed with silenced light barrel and Combat Stock."
-        },
-        "BR_250": {
-          "equipped": {
-            "muzzle": "snp_muz_tac",
-            "barrel": "snp_bar_heavy",
-            "stock": "snp_stk_steady",
-            "perk": "snp_prk_fmj",
-            "ammunition": "snp_mag_ext"
-          },
-          "why": "Peak bullet velocity and minimal hit flinch for long-range BR headshots."
-        },
-        "BR_300": {
-          "equipped": {
-            "muzzle": "snp_muz_tac",
-            "barrel": "snp_bar_heavy",
-            "stock": "snp_stk_steady",
-            "perk": "snp_prk_fmj",
-            "ammunition": "snp_mag_ext"
-          },
-          "why": "Highest velocity and rock-steady flinch resistance for 100m+ Kinetic Overcharger headshots."
-        }
-      }
+      "perfectBuilds": {}
     },
     {
       "id": "na45",
       "name": "NA-45",
       "class": "Sniper",
       "archetype": "SNIPER",
+      "ecosystem": "classic_codm",
       "modelArchetype": "dlq33",
       "fireMode": "full-auto",
       "mpTier": "C",
       "brTier": "C",
       "verified": false,
+      "verifiedBuild": false,
+      "attachmentsSource": "ecosystem_fallback",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
         "rpm": 150,
@@ -5137,49 +3348,21 @@
         "legs": 0.9
       },
       "attachmentPool": "SNIPER",
-      "perfectBuilds": {
-        "MP": {
-          "equipped": {
-            "muzzle": "snp_muz_light",
-            "barrel": "snp_bar_light",
-            "stock": "snp_stk_combat",
-            "laser": "snp_las_owc",
-            "rear_grip": "snp_grp_stip"
-          },
-          "why": "Maximum quickscope ADS speed with silenced light barrel and Combat Stock."
-        },
-        "BR_250": {
-          "equipped": {
-            "muzzle": "snp_muz_tac",
-            "barrel": "snp_bar_heavy",
-            "stock": "snp_stk_steady",
-            "perk": "snp_prk_fmj",
-            "ammunition": "snp_mag_ext"
-          },
-          "why": "Peak bullet velocity and minimal hit flinch for long-range BR headshots."
-        },
-        "BR_300": {
-          "equipped": {
-            "muzzle": "snp_muz_tac",
-            "barrel": "snp_bar_heavy",
-            "stock": "snp_stk_steady",
-            "perk": "snp_prk_fmj",
-            "ammunition": "snp_mag_ext"
-          },
-          "why": "Highest velocity and rock-steady flinch resistance for 100m+ Kinetic Overcharger headshots."
-        }
-      }
+      "perfectBuilds": {}
     },
     {
       "id": "mg42",
       "name": "MG42",
       "class": "LMG",
       "archetype": "LMG",
+      "ecosystem": "vanguard",
       "modelArchetype": "lmg",
       "fireMode": "full-auto",
       "mpTier": "S",
       "brTier": "S",
       "verified": false,
+      "verifiedBuild": false,
+      "attachmentsSource": "ecosystem_fallback",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
         "rpm": 1150,
@@ -5218,49 +3401,21 @@
         "legs": 0.9
       },
       "attachmentPool": "LMG",
-      "perfectBuilds": {
-        "MP": {
-          "equipped": {
-            "muzzle": "lmg_muz_mono",
-            "barrel": "lmg_bar_light",
-            "stock": "lmg_stk_none",
-            "laser": "lmg_las_owc",
-            "rear_grip": "lmg_grp_gran"
-          },
-          "why": "AR-like mobility with suppressed range and tight BSA for holding MP power positions."
-        },
-        "BR_250": {
-          "equipped": {
-            "muzzle": "lmg_muz_mono",
-            "barrel": "lmg_bar_heavy",
-            "stock": "lmg_stk_steady",
-            "underbarrel": "lmg_ub_ranger",
-            "rear_grip": "lmg_grp_gran"
-          },
-          "why": "Zero-recoil suppression beam with high bullet velocity for squad wipes in BR."
-        },
-        "BR_300": {
-          "equipped": {
-            "muzzle": "lmg_muz_mono",
-            "barrel": "lmg_bar_heavy",
-            "stock": "lmg_stk_steady",
-            "underbarrel": "lmg_ub_ranger",
-            "rear_grip": "lmg_grp_gran"
-          },
-          "why": "Maximum range, stability, and sustained fire output for 300 HP Kinetic BR engagements."
-        }
-      }
+      "perfectBuilds": {}
     },
     {
       "id": "holger26",
       "name": "Holger 26",
       "class": "LMG",
       "archetype": "LMG",
+      "ecosystem": "classic_codm",
       "modelArchetype": "lmg",
       "fireMode": "full-auto",
       "mpTier": "A",
       "brTier": "A",
       "verified": false,
+      "verifiedBuild": false,
+      "attachmentsSource": "ecosystem_fallback",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
         "rpm": 705,
@@ -5299,49 +3454,21 @@
         "legs": 0.9
       },
       "attachmentPool": "LMG",
-      "perfectBuilds": {
-        "MP": {
-          "equipped": {
-            "muzzle": "lmg_muz_mono",
-            "barrel": "lmg_bar_light",
-            "stock": "lmg_stk_none",
-            "laser": "lmg_las_owc",
-            "rear_grip": "lmg_grp_gran"
-          },
-          "why": "AR-like mobility with suppressed range and tight BSA for holding MP power positions."
-        },
-        "BR_250": {
-          "equipped": {
-            "muzzle": "lmg_muz_mono",
-            "barrel": "lmg_bar_heavy",
-            "stock": "lmg_stk_steady",
-            "underbarrel": "lmg_ub_ranger",
-            "rear_grip": "lmg_grp_gran"
-          },
-          "why": "Zero-recoil suppression beam with high bullet velocity for squad wipes in BR."
-        },
-        "BR_300": {
-          "equipped": {
-            "muzzle": "lmg_muz_mono",
-            "barrel": "lmg_bar_heavy",
-            "stock": "lmg_stk_steady",
-            "underbarrel": "lmg_ub_ranger",
-            "rear_grip": "lmg_grp_gran"
-          },
-          "why": "Maximum range, stability, and sustained fire output for 300 HP Kinetic BR engagements."
-        }
-      }
+      "perfectBuilds": {}
     },
     {
       "id": "bruenmk9",
       "name": "Bruen MK9",
       "class": "LMG",
       "archetype": "LMG",
+      "ecosystem": "mw2_mw3",
       "modelArchetype": "lmg",
       "fireMode": "full-auto",
       "mpTier": "S",
       "brTier": "S",
       "verified": false,
+      "verifiedBuild": false,
+      "attachmentsSource": "ecosystem_fallback",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
         "rpm": 750,
@@ -5380,49 +3507,21 @@
         "legs": 0.9
       },
       "attachmentPool": "LMG",
-      "perfectBuilds": {
-        "MP": {
-          "equipped": {
-            "muzzle": "lmg_muz_mono",
-            "barrel": "lmg_bar_light",
-            "stock": "lmg_stk_none",
-            "laser": "lmg_las_owc",
-            "rear_grip": "lmg_grp_gran"
-          },
-          "why": "AR-like mobility with suppressed range and tight BSA for holding MP power positions."
-        },
-        "BR_250": {
-          "equipped": {
-            "muzzle": "lmg_muz_mono",
-            "barrel": "lmg_bar_heavy",
-            "stock": "lmg_stk_steady",
-            "underbarrel": "lmg_ub_ranger",
-            "rear_grip": "lmg_grp_gran"
-          },
-          "why": "Zero-recoil suppression beam with high bullet velocity for squad wipes in BR."
-        },
-        "BR_300": {
-          "equipped": {
-            "muzzle": "lmg_muz_mono",
-            "barrel": "lmg_bar_heavy",
-            "stock": "lmg_stk_steady",
-            "underbarrel": "lmg_ub_ranger",
-            "rear_grip": "lmg_grp_gran"
-          },
-          "why": "Maximum range, stability, and sustained fire output for 300 HP Kinetic BR engagements."
-        }
-      }
+      "perfectBuilds": {}
     },
     {
       "id": "raalmg",
       "name": "RAAL MG",
       "class": "LMG",
       "archetype": "LMG",
+      "ecosystem": "mw2_mw3",
       "modelArchetype": "lmg",
       "fireMode": "full-auto",
       "mpTier": "A",
       "brTier": "S",
       "verified": false,
+      "verifiedBuild": false,
+      "attachmentsSource": "ecosystem_fallback",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
         "rpm": 520,
@@ -5461,49 +3560,21 @@
         "legs": 0.9
       },
       "attachmentPool": "LMG",
-      "perfectBuilds": {
-        "MP": {
-          "equipped": {
-            "muzzle": "lmg_muz_mono",
-            "barrel": "lmg_bar_light",
-            "stock": "lmg_stk_none",
-            "laser": "lmg_las_owc",
-            "rear_grip": "lmg_grp_gran"
-          },
-          "why": "AR-like mobility with suppressed range and tight BSA for holding MP power positions."
-        },
-        "BR_250": {
-          "equipped": {
-            "muzzle": "lmg_muz_mono",
-            "barrel": "lmg_bar_heavy",
-            "stock": "lmg_stk_steady",
-            "underbarrel": "lmg_ub_ranger",
-            "rear_grip": "lmg_grp_gran"
-          },
-          "why": "Zero-recoil suppression beam with high bullet velocity for squad wipes in BR."
-        },
-        "BR_300": {
-          "equipped": {
-            "muzzle": "lmg_muz_mono",
-            "barrel": "lmg_bar_heavy",
-            "stock": "lmg_stk_steady",
-            "underbarrel": "lmg_ub_ranger",
-            "rear_grip": "lmg_grp_gran"
-          },
-          "why": "Maximum range, stability, and sustained fire output for 300 HP Kinetic BR engagements."
-        }
-      }
+      "perfectBuilds": {}
     },
     {
       "id": "dp27",
       "name": "DP27",
       "class": "LMG",
       "archetype": "LMG",
+      "ecosystem": "classic_codm",
       "modelArchetype": "lmg",
       "fireMode": "full-auto",
       "mpTier": "A",
       "brTier": "A",
       "verified": false,
+      "verifiedBuild": false,
+      "attachmentsSource": "ecosystem_fallback",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
         "rpm": 610,
@@ -5542,49 +3613,21 @@
         "legs": 0.9
       },
       "attachmentPool": "LMG",
-      "perfectBuilds": {
-        "MP": {
-          "equipped": {
-            "muzzle": "lmg_muz_mono",
-            "barrel": "lmg_bar_light",
-            "stock": "lmg_stk_none",
-            "laser": "lmg_las_owc",
-            "rear_grip": "lmg_grp_gran"
-          },
-          "why": "AR-like mobility with suppressed range and tight BSA for holding MP power positions."
-        },
-        "BR_250": {
-          "equipped": {
-            "muzzle": "lmg_muz_mono",
-            "barrel": "lmg_bar_heavy",
-            "stock": "lmg_stk_steady",
-            "underbarrel": "lmg_ub_ranger",
-            "rear_grip": "lmg_grp_gran"
-          },
-          "why": "Zero-recoil suppression beam with high bullet velocity for squad wipes in BR."
-        },
-        "BR_300": {
-          "equipped": {
-            "muzzle": "lmg_muz_mono",
-            "barrel": "lmg_bar_heavy",
-            "stock": "lmg_stk_steady",
-            "underbarrel": "lmg_ub_ranger",
-            "rear_grip": "lmg_grp_gran"
-          },
-          "why": "Maximum range, stability, and sustained fire output for 300 HP Kinetic BR engagements."
-        }
-      }
+      "perfectBuilds": {}
     },
     {
       "id": "pkm",
       "name": "PKM",
       "class": "LMG",
       "archetype": "LMG",
+      "ecosystem": "classic_codm",
       "modelArchetype": "lmg",
       "fireMode": "full-auto",
       "mpTier": "A",
       "brTier": "A",
       "verified": false,
+      "verifiedBuild": false,
+      "attachmentsSource": "ecosystem_fallback",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
         "rpm": 630,
@@ -5623,49 +3666,21 @@
         "legs": 0.9
       },
       "attachmentPool": "LMG",
-      "perfectBuilds": {
-        "MP": {
-          "equipped": {
-            "muzzle": "lmg_muz_mono",
-            "barrel": "lmg_bar_light",
-            "stock": "lmg_stk_none",
-            "laser": "lmg_las_owc",
-            "rear_grip": "lmg_grp_gran"
-          },
-          "why": "AR-like mobility with suppressed range and tight BSA for holding MP power positions."
-        },
-        "BR_250": {
-          "equipped": {
-            "muzzle": "lmg_muz_mono",
-            "barrel": "lmg_bar_heavy",
-            "stock": "lmg_stk_steady",
-            "underbarrel": "lmg_ub_ranger",
-            "rear_grip": "lmg_grp_gran"
-          },
-          "why": "Zero-recoil suppression beam with high bullet velocity for squad wipes in BR."
-        },
-        "BR_300": {
-          "equipped": {
-            "muzzle": "lmg_muz_mono",
-            "barrel": "lmg_bar_heavy",
-            "stock": "lmg_stk_steady",
-            "underbarrel": "lmg_ub_ranger",
-            "rear_grip": "lmg_grp_gran"
-          },
-          "why": "Maximum range, stability, and sustained fire output for 300 HP Kinetic BR engagements."
-        }
-      }
+      "perfectBuilds": {}
     },
     {
       "id": "hades",
       "name": "Hades",
       "class": "LMG",
       "archetype": "LMG",
+      "ecosystem": "classic_codm",
       "modelArchetype": "lmg",
       "fireMode": "full-auto",
       "mpTier": "A",
       "brTier": "A",
       "verified": false,
+      "verifiedBuild": false,
+      "attachmentsSource": "ecosystem_fallback",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
         "rpm": 650,
@@ -5704,49 +3719,21 @@
         "legs": 0.9
       },
       "attachmentPool": "LMG",
-      "perfectBuilds": {
-        "MP": {
-          "equipped": {
-            "muzzle": "lmg_muz_mono",
-            "barrel": "lmg_bar_light",
-            "stock": "lmg_stk_none",
-            "laser": "lmg_las_owc",
-            "rear_grip": "lmg_grp_gran"
-          },
-          "why": "AR-like mobility with suppressed range and tight BSA for holding MP power positions."
-        },
-        "BR_250": {
-          "equipped": {
-            "muzzle": "lmg_muz_mono",
-            "barrel": "lmg_bar_heavy",
-            "stock": "lmg_stk_steady",
-            "underbarrel": "lmg_ub_ranger",
-            "rear_grip": "lmg_grp_gran"
-          },
-          "why": "Zero-recoil suppression beam with high bullet velocity for squad wipes in BR."
-        },
-        "BR_300": {
-          "equipped": {
-            "muzzle": "lmg_muz_mono",
-            "barrel": "lmg_bar_heavy",
-            "stock": "lmg_stk_steady",
-            "underbarrel": "lmg_ub_ranger",
-            "rear_grip": "lmg_grp_gran"
-          },
-          "why": "Maximum range, stability, and sustained fire output for 300 HP Kinetic BR engagements."
-        }
-      }
+      "perfectBuilds": {}
     },
     {
       "id": "chopper",
       "name": "Chopper",
       "class": "LMG",
       "archetype": "LMG",
+      "ecosystem": "classic_codm",
       "modelArchetype": "lmg",
       "fireMode": "full-auto",
       "mpTier": "A",
       "brTier": "A",
       "verified": false,
+      "verifiedBuild": false,
+      "attachmentsSource": "ecosystem_fallback",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
         "rpm": 750,
@@ -5785,49 +3772,21 @@
         "legs": 0.9
       },
       "attachmentPool": "LMG",
-      "perfectBuilds": {
-        "MP": {
-          "equipped": {
-            "muzzle": "lmg_muz_mono",
-            "barrel": "lmg_bar_light",
-            "stock": "lmg_stk_none",
-            "laser": "lmg_las_owc",
-            "rear_grip": "lmg_grp_gran"
-          },
-          "why": "AR-like mobility with suppressed range and tight BSA for holding MP power positions."
-        },
-        "BR_250": {
-          "equipped": {
-            "muzzle": "lmg_muz_mono",
-            "barrel": "lmg_bar_heavy",
-            "stock": "lmg_stk_steady",
-            "underbarrel": "lmg_ub_ranger",
-            "rear_grip": "lmg_grp_gran"
-          },
-          "why": "Zero-recoil suppression beam with high bullet velocity for squad wipes in BR."
-        },
-        "BR_300": {
-          "equipped": {
-            "muzzle": "lmg_muz_mono",
-            "barrel": "lmg_bar_heavy",
-            "stock": "lmg_stk_steady",
-            "underbarrel": "lmg_ub_ranger",
-            "rear_grip": "lmg_grp_gran"
-          },
-          "why": "Maximum range, stability, and sustained fire output for 300 HP Kinetic BR engagements."
-        }
-      }
+      "perfectBuilds": {}
     },
     {
       "id": "rpd",
       "name": "RPD",
       "class": "LMG",
       "archetype": "LMG",
+      "ecosystem": "classic_codm",
       "modelArchetype": "lmg",
       "fireMode": "full-auto",
       "mpTier": "B",
       "brTier": "A",
       "verified": false,
+      "verifiedBuild": false,
+      "attachmentsSource": "ecosystem_fallback",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
         "rpm": 650,
@@ -5866,49 +3825,21 @@
         "legs": 0.9
       },
       "attachmentPool": "LMG",
-      "perfectBuilds": {
-        "MP": {
-          "equipped": {
-            "muzzle": "lmg_muz_mono",
-            "barrel": "lmg_bar_light",
-            "stock": "lmg_stk_none",
-            "laser": "lmg_las_owc",
-            "rear_grip": "lmg_grp_gran"
-          },
-          "why": "AR-like mobility with suppressed range and tight BSA for holding MP power positions."
-        },
-        "BR_250": {
-          "equipped": {
-            "muzzle": "lmg_muz_mono",
-            "barrel": "lmg_bar_heavy",
-            "stock": "lmg_stk_steady",
-            "underbarrel": "lmg_ub_ranger",
-            "rear_grip": "lmg_grp_gran"
-          },
-          "why": "Zero-recoil suppression beam with high bullet velocity for squad wipes in BR."
-        },
-        "BR_300": {
-          "equipped": {
-            "muzzle": "lmg_muz_mono",
-            "barrel": "lmg_bar_heavy",
-            "stock": "lmg_stk_steady",
-            "underbarrel": "lmg_ub_ranger",
-            "rear_grip": "lmg_grp_gran"
-          },
-          "why": "Maximum range, stability, and sustained fire output for 300 HP Kinetic BR engagements."
-        }
-      }
+      "perfectBuilds": {}
     },
     {
       "id": "m4lmg",
       "name": "M4LMG",
       "class": "LMG",
       "archetype": "LMG",
+      "ecosystem": "classic_codm",
       "modelArchetype": "lmg",
       "fireMode": "full-auto",
       "mpTier": "B",
       "brTier": "B",
       "verified": false,
+      "verifiedBuild": false,
+      "attachmentsSource": "ecosystem_fallback",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
         "rpm": 630,
@@ -5947,49 +3878,21 @@
         "legs": 0.9
       },
       "attachmentPool": "LMG",
-      "perfectBuilds": {
-        "MP": {
-          "equipped": {
-            "muzzle": "lmg_muz_mono",
-            "barrel": "lmg_bar_light",
-            "stock": "lmg_stk_none",
-            "laser": "lmg_las_owc",
-            "rear_grip": "lmg_grp_gran"
-          },
-          "why": "AR-like mobility with suppressed range and tight BSA for holding MP power positions."
-        },
-        "BR_250": {
-          "equipped": {
-            "muzzle": "lmg_muz_mono",
-            "barrel": "lmg_bar_heavy",
-            "stock": "lmg_stk_steady",
-            "underbarrel": "lmg_ub_ranger",
-            "rear_grip": "lmg_grp_gran"
-          },
-          "why": "Zero-recoil suppression beam with high bullet velocity for squad wipes in BR."
-        },
-        "BR_300": {
-          "equipped": {
-            "muzzle": "lmg_muz_mono",
-            "barrel": "lmg_bar_heavy",
-            "stock": "lmg_stk_steady",
-            "underbarrel": "lmg_ub_ranger",
-            "rear_grip": "lmg_grp_gran"
-          },
-          "why": "Maximum range, stability, and sustained fire output for 300 HP Kinetic BR engagements."
-        }
-      }
+      "perfectBuilds": {}
     },
     {
       "id": "ul736",
       "name": "UL736",
       "class": "LMG",
       "archetype": "LMG",
+      "ecosystem": "classic_codm",
       "modelArchetype": "lmg",
       "fireMode": "full-auto",
       "mpTier": "A",
       "brTier": "A",
       "verified": false,
+      "verifiedBuild": false,
+      "attachmentsSource": "ecosystem_fallback",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
         "rpm": 620,
@@ -6028,49 +3931,21 @@
         "legs": 0.9
       },
       "attachmentPool": "LMG",
-      "perfectBuilds": {
-        "MP": {
-          "equipped": {
-            "muzzle": "lmg_muz_mono",
-            "barrel": "lmg_bar_light",
-            "stock": "lmg_stk_none",
-            "laser": "lmg_las_owc",
-            "rear_grip": "lmg_grp_gran"
-          },
-          "why": "AR-like mobility with suppressed range and tight BSA for holding MP power positions."
-        },
-        "BR_250": {
-          "equipped": {
-            "muzzle": "lmg_muz_mono",
-            "barrel": "lmg_bar_heavy",
-            "stock": "lmg_stk_steady",
-            "underbarrel": "lmg_ub_ranger",
-            "rear_grip": "lmg_grp_gran"
-          },
-          "why": "Zero-recoil suppression beam with high bullet velocity for squad wipes in BR."
-        },
-        "BR_300": {
-          "equipped": {
-            "muzzle": "lmg_muz_mono",
-            "barrel": "lmg_bar_heavy",
-            "stock": "lmg_stk_steady",
-            "underbarrel": "lmg_ub_ranger",
-            "rear_grip": "lmg_grp_gran"
-          },
-          "why": "Maximum range, stability, and sustained fire output for 300 HP Kinetic BR engagements."
-        }
-      }
+      "perfectBuilds": {}
     },
     {
       "id": "s36",
       "name": "S36",
       "class": "LMG",
       "archetype": "LMG",
+      "ecosystem": "classic_codm",
       "modelArchetype": "lmg",
       "fireMode": "full-auto",
       "mpTier": "B",
       "brTier": "B",
       "verified": false,
+      "verifiedBuild": false,
+      "attachmentsSource": "ecosystem_fallback",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
         "rpm": 750,
@@ -6109,49 +3984,21 @@
         "legs": 0.9
       },
       "attachmentPool": "LMG",
-      "perfectBuilds": {
-        "MP": {
-          "equipped": {
-            "muzzle": "lmg_muz_mono",
-            "barrel": "lmg_bar_light",
-            "stock": "lmg_stk_none",
-            "laser": "lmg_las_owc",
-            "rear_grip": "lmg_grp_gran"
-          },
-          "why": "AR-like mobility with suppressed range and tight BSA for holding MP power positions."
-        },
-        "BR_250": {
-          "equipped": {
-            "muzzle": "lmg_muz_mono",
-            "barrel": "lmg_bar_heavy",
-            "stock": "lmg_stk_steady",
-            "underbarrel": "lmg_ub_ranger",
-            "rear_grip": "lmg_grp_gran"
-          },
-          "why": "Zero-recoil suppression beam with high bullet velocity for squad wipes in BR."
-        },
-        "BR_300": {
-          "equipped": {
-            "muzzle": "lmg_muz_mono",
-            "barrel": "lmg_bar_heavy",
-            "stock": "lmg_stk_steady",
-            "underbarrel": "lmg_ub_ranger",
-            "rear_grip": "lmg_grp_gran"
-          },
-          "why": "Maximum range, stability, and sustained fire output for 300 HP Kinetic BR engagements."
-        }
-      }
+      "perfectBuilds": {}
     },
     {
       "id": "dingo",
       "name": "Dingo",
       "class": "LMG",
       "archetype": "LMG",
+      "ecosystem": "classic_codm",
       "modelArchetype": "lmg",
       "fireMode": "full-auto",
       "mpTier": "B",
       "brTier": "B",
       "verified": false,
+      "verifiedBuild": false,
+      "attachmentsSource": "ecosystem_fallback",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
         "rpm": 720,
@@ -6190,49 +4037,21 @@
         "legs": 0.9
       },
       "attachmentPool": "LMG",
-      "perfectBuilds": {
-        "MP": {
-          "equipped": {
-            "muzzle": "lmg_muz_mono",
-            "barrel": "lmg_bar_light",
-            "stock": "lmg_stk_none",
-            "laser": "lmg_las_owc",
-            "rear_grip": "lmg_grp_gran"
-          },
-          "why": "AR-like mobility with suppressed range and tight BSA for holding MP power positions."
-        },
-        "BR_250": {
-          "equipped": {
-            "muzzle": "lmg_muz_mono",
-            "barrel": "lmg_bar_heavy",
-            "stock": "lmg_stk_steady",
-            "underbarrel": "lmg_ub_ranger",
-            "rear_grip": "lmg_grp_gran"
-          },
-          "why": "Zero-recoil suppression beam with high bullet velocity for squad wipes in BR."
-        },
-        "BR_300": {
-          "equipped": {
-            "muzzle": "lmg_muz_mono",
-            "barrel": "lmg_bar_heavy",
-            "stock": "lmg_stk_steady",
-            "underbarrel": "lmg_ub_ranger",
-            "rear_grip": "lmg_grp_gran"
-          },
-          "why": "Maximum range, stability, and sustained fire output for 300 HP Kinetic BR engagements."
-        }
-      }
+      "perfectBuilds": {}
     },
     {
       "id": "r90",
       "name": "R9-0",
       "class": "Shotgun",
       "archetype": "SHOTGUN",
+      "ecosystem": "mw19",
       "modelArchetype": "shotgun",
       "fireMode": "bolt-action",
       "mpTier": "S",
       "brTier": "A",
       "verified": false,
+      "verifiedBuild": false,
+      "attachmentsSource": "ecosystem_fallback",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
         "rpm": 145,
@@ -6271,49 +4090,21 @@
         "legs": 0.85
       },
       "attachmentPool": "SHOTGUN",
-      "perfectBuilds": {
-        "MP": {
-          "equipped": {
-            "muzzle": "sg_muz_marauder",
-            "barrel": "sg_bar_ext",
-            "stock": "sg_stk_none",
-            "laser": "sg_las_mip",
-            "rear_grip": "sg_grp_stip"
-          },
-          "why": "Tightest 1-shot pellet spread with blazing sprint-to-fire and No Stock rush speed."
-        },
-        "BR_250": {
-          "equipped": {
-            "muzzle": "sg_muz_marauder",
-            "barrel": "sg_bar_ext",
-            "laser": "sg_las_mip",
-            "underbarrel": "sg_ub_merc",
-            "ammunition": "sg_mag_ext"
-          },
-          "why": "Maximum hipfire pellet density and extended tube for close-quarters BR knockdowns."
-        },
-        "BR_300": {
-          "equipped": {
-            "muzzle": "sg_muz_marauder",
-            "barrel": "sg_bar_ext",
-            "laser": "sg_las_mip",
-            "underbarrel": "sg_ub_merc",
-            "ammunition": "sg_mag_ext"
-          },
-          "why": "Tightest hipfire cluster to one/two-tap 300 HP Kinetic opponents in CQC."
-        }
-      }
+      "perfectBuilds": {}
     },
     {
       "id": "by15",
       "name": "BY15",
       "class": "Shotgun",
       "archetype": "SHOTGUN",
+      "ecosystem": "classic_codm",
       "modelArchetype": "shotgun",
       "fireMode": "bolt-action",
       "mpTier": "S",
       "brTier": "S",
       "verified": false,
+      "verifiedBuild": false,
+      "attachmentsSource": "ecosystem_fallback",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
         "rpm": 74,
@@ -6352,49 +4143,21 @@
         "legs": 0.85
       },
       "attachmentPool": "SHOTGUN",
-      "perfectBuilds": {
-        "MP": {
-          "equipped": {
-            "muzzle": "sg_muz_marauder",
-            "barrel": "sg_bar_ext",
-            "stock": "sg_stk_none",
-            "laser": "sg_las_mip",
-            "rear_grip": "sg_grp_stip"
-          },
-          "why": "Tightest 1-shot pellet spread with blazing sprint-to-fire and No Stock rush speed."
-        },
-        "BR_250": {
-          "equipped": {
-            "muzzle": "sg_muz_marauder",
-            "barrel": "sg_bar_ext",
-            "laser": "sg_las_mip",
-            "underbarrel": "sg_ub_merc",
-            "ammunition": "sg_mag_ext"
-          },
-          "why": "Maximum hipfire pellet density and extended tube for close-quarters BR knockdowns."
-        },
-        "BR_300": {
-          "equipped": {
-            "muzzle": "sg_muz_marauder",
-            "barrel": "sg_bar_ext",
-            "laser": "sg_las_mip",
-            "underbarrel": "sg_ub_merc",
-            "ammunition": "sg_mag_ext"
-          },
-          "why": "Tightest hipfire cluster to one/two-tap 300 HP Kinetic opponents in CQC."
-        }
-      }
+      "perfectBuilds": {}
     },
     {
       "id": "krm262",
       "name": "KRM-262",
       "class": "Shotgun",
       "archetype": "SHOTGUN",
+      "ecosystem": "classic_codm",
       "modelArchetype": "shotgun",
       "fireMode": "bolt-action",
       "mpTier": "S",
       "brTier": "S",
       "verified": false,
+      "verifiedBuild": false,
+      "attachmentsSource": "ecosystem_fallback",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
         "rpm": 76,
@@ -6433,49 +4196,21 @@
         "legs": 0.85
       },
       "attachmentPool": "SHOTGUN",
-      "perfectBuilds": {
-        "MP": {
-          "equipped": {
-            "muzzle": "sg_muz_marauder",
-            "barrel": "sg_bar_ext",
-            "stock": "sg_stk_none",
-            "laser": "sg_las_mip",
-            "rear_grip": "sg_grp_stip"
-          },
-          "why": "Tightest 1-shot pellet spread with blazing sprint-to-fire and No Stock rush speed."
-        },
-        "BR_250": {
-          "equipped": {
-            "muzzle": "sg_muz_marauder",
-            "barrel": "sg_bar_ext",
-            "laser": "sg_las_mip",
-            "underbarrel": "sg_ub_merc",
-            "ammunition": "sg_mag_ext"
-          },
-          "why": "Maximum hipfire pellet density and extended tube for close-quarters BR knockdowns."
-        },
-        "BR_300": {
-          "equipped": {
-            "muzzle": "sg_muz_marauder",
-            "barrel": "sg_bar_ext",
-            "laser": "sg_las_mip",
-            "underbarrel": "sg_ub_merc",
-            "ammunition": "sg_mag_ext"
-          },
-          "why": "Tightest hipfire cluster to one/two-tap 300 HP Kinetic opponents in CQC."
-        }
-      }
+      "perfectBuilds": {}
     },
     {
       "id": "hs0405",
       "name": "HS0405",
       "class": "Shotgun",
       "archetype": "SHOTGUN",
+      "ecosystem": "classic_codm",
       "modelArchetype": "shotgun",
       "fireMode": "bolt-action",
       "mpTier": "A",
       "brTier": "S",
       "verified": false,
+      "verifiedBuild": false,
+      "attachmentsSource": "ecosystem_fallback",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
         "rpm": 58,
@@ -6514,49 +4249,21 @@
         "legs": 0.85
       },
       "attachmentPool": "SHOTGUN",
-      "perfectBuilds": {
-        "MP": {
-          "equipped": {
-            "muzzle": "sg_muz_marauder",
-            "barrel": "sg_bar_ext",
-            "stock": "sg_stk_none",
-            "laser": "sg_las_mip",
-            "rear_grip": "sg_grp_stip"
-          },
-          "why": "Tightest 1-shot pellet spread with blazing sprint-to-fire and No Stock rush speed."
-        },
-        "BR_250": {
-          "equipped": {
-            "muzzle": "sg_muz_marauder",
-            "barrel": "sg_bar_ext",
-            "laser": "sg_las_mip",
-            "underbarrel": "sg_ub_merc",
-            "ammunition": "sg_mag_ext"
-          },
-          "why": "Maximum hipfire pellet density and extended tube for close-quarters BR knockdowns."
-        },
-        "BR_300": {
-          "equipped": {
-            "muzzle": "sg_muz_marauder",
-            "barrel": "sg_bar_ext",
-            "laser": "sg_las_mip",
-            "underbarrel": "sg_ub_merc",
-            "ammunition": "sg_mag_ext"
-          },
-          "why": "Tightest hipfire cluster to one/two-tap 300 HP Kinetic opponents in CQC."
-        }
-      }
+      "perfectBuilds": {}
     },
     {
       "id": "argus",
       "name": "Argus",
       "class": "Shotgun",
       "archetype": "SHOTGUN",
+      "ecosystem": "classic_codm",
       "modelArchetype": "shotgun",
       "fireMode": "bolt-action",
       "mpTier": "S",
       "brTier": "A",
       "verified": false,
+      "verifiedBuild": false,
+      "attachmentsSource": "ecosystem_fallback",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
         "rpm": 82,
@@ -6595,49 +4302,21 @@
         "legs": 0.85
       },
       "attachmentPool": "SHOTGUN",
-      "perfectBuilds": {
-        "MP": {
-          "equipped": {
-            "muzzle": "sg_muz_marauder",
-            "barrel": "sg_bar_ext",
-            "stock": "sg_stk_none",
-            "laser": "sg_las_mip",
-            "rear_grip": "sg_grp_stip"
-          },
-          "why": "Tightest 1-shot pellet spread with blazing sprint-to-fire and No Stock rush speed."
-        },
-        "BR_250": {
-          "equipped": {
-            "muzzle": "sg_muz_marauder",
-            "barrel": "sg_bar_ext",
-            "laser": "sg_las_mip",
-            "underbarrel": "sg_ub_merc",
-            "ammunition": "sg_mag_ext"
-          },
-          "why": "Maximum hipfire pellet density and extended tube for close-quarters BR knockdowns."
-        },
-        "BR_300": {
-          "equipped": {
-            "muzzle": "sg_muz_marauder",
-            "barrel": "sg_bar_ext",
-            "laser": "sg_las_mip",
-            "underbarrel": "sg_ub_merc",
-            "ammunition": "sg_mag_ext"
-          },
-          "why": "Tightest hipfire cluster to one/two-tap 300 HP Kinetic opponents in CQC."
-        }
-      }
+      "perfectBuilds": {}
     },
     {
       "id": "jak12",
       "name": "JAK-12",
       "class": "Shotgun",
       "archetype": "SHOTGUN",
+      "ecosystem": "mw19",
       "modelArchetype": "shotgun",
       "fireMode": "full-auto",
       "mpTier": "A",
       "brTier": "S",
       "verified": false,
+      "verifiedBuild": false,
+      "attachmentsSource": "ecosystem_fallback",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
         "rpm": 300,
@@ -6676,49 +4355,21 @@
         "legs": 0.85
       },
       "attachmentPool": "SHOTGUN",
-      "perfectBuilds": {
-        "MP": {
-          "equipped": {
-            "muzzle": "sg_muz_marauder",
-            "barrel": "sg_bar_ext",
-            "stock": "sg_stk_none",
-            "laser": "sg_las_mip",
-            "rear_grip": "sg_grp_stip"
-          },
-          "why": "Tightest 1-shot pellet spread with blazing sprint-to-fire and No Stock rush speed."
-        },
-        "BR_250": {
-          "equipped": {
-            "muzzle": "sg_muz_marauder",
-            "barrel": "sg_bar_ext",
-            "laser": "sg_las_mip",
-            "underbarrel": "sg_ub_merc",
-            "ammunition": "sg_mag_ext"
-          },
-          "why": "Maximum hipfire pellet density and extended tube for close-quarters BR knockdowns."
-        },
-        "BR_300": {
-          "equipped": {
-            "muzzle": "sg_muz_marauder",
-            "barrel": "sg_bar_ext",
-            "laser": "sg_las_mip",
-            "underbarrel": "sg_ub_merc",
-            "ammunition": "sg_mag_ext"
-          },
-          "why": "Tightest hipfire cluster to one/two-tap 300 HP Kinetic opponents in CQC."
-        }
-      }
+      "perfectBuilds": {}
     },
     {
       "id": "striker",
       "name": "Striker",
       "class": "Shotgun",
       "archetype": "SHOTGUN",
+      "ecosystem": "classic_codm",
       "modelArchetype": "shotgun",
       "fireMode": "full-auto",
       "mpTier": "B",
       "brTier": "A",
       "verified": false,
+      "verifiedBuild": false,
+      "attachmentsSource": "ecosystem_fallback",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
         "rpm": 230,
@@ -6757,49 +4408,21 @@
         "legs": 0.85
       },
       "attachmentPool": "SHOTGUN",
-      "perfectBuilds": {
-        "MP": {
-          "equipped": {
-            "muzzle": "sg_muz_marauder",
-            "barrel": "sg_bar_ext",
-            "stock": "sg_stk_none",
-            "laser": "sg_las_mip",
-            "rear_grip": "sg_grp_stip"
-          },
-          "why": "Tightest 1-shot pellet spread with blazing sprint-to-fire and No Stock rush speed."
-        },
-        "BR_250": {
-          "equipped": {
-            "muzzle": "sg_muz_marauder",
-            "barrel": "sg_bar_ext",
-            "laser": "sg_las_mip",
-            "underbarrel": "sg_ub_merc",
-            "ammunition": "sg_mag_ext"
-          },
-          "why": "Maximum hipfire pellet density and extended tube for close-quarters BR knockdowns."
-        },
-        "BR_300": {
-          "equipped": {
-            "muzzle": "sg_muz_marauder",
-            "barrel": "sg_bar_ext",
-            "laser": "sg_las_mip",
-            "underbarrel": "sg_ub_merc",
-            "ammunition": "sg_mag_ext"
-          },
-          "why": "Tightest hipfire cluster to one/two-tap 300 HP Kinetic opponents in CQC."
-        }
-      }
+      "perfectBuilds": {}
     },
     {
       "id": "echo",
       "name": "Echo",
       "class": "Shotgun",
       "archetype": "SHOTGUN",
+      "ecosystem": "classic_codm",
       "modelArchetype": "shotgun",
       "fireMode": "full-auto",
       "mpTier": "B",
       "brTier": "B",
       "verified": false,
+      "verifiedBuild": false,
+      "attachmentsSource": "ecosystem_fallback",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
         "rpm": 240,
@@ -6838,49 +4461,21 @@
         "legs": 0.85
       },
       "attachmentPool": "SHOTGUN",
-      "perfectBuilds": {
-        "MP": {
-          "equipped": {
-            "muzzle": "sg_muz_marauder",
-            "barrel": "sg_bar_ext",
-            "stock": "sg_stk_none",
-            "laser": "sg_las_mip",
-            "rear_grip": "sg_grp_stip"
-          },
-          "why": "Tightest 1-shot pellet spread with blazing sprint-to-fire and No Stock rush speed."
-        },
-        "BR_250": {
-          "equipped": {
-            "muzzle": "sg_muz_marauder",
-            "barrel": "sg_bar_ext",
-            "laser": "sg_las_mip",
-            "underbarrel": "sg_ub_merc",
-            "ammunition": "sg_mag_ext"
-          },
-          "why": "Maximum hipfire pellet density and extended tube for close-quarters BR knockdowns."
-        },
-        "BR_300": {
-          "equipped": {
-            "muzzle": "sg_muz_marauder",
-            "barrel": "sg_bar_ext",
-            "laser": "sg_las_mip",
-            "underbarrel": "sg_ub_merc",
-            "ammunition": "sg_mag_ext"
-          },
-          "why": "Tightest hipfire cluster to one/two-tap 300 HP Kinetic opponents in CQC."
-        }
-      }
+      "perfectBuilds": {}
     },
     {
       "id": "hs2126",
       "name": "HS2126",
       "class": "Shotgun",
       "archetype": "SHOTGUN",
+      "ecosystem": "classic_codm",
       "modelArchetype": "shotgun",
       "fireMode": "full-auto",
       "mpTier": "C",
       "brTier": "A",
       "verified": false,
+      "verifiedBuild": false,
+      "attachmentsSource": "ecosystem_fallback",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
         "rpm": 380,
@@ -6919,49 +4514,21 @@
         "legs": 0.85
       },
       "attachmentPool": "SHOTGUN",
-      "perfectBuilds": {
-        "MP": {
-          "equipped": {
-            "muzzle": "sg_muz_marauder",
-            "barrel": "sg_bar_ext",
-            "stock": "sg_stk_none",
-            "laser": "sg_las_mip",
-            "rear_grip": "sg_grp_stip"
-          },
-          "why": "Tightest 1-shot pellet spread with blazing sprint-to-fire and No Stock rush speed."
-        },
-        "BR_250": {
-          "equipped": {
-            "muzzle": "sg_muz_marauder",
-            "barrel": "sg_bar_ext",
-            "laser": "sg_las_mip",
-            "underbarrel": "sg_ub_merc",
-            "ammunition": "sg_mag_ext"
-          },
-          "why": "Maximum hipfire pellet density and extended tube for close-quarters BR knockdowns."
-        },
-        "BR_300": {
-          "equipped": {
-            "muzzle": "sg_muz_marauder",
-            "barrel": "sg_bar_ext",
-            "laser": "sg_las_mip",
-            "underbarrel": "sg_ub_merc",
-            "ammunition": "sg_mag_ext"
-          },
-          "why": "Tightest hipfire cluster to one/two-tap 300 HP Kinetic opponents in CQC."
-        }
-      }
+      "perfectBuilds": {}
     },
     {
       "id": "vlkrogue",
       "name": "VLK Rogue",
       "class": "Shotgun",
       "archetype": "SHOTGUN",
+      "ecosystem": "mw2_mw3",
       "modelArchetype": "shotgun",
       "fireMode": "bolt-action",
       "mpTier": "B",
       "brTier": "B",
       "verified": false,
+      "verifiedBuild": false,
+      "attachmentsSource": "ecosystem_fallback",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
         "rpm": 95,
@@ -7000,49 +4567,21 @@
         "legs": 0.85
       },
       "attachmentPool": "SHOTGUN",
-      "perfectBuilds": {
-        "MP": {
-          "equipped": {
-            "muzzle": "sg_muz_marauder",
-            "barrel": "sg_bar_ext",
-            "stock": "sg_stk_none",
-            "laser": "sg_las_mip",
-            "rear_grip": "sg_grp_stip"
-          },
-          "why": "Tightest 1-shot pellet spread with blazing sprint-to-fire and No Stock rush speed."
-        },
-        "BR_250": {
-          "equipped": {
-            "muzzle": "sg_muz_marauder",
-            "barrel": "sg_bar_ext",
-            "laser": "sg_las_mip",
-            "underbarrel": "sg_ub_merc",
-            "ammunition": "sg_mag_ext"
-          },
-          "why": "Maximum hipfire pellet density and extended tube for close-quarters BR knockdowns."
-        },
-        "BR_300": {
-          "equipped": {
-            "muzzle": "sg_muz_marauder",
-            "barrel": "sg_bar_ext",
-            "laser": "sg_las_mip",
-            "underbarrel": "sg_ub_merc",
-            "ammunition": "sg_mag_ext"
-          },
-          "why": "Tightest hipfire cluster to one/two-tap 300 HP Kinetic opponents in CQC."
-        }
-      }
+      "perfectBuilds": {}
     },
     {
       "id": "type63",
       "name": "Type 63",
       "class": "Marksman",
       "archetype": "MARKSMAN",
+      "ecosystem": "bocw",
       "modelArchetype": "marksman",
       "fireMode": "full-auto",
       "mpTier": "S",
       "brTier": "S",
       "verified": false,
+      "verifiedBuild": false,
+      "attachmentsSource": "ecosystem_fallback",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
         "rpm": 350,
@@ -7081,49 +4620,21 @@
         "legs": 0.9
       },
       "attachmentPool": "MARKSMAN",
-      "perfectBuilds": {
-        "MP": {
-          "equipped": {
-            "muzzle": "mrk_muz_tac",
-            "barrel": "mrk_bar_ext",
-            "stock": "mrk_stk_steady",
-            "laser": "mrk_las_owc",
-            "rear_grip": "mrk_grp_gran"
-          },
-          "why": "Crisp 2-tap / 1-tap headshot consistency with near-zero flinch and tight BSA."
-        },
-        "BR_250": {
-          "equipped": {
-            "muzzle": "mrk_muz_tac",
-            "barrel": "mrk_bar_ext",
-            "optic": "mrk_opt_3x",
-            "stock": "mrk_stk_steady",
-            "ammunition": "mrk_mag_ext"
-          },
-          "why": "High-velocity mid-long DMR precision with 3x zoom and extended magazine."
-        },
-        "BR_300": {
-          "equipped": {
-            "muzzle": "mrk_muz_tac",
-            "barrel": "mrk_bar_ext",
-            "optic": "mrk_opt_3x",
-            "stock": "mrk_stk_steady",
-            "ammunition": "mrk_mag_ext"
-          },
-          "why": "Sustained long-range Kinetic armor shredding with low flinch and high bullet speed."
-        }
-      }
+      "perfectBuilds": {}
     },
     {
       "id": "sks",
       "name": "SKS",
       "class": "Marksman",
       "archetype": "MARKSMAN",
+      "ecosystem": "classic_codm",
       "modelArchetype": "marksman",
       "fireMode": "full-auto",
       "mpTier": "S",
       "brTier": "S",
       "verified": false,
+      "verifiedBuild": false,
+      "attachmentsSource": "ecosystem_fallback",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
         "rpm": 335,
@@ -7162,49 +4673,21 @@
         "legs": 0.9
       },
       "attachmentPool": "MARKSMAN",
-      "perfectBuilds": {
-        "MP": {
-          "equipped": {
-            "muzzle": "mrk_muz_tac",
-            "barrel": "mrk_bar_ext",
-            "stock": "mrk_stk_steady",
-            "laser": "mrk_las_owc",
-            "rear_grip": "mrk_grp_gran"
-          },
-          "why": "Crisp 2-tap / 1-tap headshot consistency with near-zero flinch and tight BSA."
-        },
-        "BR_250": {
-          "equipped": {
-            "muzzle": "mrk_muz_tac",
-            "barrel": "mrk_bar_ext",
-            "optic": "mrk_opt_3x",
-            "stock": "mrk_stk_steady",
-            "ammunition": "mrk_mag_ext"
-          },
-          "why": "High-velocity mid-long DMR precision with 3x zoom and extended magazine."
-        },
-        "BR_300": {
-          "equipped": {
-            "muzzle": "mrk_muz_tac",
-            "barrel": "mrk_bar_ext",
-            "optic": "mrk_opt_3x",
-            "stock": "mrk_stk_steady",
-            "ammunition": "mrk_mag_ext"
-          },
-          "why": "Sustained long-range Kinetic armor shredding with low flinch and high bullet speed."
-        }
-      }
+      "perfectBuilds": {}
     },
     {
       "id": "so14",
       "name": "SO-14",
       "class": "Marksman",
       "archetype": "MARKSMAN",
+      "ecosystem": "mw2_mw3",
       "modelArchetype": "marksman",
       "fireMode": "full-auto",
       "mpTier": "A",
       "brTier": "A",
       "verified": false,
+      "verifiedBuild": false,
+      "attachmentsSource": "ecosystem_fallback",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
         "rpm": 360,
@@ -7243,49 +4726,21 @@
         "legs": 0.9
       },
       "attachmentPool": "MARKSMAN",
-      "perfectBuilds": {
-        "MP": {
-          "equipped": {
-            "muzzle": "mrk_muz_tac",
-            "barrel": "mrk_bar_ext",
-            "stock": "mrk_stk_steady",
-            "laser": "mrk_las_owc",
-            "rear_grip": "mrk_grp_gran"
-          },
-          "why": "Crisp 2-tap / 1-tap headshot consistency with near-zero flinch and tight BSA."
-        },
-        "BR_250": {
-          "equipped": {
-            "muzzle": "mrk_muz_tac",
-            "barrel": "mrk_bar_ext",
-            "optic": "mrk_opt_3x",
-            "stock": "mrk_stk_steady",
-            "ammunition": "mrk_mag_ext"
-          },
-          "why": "High-velocity mid-long DMR precision with 3x zoom and extended magazine."
-        },
-        "BR_300": {
-          "equipped": {
-            "muzzle": "mrk_muz_tac",
-            "barrel": "mrk_bar_ext",
-            "optic": "mrk_opt_3x",
-            "stock": "mrk_stk_steady",
-            "ammunition": "mrk_mag_ext"
-          },
-          "why": "Sustained long-range Kinetic armor shredding with low flinch and high bullet speed."
-        }
-      }
+      "perfectBuilds": {}
     },
     {
       "id": "lms",
       "name": "LM-S",
       "class": "Marksman",
       "archetype": "MARKSMAN",
+      "ecosystem": "mw2_mw3",
       "modelArchetype": "marksman",
       "fireMode": "full-auto",
       "mpTier": "A",
       "brTier": "A",
       "verified": false,
+      "verifiedBuild": false,
+      "attachmentsSource": "ecosystem_fallback",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
         "rpm": 310,
@@ -7324,49 +4779,21 @@
         "legs": 0.9
       },
       "attachmentPool": "MARKSMAN",
-      "perfectBuilds": {
-        "MP": {
-          "equipped": {
-            "muzzle": "mrk_muz_tac",
-            "barrel": "mrk_bar_ext",
-            "stock": "mrk_stk_steady",
-            "laser": "mrk_las_owc",
-            "rear_grip": "mrk_grp_gran"
-          },
-          "why": "Crisp 2-tap / 1-tap headshot consistency with near-zero flinch and tight BSA."
-        },
-        "BR_250": {
-          "equipped": {
-            "muzzle": "mrk_muz_tac",
-            "barrel": "mrk_bar_ext",
-            "optic": "mrk_opt_3x",
-            "stock": "mrk_stk_steady",
-            "ammunition": "mrk_mag_ext"
-          },
-          "why": "High-velocity mid-long DMR precision with 3x zoom and extended magazine."
-        },
-        "BR_300": {
-          "equipped": {
-            "muzzle": "mrk_muz_tac",
-            "barrel": "mrk_bar_ext",
-            "optic": "mrk_opt_3x",
-            "stock": "mrk_stk_steady",
-            "ammunition": "mrk_mag_ext"
-          },
-          "why": "Sustained long-range Kinetic armor shredding with low flinch and high bullet speed."
-        }
-      }
+      "perfectBuilds": {}
     },
     {
       "id": "spr208",
       "name": "SP-R 208",
       "class": "Marksman",
       "archetype": "MARKSMAN",
+      "ecosystem": "mw19",
       "modelArchetype": "dlq33",
       "fireMode": "bolt-action",
       "mpTier": "A",
       "brTier": "A",
       "verified": false,
+      "verifiedBuild": false,
+      "attachmentsSource": "ecosystem_fallback",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
         "rpm": 56,
@@ -7397,49 +4824,21 @@
         "legs": 0.9
       },
       "attachmentPool": "MARKSMAN",
-      "perfectBuilds": {
-        "MP": {
-          "equipped": {
-            "muzzle": "mrk_muz_tac",
-            "barrel": "mrk_bar_ext",
-            "stock": "mrk_stk_steady",
-            "laser": "mrk_las_owc",
-            "rear_grip": "mrk_grp_gran"
-          },
-          "why": "Crisp 2-tap / 1-tap headshot consistency with near-zero flinch and tight BSA."
-        },
-        "BR_250": {
-          "equipped": {
-            "muzzle": "mrk_muz_tac",
-            "barrel": "mrk_bar_ext",
-            "optic": "mrk_opt_3x",
-            "stock": "mrk_stk_steady",
-            "ammunition": "mrk_mag_ext"
-          },
-          "why": "High-velocity mid-long DMR precision with 3x zoom and extended magazine."
-        },
-        "BR_300": {
-          "equipped": {
-            "muzzle": "mrk_muz_tac",
-            "barrel": "mrk_bar_ext",
-            "optic": "mrk_opt_3x",
-            "stock": "mrk_stk_steady",
-            "ammunition": "mrk_mag_ext"
-          },
-          "why": "Sustained long-range Kinetic armor shredding with low flinch and high bullet speed."
-        }
-      }
+      "perfectBuilds": {}
     },
     {
       "id": "mk2",
       "name": "MK2",
       "class": "Marksman",
       "archetype": "MARKSMAN",
+      "ecosystem": "classic_codm",
       "modelArchetype": "marksman",
       "fireMode": "bolt-action",
       "mpTier": "A",
       "brTier": "B",
       "verified": false,
+      "verifiedBuild": false,
+      "attachmentsSource": "ecosystem_fallback",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
         "rpm": 62,
@@ -7470,49 +4869,21 @@
         "legs": 0.9
       },
       "attachmentPool": "MARKSMAN",
-      "perfectBuilds": {
-        "MP": {
-          "equipped": {
-            "muzzle": "mrk_muz_tac",
-            "barrel": "mrk_bar_ext",
-            "stock": "mrk_stk_steady",
-            "laser": "mrk_las_owc",
-            "rear_grip": "mrk_grp_gran"
-          },
-          "why": "Crisp 2-tap / 1-tap headshot consistency with near-zero flinch and tight BSA."
-        },
-        "BR_250": {
-          "equipped": {
-            "muzzle": "mrk_muz_tac",
-            "barrel": "mrk_bar_ext",
-            "optic": "mrk_opt_3x",
-            "stock": "mrk_stk_steady",
-            "ammunition": "mrk_mag_ext"
-          },
-          "why": "High-velocity mid-long DMR precision with 3x zoom and extended magazine."
-        },
-        "BR_300": {
-          "equipped": {
-            "muzzle": "mrk_muz_tac",
-            "barrel": "mrk_bar_ext",
-            "optic": "mrk_opt_3x",
-            "stock": "mrk_stk_steady",
-            "ammunition": "mrk_mag_ext"
-          },
-          "why": "Sustained long-range Kinetic armor shredding with low flinch and high bullet speed."
-        }
-      }
+      "perfectBuilds": {}
     },
     {
       "id": "kilobolt",
       "name": "Kilo Bolt-Action",
       "class": "Marksman",
       "archetype": "MARKSMAN",
+      "ecosystem": "classic_codm",
       "modelArchetype": "marksman",
       "fireMode": "bolt-action",
       "mpTier": "B",
       "brTier": "B",
       "verified": false,
+      "verifiedBuild": false,
+      "attachmentsSource": "ecosystem_fallback",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
         "rpm": 54,
@@ -7543,49 +4914,21 @@
         "legs": 0.9
       },
       "attachmentPool": "MARKSMAN",
-      "perfectBuilds": {
-        "MP": {
-          "equipped": {
-            "muzzle": "mrk_muz_tac",
-            "barrel": "mrk_bar_ext",
-            "stock": "mrk_stk_steady",
-            "laser": "mrk_las_owc",
-            "rear_grip": "mrk_grp_gran"
-          },
-          "why": "Crisp 2-tap / 1-tap headshot consistency with near-zero flinch and tight BSA."
-        },
-        "BR_250": {
-          "equipped": {
-            "muzzle": "mrk_muz_tac",
-            "barrel": "mrk_bar_ext",
-            "optic": "mrk_opt_3x",
-            "stock": "mrk_stk_steady",
-            "ammunition": "mrk_mag_ext"
-          },
-          "why": "High-velocity mid-long DMR precision with 3x zoom and extended magazine."
-        },
-        "BR_300": {
-          "equipped": {
-            "muzzle": "mrk_muz_tac",
-            "barrel": "mrk_bar_ext",
-            "optic": "mrk_opt_3x",
-            "stock": "mrk_stk_steady",
-            "ammunition": "mrk_mag_ext"
-          },
-          "why": "Sustained long-range Kinetic armor shredding with low flinch and high bullet speed."
-        }
-      }
+      "perfectBuilds": {}
     },
     {
       "id": "lcar9",
       "name": "L-CAR 9",
       "class": "Pistol",
       "archetype": "PISTOL",
+      "ecosystem": "classic_codm",
       "modelArchetype": "pistol",
       "fireMode": "full-auto",
       "mpTier": "S",
       "brTier": "A",
       "verified": false,
+      "verifiedBuild": false,
+      "attachmentsSource": "ecosystem_fallback",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
         "rpm": 720,
@@ -7624,49 +4967,21 @@
         "legs": 0.9
       },
       "attachmentPool": "PISTOL",
-      "perfectBuilds": {
-        "MP": {
-          "equipped": {
-            "muzzle": "pst_muz_mono",
-            "barrel": "pst_bar_ext",
-            "laser": "pst_las_mip",
-            "ammunition": "pst_mag_ext",
-            "rear_grip": "pst_grp_stip"
-          },
-          "why": "Snappy emergency secondary with suppressed range and extended mag."
-        },
-        "BR_250": {
-          "equipped": {
-            "muzzle": "pst_muz_mono",
-            "barrel": "pst_bar_ext",
-            "stock": "pst_stk_light",
-            "laser": "pst_las_mip",
-            "ammunition": "pst_mag_ext"
-          },
-          "why": "Pocket SMG stability and hipfire spread for tight BR interiors."
-        },
-        "BR_300": {
-          "equipped": {
-            "muzzle": "pst_muz_mono",
-            "barrel": "pst_bar_ext",
-            "stock": "pst_stk_light",
-            "laser": "pst_las_mip",
-            "ammunition": "pst_mag_ext"
-          },
-          "why": "Maximum control and mag size for finishing 300 HP targets up close."
-        }
-      }
+      "perfectBuilds": {}
     },
     {
       "id": "machinepistol",
       "name": "Machine Pistol",
       "class": "Pistol",
       "archetype": "PISTOL",
+      "ecosystem": "vanguard",
       "modelArchetype": "pistol",
       "fireMode": "full-auto",
       "mpTier": "S",
       "brTier": "A",
       "verified": false,
+      "verifiedBuild": false,
+      "attachmentsSource": "ecosystem_fallback",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
         "rpm": 1120,
@@ -7705,49 +5020,21 @@
         "legs": 0.9
       },
       "attachmentPool": "PISTOL",
-      "perfectBuilds": {
-        "MP": {
-          "equipped": {
-            "muzzle": "pst_muz_mono",
-            "barrel": "pst_bar_ext",
-            "laser": "pst_las_mip",
-            "ammunition": "pst_mag_ext",
-            "rear_grip": "pst_grp_stip"
-          },
-          "why": "Snappy emergency secondary with suppressed range and extended mag."
-        },
-        "BR_250": {
-          "equipped": {
-            "muzzle": "pst_muz_mono",
-            "barrel": "pst_bar_ext",
-            "stock": "pst_stk_light",
-            "laser": "pst_las_mip",
-            "ammunition": "pst_mag_ext"
-          },
-          "why": "Pocket SMG stability and hipfire spread for tight BR interiors."
-        },
-        "BR_300": {
-          "equipped": {
-            "muzzle": "pst_muz_mono",
-            "barrel": "pst_bar_ext",
-            "stock": "pst_stk_light",
-            "laser": "pst_las_mip",
-            "ammunition": "pst_mag_ext"
-          },
-          "why": "Maximum control and mag size for finishing 300 HP targets up close."
-        }
-      }
+      "perfectBuilds": {}
     },
     {
       "id": "deagle",
       "name": ".50 GS",
       "class": "Pistol",
       "archetype": "PISTOL",
+      "ecosystem": "mw19",
       "modelArchetype": "pistol",
       "fireMode": "full-auto",
       "mpTier": "A",
       "brTier": "B",
       "verified": false,
+      "verifiedBuild": false,
+      "attachmentsSource": "ecosystem_fallback",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
         "rpm": 220,
@@ -7786,49 +5073,21 @@
         "legs": 0.9
       },
       "attachmentPool": "PISTOL",
-      "perfectBuilds": {
-        "MP": {
-          "equipped": {
-            "muzzle": "pst_muz_mono",
-            "barrel": "pst_bar_ext",
-            "laser": "pst_las_mip",
-            "ammunition": "pst_mag_ext",
-            "rear_grip": "pst_grp_stip"
-          },
-          "why": "Snappy emergency secondary with suppressed range and extended mag."
-        },
-        "BR_250": {
-          "equipped": {
-            "muzzle": "pst_muz_mono",
-            "barrel": "pst_bar_ext",
-            "stock": "pst_stk_light",
-            "laser": "pst_las_mip",
-            "ammunition": "pst_mag_ext"
-          },
-          "why": "Pocket SMG stability and hipfire spread for tight BR interiors."
-        },
-        "BR_300": {
-          "equipped": {
-            "muzzle": "pst_muz_mono",
-            "barrel": "pst_bar_ext",
-            "stock": "pst_stk_light",
-            "laser": "pst_las_mip",
-            "ammunition": "pst_mag_ext"
-          },
-          "why": "Maximum control and mag size for finishing 300 HP targets up close."
-        }
-      }
+      "perfectBuilds": {}
     },
     {
       "id": "dobvra",
       "name": "Dobvra",
       "class": "Pistol",
       "archetype": "PISTOL",
+      "ecosystem": "vanguard",
       "modelArchetype": "pistol",
       "fireMode": "full-auto",
       "mpTier": "S",
       "brTier": "A",
       "verified": false,
+      "verifiedBuild": false,
+      "attachmentsSource": "ecosystem_fallback",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
         "rpm": 860,
@@ -7867,49 +5126,21 @@
         "legs": 0.9
       },
       "attachmentPool": "PISTOL",
-      "perfectBuilds": {
-        "MP": {
-          "equipped": {
-            "muzzle": "pst_muz_mono",
-            "barrel": "pst_bar_ext",
-            "laser": "pst_las_mip",
-            "ammunition": "pst_mag_ext",
-            "rear_grip": "pst_grp_stip"
-          },
-          "why": "Snappy emergency secondary with suppressed range and extended mag."
-        },
-        "BR_250": {
-          "equipped": {
-            "muzzle": "pst_muz_mono",
-            "barrel": "pst_bar_ext",
-            "stock": "pst_stk_light",
-            "laser": "pst_las_mip",
-            "ammunition": "pst_mag_ext"
-          },
-          "why": "Pocket SMG stability and hipfire spread for tight BR interiors."
-        },
-        "BR_300": {
-          "equipped": {
-            "muzzle": "pst_muz_mono",
-            "barrel": "pst_bar_ext",
-            "stock": "pst_stk_light",
-            "laser": "pst_las_mip",
-            "ammunition": "pst_mag_ext"
-          },
-          "why": "Maximum control and mag size for finishing 300 HP targets up close."
-        }
-      }
+      "perfectBuilds": {}
     },
     {
       "id": "renetti",
       "name": "Renetti",
       "class": "Pistol",
       "archetype": "PISTOL",
+      "ecosystem": "classic_codm",
       "modelArchetype": "pistol",
       "fireMode": "full-auto",
       "mpTier": "A",
       "brTier": "B",
       "verified": false,
+      "verifiedBuild": false,
+      "attachmentsSource": "ecosystem_fallback",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
         "rpm": 580,
@@ -7948,49 +5179,21 @@
         "legs": 0.9
       },
       "attachmentPool": "PISTOL",
-      "perfectBuilds": {
-        "MP": {
-          "equipped": {
-            "muzzle": "pst_muz_mono",
-            "barrel": "pst_bar_ext",
-            "laser": "pst_las_mip",
-            "ammunition": "pst_mag_ext",
-            "rear_grip": "pst_grp_stip"
-          },
-          "why": "Snappy emergency secondary with suppressed range and extended mag."
-        },
-        "BR_250": {
-          "equipped": {
-            "muzzle": "pst_muz_mono",
-            "barrel": "pst_bar_ext",
-            "stock": "pst_stk_light",
-            "laser": "pst_las_mip",
-            "ammunition": "pst_mag_ext"
-          },
-          "why": "Pocket SMG stability and hipfire spread for tight BR interiors."
-        },
-        "BR_300": {
-          "equipped": {
-            "muzzle": "pst_muz_mono",
-            "barrel": "pst_bar_ext",
-            "stock": "pst_stk_light",
-            "laser": "pst_las_mip",
-            "ammunition": "pst_mag_ext"
-          },
-          "why": "Maximum control and mag size for finishing 300 HP targets up close."
-        }
-      }
+      "perfectBuilds": {}
     },
     {
       "id": "mw11",
       "name": "MW11",
       "class": "Pistol",
       "archetype": "PISTOL",
+      "ecosystem": "classic_codm",
       "modelArchetype": "pistol",
       "fireMode": "full-auto",
       "mpTier": "B",
       "brTier": "C",
       "verified": false,
+      "verifiedBuild": false,
+      "attachmentsSource": "ecosystem_fallback",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
         "rpm": 480,
@@ -8029,49 +5232,21 @@
         "legs": 0.9
       },
       "attachmentPool": "PISTOL",
-      "perfectBuilds": {
-        "MP": {
-          "equipped": {
-            "muzzle": "pst_muz_mono",
-            "barrel": "pst_bar_ext",
-            "laser": "pst_las_mip",
-            "ammunition": "pst_mag_ext",
-            "rear_grip": "pst_grp_stip"
-          },
-          "why": "Snappy emergency secondary with suppressed range and extended mag."
-        },
-        "BR_250": {
-          "equipped": {
-            "muzzle": "pst_muz_mono",
-            "barrel": "pst_bar_ext",
-            "stock": "pst_stk_light",
-            "laser": "pst_las_mip",
-            "ammunition": "pst_mag_ext"
-          },
-          "why": "Pocket SMG stability and hipfire spread for tight BR interiors."
-        },
-        "BR_300": {
-          "equipped": {
-            "muzzle": "pst_muz_mono",
-            "barrel": "pst_bar_ext",
-            "stock": "pst_stk_light",
-            "laser": "pst_las_mip",
-            "ammunition": "pst_mag_ext"
-          },
-          "why": "Maximum control and mag size for finishing 300 HP targets up close."
-        }
-      }
+      "perfectBuilds": {}
     },
     {
       "id": "j358",
       "name": "J358",
       "class": "Pistol",
       "archetype": "PISTOL",
+      "ecosystem": "classic_codm",
       "modelArchetype": "pistol",
       "fireMode": "full-auto",
       "mpTier": "B",
       "brTier": "C",
       "verified": false,
+      "verifiedBuild": false,
+      "attachmentsSource": "ecosystem_fallback",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
         "rpm": 210,
@@ -8110,49 +5285,21 @@
         "legs": 0.9
       },
       "attachmentPool": "PISTOL",
-      "perfectBuilds": {
-        "MP": {
-          "equipped": {
-            "muzzle": "pst_muz_mono",
-            "barrel": "pst_bar_ext",
-            "laser": "pst_las_mip",
-            "ammunition": "pst_mag_ext",
-            "rear_grip": "pst_grp_stip"
-          },
-          "why": "Snappy emergency secondary with suppressed range and extended mag."
-        },
-        "BR_250": {
-          "equipped": {
-            "muzzle": "pst_muz_mono",
-            "barrel": "pst_bar_ext",
-            "stock": "pst_stk_light",
-            "laser": "pst_las_mip",
-            "ammunition": "pst_mag_ext"
-          },
-          "why": "Pocket SMG stability and hipfire spread for tight BR interiors."
-        },
-        "BR_300": {
-          "equipped": {
-            "muzzle": "pst_muz_mono",
-            "barrel": "pst_bar_ext",
-            "stock": "pst_stk_light",
-            "laser": "pst_las_mip",
-            "ammunition": "pst_mag_ext"
-          },
-          "why": "Maximum control and mag size for finishing 300 HP targets up close."
-        }
-      }
+      "perfectBuilds": {}
     },
     {
       "id": "shorty",
       "name": "Shorty",
       "class": "Pistol",
       "archetype": "PISTOL",
+      "ecosystem": "classic_codm",
       "modelArchetype": "shotgun",
       "fireMode": "bolt-action",
       "mpTier": "B",
       "brTier": "B",
       "verified": false,
+      "verifiedBuild": false,
+      "attachmentsSource": "ecosystem_fallback",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
         "rpm": 160,
@@ -8191,38 +5338,7 @@
         "legs": 0.9
       },
       "attachmentPool": "PISTOL",
-      "perfectBuilds": {
-        "MP": {
-          "equipped": {
-            "muzzle": "pst_muz_mono",
-            "barrel": "pst_bar_ext",
-            "laser": "pst_las_mip",
-            "ammunition": "pst_mag_ext",
-            "rear_grip": "pst_grp_stip"
-          },
-          "why": "Snappy emergency secondary with suppressed range and extended mag."
-        },
-        "BR_250": {
-          "equipped": {
-            "muzzle": "pst_muz_mono",
-            "barrel": "pst_bar_ext",
-            "stock": "pst_stk_light",
-            "laser": "pst_las_mip",
-            "ammunition": "pst_mag_ext"
-          },
-          "why": "Pocket SMG stability and hipfire spread for tight BR interiors."
-        },
-        "BR_300": {
-          "equipped": {
-            "muzzle": "pst_muz_mono",
-            "barrel": "pst_bar_ext",
-            "stock": "pst_stk_light",
-            "laser": "pst_las_mip",
-            "ammunition": "pst_mag_ext"
-          },
-          "why": "Maximum control and mag size for finishing 300 HP targets up close."
-        }
-      }
+      "perfectBuilds": {}
     }
   ]
 }

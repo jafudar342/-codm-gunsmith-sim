@@ -44,26 +44,113 @@ export function getEquippedCount(equipped = {}) {
 
 /**
  * Enforce strict 5-attachment limit across the 9 CODM slots (max 1 per slot).
+ * Takes into account any conflicting slots that would be auto-unequipped.
  */
-export function canEquipAttachment(equipped = {}, slot, attachmentId) {
+export function canEquipAttachment(equipped = {}, slot, attachmentId, weapon = null) {
   if (!ATTACHMENT_SLOTS.includes(slot)) {
     return { allowed: false, reason: `Unknown slot: ${slot}` };
   }
   if (!attachmentId) {
     return { allowed: true, reason: '' };
   }
-  // Swapping an already-occupied slot does not increase total count
+  if (weapon) {
+    const pool = weapon.attachments?.[slot] || [];
+    if (!pool.some((a) => a.id === attachmentId)) {
+      return { allowed: false, reason: `Attachment not valid for ${weapon.name}` };
+    }
+  }
   if (equipped[slot]) {
     return { allowed: true, reason: '' };
   }
+  // Check how many existing slots would be auto-unequipped due to conflicts
+  let freed = 0;
+  if (weapon) {
+    const att = weapon.attachments?.[slot]?.find((a) => a.id === attachmentId);
+    const attConflicts = new Set(att?.conflictsWith || []);
+    for (const s of ATTACHMENT_SLOTS) {
+      if (!equipped[s] || s === slot) continue;
+      const other = weapon.attachments?.[s]?.find((a) => a.id === equipped[s]);
+      if (attConflicts.has(s) || (other?.conflictsWith || []).includes(slot)) {
+        freed++;
+      }
+    }
+  }
   const currentCount = getEquippedCount(equipped);
-  if (currentCount >= MAX_ATTACHMENTS) {
+  if (currentCount - freed >= MAX_ATTACHMENTS) {
     return {
       allowed: false,
       reason: `Max ${MAX_ATTACHMENTS}/${MAX_ATTACHMENTS} attachments equipped. Unequip a slot before adding another.`
     };
   }
   return { allowed: true, reason: '' };
+}
+
+/**
+ * Compute map of slots currently locked by an equipped attachment's conflictsWith.
+ * Returns { [blockedSlot]: { bySlot, byName } }
+ */
+export function getSlotConflicts(weapon, equipped = {}) {
+  const locked = {};
+  if (!weapon) return locked;
+  for (const slot of ATTACHMENT_SLOTS) {
+    const id = equipped[slot];
+    if (!id) continue;
+    const att = weapon.attachments?.[slot]?.find((a) => a.id === id);
+    for (const targetSlot of att?.conflictsWith || []) {
+      if (ATTACHMENT_SLOTS.includes(targetSlot)) {
+        locked[targetSlot] = { bySlot: slot, byName: att.name };
+      }
+    }
+  }
+  return locked;
+}
+
+/**
+ * Equip or unequip an attachment while enforcing max-5 and auto-unequipping conflicting slots.
+ */
+export function applyEquipWithConflicts(weapon, equipped = {}, slot, attachmentId) {
+  const check = canEquipAttachment(equipped, slot, attachmentId, weapon);
+  if (!check.allowed) {
+    return { allowed: false, equipped: { ...equipped }, autoUnequipped: [], reason: check.reason };
+  }
+
+  const next = { ...equipped };
+  const autoUnequipped = [];
+
+  if (!attachmentId) {
+    delete next[slot];
+    return { allowed: true, equipped: next, autoUnequipped, reason: '' };
+  }
+
+  const att = weapon?.attachments?.[slot]?.find((a) => a.id === attachmentId);
+  const attConflicts = new Set(att?.conflictsWith || []);
+
+  for (const s of ATTACHMENT_SLOTS) {
+    if (!next[s] || s === slot) continue;
+    const other = weapon?.attachments?.[s]?.find((a) => a.id === next[s]);
+    if (attConflicts.has(s) || (other?.conflictsWith || []).includes(slot)) {
+      delete next[s];
+      autoUnequipped.push(s);
+    }
+  }
+
+  next[slot] = attachmentId;
+  return { allowed: true, equipped: next, autoUnequipped, reason: '' };
+}
+
+/**
+ * Strip any stale, invalid, or conflicting attachment IDs for a given weapon.
+ */
+export function sanitizeEquipped(weapon, equipped = {}) {
+  if (!weapon) return {};
+  let clean = {};
+  for (const slot of ATTACHMENT_SLOTS) {
+    const id = equipped?.[slot];
+    if (!id) continue;
+    const res = applyEquipWithConflicts(weapon, clean, slot, id);
+    if (res.allowed) clean = res.equipped;
+  }
+  return clean;
 }
 
 /**
@@ -99,7 +186,7 @@ export function computeWeaponStats(weapon, equipped = {}) {
     adsTimePct: 0,
     sprintToFirePct: 0,
     reloadTimePct: 0,
-    magSizeAdd: 0,
+    magSizeDelta: 0,
     rpmPct: 0,
     damagePct: 0,
     movementSpeedPct: 0,
@@ -113,18 +200,26 @@ export function computeWeaponStats(weapon, equipped = {}) {
   };
 
   let silenced = false;
+  let magSizeOverride = null;
 
   for (const { attachment } of equippedList) {
     const m = attachment.modifiers || {};
     for (const key of Object.keys(sums)) {
-      if (typeof m[key] === 'number') {
+      if (typeof m[key] === 'number' && Number.isFinite(m[key])) {
         sums[key] += m[key];
       }
+    }
+    if (typeof m.magSizeAdd === 'number' && Number.isFinite(m.magSizeAdd)) {
+      sums.magSizeDelta += m.magSizeAdd;
+    }
+    if (typeof m.magSizeSet === 'number' && Number.isFinite(m.magSizeSet) && m.magSizeSet > 0) {
+      magSizeOverride = Math.round(m.magSizeSet);
     }
     if (m.silenced) silenced = true;
   }
 
   const b = weapon.baseStats;
+  const safeBaseMag = Number.isFinite(Number(b.magSize)) && Number(b.magSize) > 0 ? Math.round(Number(b.magSize)) : 30;
   const baseRanges = weapon.damageRanges.map((r) => ({ ...r }));
 
   const rangeMult = clampMultiplier(sums.rangePct);
@@ -137,17 +232,22 @@ export function computeWeaponStats(weapon, equipped = {}) {
 
   const base = {
     ...b,
+    magSize: safeBaseMag,
     damageRanges: baseRanges,
     firstRangeMeters: baseRanges[0]?.maxMeters ?? 0,
     silenced: false
   };
+
+  const computedMag = magSizeOverride !== null
+    ? magSizeOverride
+    : Math.max(1, Math.round(safeBaseMag + sums.magSizeDelta));
 
   const built = {
     rpm: Math.round(b.rpm * clampMultiplier(sums.rpmPct)),
     adsTimeMs: Math.round(b.adsTimeMs * clampMultiplier(sums.adsTimePct)),
     sprintToFireMs: Math.round(b.sprintToFireMs * clampMultiplier(sums.sprintToFirePct)),
     reloadTimeMs: Math.round(b.reloadTimeMs * clampMultiplier(sums.reloadTimePct)),
-    magSize: Math.max(1, Math.round(b.magSize + sums.magSizeAdd)),
+    magSize: computedMag,
     movementSpeedMs: +(b.movementSpeedMs * clampMultiplier(sums.movementSpeedPct)).toFixed(2),
     adsMovementSpeedMs: +(b.adsMovementSpeedMs * clampMultiplier(sums.adsMovementSpeedPct)).toFixed(2),
     bulletSpeedMs: Math.round(b.bulletSpeedMs * clampMultiplier(sums.bulletSpeedPct)),

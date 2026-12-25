@@ -1,12 +1,47 @@
 {
   "weapons": [
     {
+      "id": "fsshurricane",
+      "name": "FSS Hurricane",
+      "class": "SMG",
+      "archetype": "SMG",
+      "ecosystem": "mw2_mw3",
+      "fireMode": "full-auto",
+      "verified": false,
+      "verifiedBuild": true,
+      "file": "./data/weapons/fsshurricane.json"
+    },
+    {
+      "id": "bal27",
+      "name": "BAL-27",
+      "class": "Assault Rifle",
+      "archetype": "AR",
+      "ecosystem": "mw2_mw3",
+      "fireMode": "full-auto",
+      "verified": false,
+      "verifiedBuild": true,
+      "file": "./data/weapons/bal27.json"
+    },
+    {
+      "id": "switchblade",
+      "name": "Switchblade X9",
+      "class": "SMG",
+      "archetype": "SMG",
+      "ecosystem": "classic_codm",
+      "fireMode": "full-auto",
+      "verified": false,
+      "verifiedBuild": true,
+      "file": "./data/weapons/switchblade.json"
+    },
+    {
       "id": "m13",
       "name": "M13",
       "class": "Assault Rifle",
       "archetype": "AR",
+      "ecosystem": "mw19",
       "fireMode": "full-auto",
       "verified": false,
+      "verifiedBuild": true,
       "file": "./data/weapons/m13.json"
     },
     {
@@ -14,8 +49,10 @@
       "name": "QQ9",
       "class": "SMG",
       "archetype": "SMG",
+      "ecosystem": "mw19",
       "fireMode": "full-auto",
       "verified": false,
+      "verifiedBuild": true,
       "file": "./data/weapons/qq9.json"
     },
     {
@@ -23,9 +60,110 @@
       "name": "DL Q33",
       "class": "Sniper",
       "archetype": "SNIPER",
+      "ecosystem": "classic_codm",
       "fireMode": "bolt-action",
       "verified": false,
+      "verifiedBuild": true,
       "file": "./data/weapons/dlq33.json"
+    },
+    {
+      "id": "drh",
+      "name": "DR-H",
+      "class": "Assault Rifle",
+      "archetype": "AR",
+      "ecosystem": "mw19",
+      "fireMode": "full-auto",
+      "verified": false,
+      "verifiedBuild": true,
+      "file": "./data/weapons/drh.json"
+    },
+    {
+      "id": "hvk30",
+      "name": "HVK-30",
+      "class": "Assault Rifle",
+      "archetype": "AR",
+      "ecosystem": "classic_codm",
+      "fireMode": "full-auto",
+      "verified": false,
+      "verifiedBuild": true,
+      "file": "./data/weapons/hvk30.json"
+    },
+    {
+      "id": "bp50",
+      "name": "BP50",
+      "class": "Assault Rifle",
+      "archetype": "AR",
+      "ecosystem": "vanguard",
+      "fireMode": "full-auto",
+      "verified": false,
+      "verifiedBuild": true,
+      "file": "./data/weapons/bp50.json"
+    },
+    {
+      "id": "uss9",
+      "name": "USS 9",
+      "class": "SMG",
+      "archetype": "SMG",
+      "ecosystem": "mw19",
+      "fireMode": "full-auto",
+      "verified": false,
+      "verifiedBuild": true,
+      "file": "./data/weapons/uss9.json"
+    },
+    {
+      "id": "ak117",
+      "name": "AK117",
+      "class": "Assault Rifle",
+      "archetype": "AR",
+      "ecosystem": "classic_codm",
+      "fireMode": "full-auto",
+      "verified": false,
+      "verifiedBuild": true,
+      "file": "./data/weapons/ak117.json"
+    },
+    {
+      "id": "type19",
+      "name": "Type 19",
+      "class": "Assault Rifle",
+      "archetype": "AR",
+      "ecosystem": "classic_codm",
+      "fireMode": "full-auto",
+      "verified": false,
+      "verifiedBuild": true,
+      "file": "./data/weapons/type19.json"
+    },
+    {
+      "id": "lw3tundra",
+      "name": "LW3-Tundra",
+      "class": "Sniper",
+      "archetype": "SNIPER",
+      "ecosystem": "bocw",
+      "fireMode": "bolt-action",
+      "verified": false,
+      "verifiedBuild": true,
+      "file": "./data/weapons/lw3tundra.json"
+    },
+    {
+      "id": "locus",
+      "name": "Locus",
+      "class": "Sniper",
+      "archetype": "SNIPER",
+      "ecosystem": "classic_codm",
+      "fireMode": "bolt-action",
+      "verified": false,
+      "verifiedBuild": true,
+      "file": "./data/weapons/locus.json"
+    },
+    {
+      "id": "mg42",
+      "name": "MG42",
+      "class": "LMG",
+      "archetype": "LMG",
+      "ecosystem": "vanguard",
+      "fireMode": "full-auto",
+      "verified": false,
+      "verifiedBuild": true,
+      "file": "./data/weapons/mg42.json"
     }
   ]
 }

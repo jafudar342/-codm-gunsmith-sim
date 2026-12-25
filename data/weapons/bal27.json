@@ -1,0 +1,331 @@
+{
+  "id": "bal27",
+  "name": "BAL-27",
+  "class": "Assault Rifle",
+  "archetype": "AR",
+  "ecosystem": "mw2_mw3",
+  "fireMode": "full-auto",
+  "mpTier": "A",
+  "brTier": "A",
+  "verified": false,
+  "verifiedBuild": true,
+  "attachmentsSource": "verified",
+  "patchVersion": "Season 11 (Dec 2026) \u2014 Verified Attachments & Builds (Estimated Stats)",
+  "baseStats": {
+    "rpm": 810,
+    "adsTimeMs": 252,
+    "sprintToFireMs": 145,
+    "reloadTimeMs": 2100,
+    "magSize": 30,
+    "movementSpeedMs": 6.45,
+    "adsMovementSpeedMs": 3.35,
+    "bulletSpeedMs": 660,
+    "adsSpreadScore": 0.4,
+    "hipfireSpreadScore": 2.75,
+    "verticalRecoil": 1.04,
+    "horizontalRecoil": 0.86,
+    "hitFlinch": 0.8
+  },
+  "damageRanges": [
+    {
+      "maxMeters": 20,
+      "damage": 26
+    },
+    {
+      "maxMeters": 36,
+      "damage": 22
+    },
+    {
+      "maxMeters": 999,
+      "damage": 19
+    }
+  ],
+  "hitboxMultipliers": {
+    "head": 1.45,
+    "upperChest": 1.1,
+    "lowerChest": 1.0,
+    "arms": 1.0,
+    "legs": 0.9
+  },
+  "attachments": {
+    "muzzle": [
+      {
+        "id": "bal_muz_silent",
+        "name": "Silentfire XG6",
+        "visualType": "suppressor_long",
+        "pros": [
+          "Silenced",
+          "+20% Damage Range"
+        ],
+        "cons": [
+          "+8% ADS Time"
+        ],
+        "modifiers": {
+          "rangePct": 20,
+          "adsTimePct": 8,
+          "silenced": true
+        }
+      }
+    ],
+    "barrel": [
+      {
+        "id": "bal_bar_prowl",
+        "name": "Prowl-IV Barrel",
+        "visualType": "barrel_silenced",
+        "pros": [
+          "Integrated Suppressor",
+          "+22% Damage Range",
+          "+20% Bullet Speed",
+          "-10% Vertical Recoil"
+        ],
+        "cons": [
+          "+8% ADS Time",
+          "Locks Muzzle Slot"
+        ],
+        "modifiers": {
+          "rangePct": 22,
+          "bulletSpeedPct": 20,
+          "verticalRecoilPct": -10,
+          "adsTimePct": 8,
+          "silenced": true
+        },
+        "conflictsWith": [
+          "muzzle"
+        ]
+      },
+      {
+        "id": "bal_bar_crown",
+        "name": "Crown-H3 Barrel",
+        "visualType": "barrel_long",
+        "pros": [
+          "+30% Damage Range",
+          "+26% Bullet Speed",
+          "-14% Vertical Recoil"
+        ],
+        "cons": [
+          "+14% ADS Time",
+          "-4% Movement Speed"
+        ],
+        "modifiers": {
+          "rangePct": 30,
+          "bulletSpeedPct": 26,
+          "verticalRecoilPct": -14,
+          "adsTimePct": 14,
+          "movementSpeedPct": -4
+        }
+      }
+    ],
+    "optic": [
+      {
+        "id": "bal_opt_cronen",
+        "name": "Cronen Mini Pro",
+        "visualType": "optic_reddot",
+        "pros": [
+          "Clean 1x Sight"
+        ],
+        "cons": [
+          "+2% ADS Time"
+        ],
+        "modifiers": {
+          "adsTimePct": 2
+        }
+      }
+    ],
+    "stock": [
+      {
+        "id": "bal_stk_clarent",
+        "name": "Clarent Light Stock",
+        "visualType": "stock_skeleton",
+        "pros": [
+          "-12% ADS Time",
+          "+14% ADS Strafe",
+          "+4% Movement Speed"
+        ],
+        "cons": [
+          "+10% Vertical Recoil"
+        ],
+        "modifiers": {
+          "adsTimePct": -12,
+          "adsMovementSpeedPct": 14,
+          "movementSpeedPct": 4,
+          "verticalRecoilPct": 10
+        }
+      },
+      {
+        "id": "bal_stk_ardent",
+        "name": "Ardent Tac Stock",
+        "visualType": "stock_heavy",
+        "pros": [
+          "-14% Vertical Recoil",
+          "-16% Hit Flinch"
+        ],
+        "cons": [
+          "+7% ADS Time"
+        ],
+        "modifiers": {
+          "verticalRecoilPct": -14,
+          "hitFlinchPct": -16,
+          "adsTimePct": 7
+        }
+      }
+    ],
+    "perk": [
+      {
+        "id": "bal_prk_sleight",
+        "name": "Sleight of Hand",
+        "visualType": "none",
+        "pros": [
+          "-18% Reload Time"
+        ],
+        "cons": [],
+        "modifiers": {
+          "reloadTimePct": -18
+        }
+      }
+    ],
+    "laser": [
+      {
+        "id": "bal_las_razor",
+        "name": "SL Razorhawk Laser Light",
+        "visualType": "laser_green",
+        "pros": [
+          "-10% ADS Time",
+          "-12% ADS Spread"
+        ],
+        "cons": [
+          "Visible ADS Laser"
+        ],
+        "modifiers": {
+          "adsTimePct": -10,
+          "adsSpreadPct": -12
+        }
+      }
+    ],
+    "underbarrel": [
+      {
+        "id": "bal_ub_sharkfin",
+        "name": "FSS Sharkfin 90",
+        "visualType": "grip_angled",
+        "pros": [
+          "-14% ADS Spread",
+          "-10% Hit Flinch"
+        ],
+        "cons": [],
+        "modifiers": {
+          "adsSpreadPct": -14,
+          "hitFlinchPct": -10
+        }
+      },
+      {
+        "id": "bal_ub_edge",
+        "name": "Edge-47 Grip",
+        "visualType": "grip_vertical",
+        "pros": [
+          "-15% Vertical Recoil",
+          "-12% Horizontal Recoil"
+        ],
+        "cons": [
+          "+7% ADS Time"
+        ],
+        "modifiers": {
+          "verticalRecoilPct": -15,
+          "horizontalRecoilPct": -12,
+          "adsTimePct": 7
+        }
+      }
+    ],
+    "ammunition": [
+      {
+        "id": "bal_mag_60",
+        "name": "60 Round Mag",
+        "visualType": "mag_extended",
+        "pros": [
+          "60 Round Capacity"
+        ],
+        "cons": [
+          "+7% ADS Time",
+          "+10% Reload Time"
+        ],
+        "modifiers": {
+          "magSizeSet": 60,
+          "adsTimePct": 7,
+          "reloadTimePct": 10
+        }
+      }
+    ],
+    "rear_grip": [
+      {
+        "id": "bal_grp_channel",
+        "name": "Channel-M Grip",
+        "visualType": "grip_tape",
+        "pros": [
+          "-12% ADS Spread",
+          "-8% Vertical Recoil"
+        ],
+        "cons": [
+          "-3% ADS Strafe"
+        ],
+        "modifiers": {
+          "adsSpreadPct": -12,
+          "verticalRecoilPct": -8,
+          "adsMovementSpeedPct": -3
+        }
+      }
+    ]
+  },
+  "perfectBuilds": {
+    "MP": {
+      "verified": true,
+      "equipped": {
+        "barrel": "bal_bar_prowl",
+        "stock": "bal_stk_clarent",
+        "laser": "bal_las_razor",
+        "underbarrel": "bal_ub_sharkfin",
+        "rear_grip": "bal_grp_channel"
+      },
+      "why": "Silenced Prowl-IV Barrel + Clarent Light Stock mobility + SL Razorhawk & Sharkfin 90 laser-tight BSA."
+    },
+    "BR_250": {
+      "verified": true,
+      "equipped": {
+        "barrel": "bal_bar_prowl",
+        "stock": "bal_stk_ardent",
+        "underbarrel": "bal_ub_edge",
+        "ammunition": "bal_mag_60",
+        "rear_grip": "bal_grp_channel"
+      },
+      "why": "60-round beam with integrated suppression and heavy recoil control for BR."
+    },
+    "BR_300": {
+      "verified": true,
+      "equipped": {
+        "barrel": "bal_bar_prowl",
+        "stock": "bal_stk_ardent",
+        "underbarrel": "bal_ub_edge",
+        "ammunition": "bal_mag_60",
+        "rear_grip": "bal_grp_channel"
+      },
+      "why": "60-round Kinetic Overcharger melter with minimal recoil and tight BSA."
+    }
+  },
+  "modelUrl": "./assets/models/archetypes/bullpup.glb",
+  "modelTransform": {
+    "rotationDeg": [
+      0,
+      90,
+      0
+    ],
+    "scale": 0.9,
+    "offset": [
+      -0.15,
+      0,
+      0
+    ]
+  },
+  "modelCredit": {
+    "title": "Burst Assault Rifle (FAMAS)",
+    "author": "Ultra Magnus",
+    "url": "https://sketchfab.com/3d-models/none-6a573c19b8f74595894826f81be50ef7",
+    "license": "CC Attribution"
+  }
+}

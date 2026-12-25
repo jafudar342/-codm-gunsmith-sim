@@ -1,0 +1,328 @@
+{
+  "id": "uss9",
+  "name": "USS 9",
+  "class": "SMG",
+  "archetype": "SMG",
+  "ecosystem": "mw19",
+  "fireMode": "full-auto",
+  "mpTier": "S",
+  "brTier": "S",
+  "verified": false,
+  "verifiedBuild": true,
+  "attachmentsSource": "verified",
+  "patchVersion": "Season 11 (Dec 2026) \u2014 Verified Attachments & Builds (Estimated Stats)",
+  "baseStats": {
+    "rpm": 600,
+    "adsTimeMs": 210,
+    "sprintToFireMs": 115,
+    "reloadTimeMs": 1950,
+    "magSize": 25,
+    "movementSpeedMs": 6.8,
+    "adsMovementSpeedMs": 4.05,
+    "bulletSpeedMs": 580,
+    "adsSpreadScore": 0.42,
+    "hipfireSpreadScore": 2.1,
+    "verticalRecoil": 0.95,
+    "horizontalRecoil": 0.78,
+    "hitFlinch": 0.76
+  },
+  "damageRanges": [
+    {
+      "maxMeters": 18,
+      "damage": 34
+    },
+    {
+      "maxMeters": 32,
+      "damage": 28
+    },
+    {
+      "maxMeters": 999,
+      "damage": 23
+    }
+  ],
+  "hitboxMultipliers": {
+    "head": 1.45,
+    "upperChest": 1.15,
+    "lowerChest": 1.0,
+    "arms": 1.0,
+    "legs": 0.9
+  },
+  "attachments": {
+    "muzzle": [
+      {
+        "id": "uss_muz_mono",
+        "name": "Monolithic Suppressor",
+        "visualType": "suppressor_long",
+        "pros": [
+          "Silenced",
+          "+25% Damage Range"
+        ],
+        "cons": [
+          "+8% ADS Time"
+        ],
+        "modifiers": {
+          "rangePct": 25,
+          "adsTimePct": 8,
+          "silenced": true
+        }
+      }
+    ],
+    "barrel": [
+      {
+        "id": "uss_bar_carbine",
+        "name": "FSS Carbine Pro",
+        "visualType": "barrel_long",
+        "pros": [
+          "+32% Damage Range",
+          "+28% Bullet Speed",
+          "-12% Vertical Recoil",
+          "-10% ADS Spread"
+        ],
+        "cons": [
+          "+10% ADS Time",
+          "-3% Movement Speed"
+        ],
+        "modifiers": {
+          "rangePct": 32,
+          "bulletSpeedPct": 28,
+          "verticalRecoilPct": -12,
+          "adsSpreadPct": -10,
+          "adsTimePct": 10,
+          "movementSpeedPct": -3
+        }
+      }
+    ],
+    "optic": [
+      {
+        "id": "uss_opt_reddot",
+        "name": "Classic Red Dot Sight",
+        "visualType": "optic_reddot",
+        "pros": [
+          "Clean 1x Sight"
+        ],
+        "cons": [
+          "+2% ADS Time"
+        ],
+        "modifiers": {
+          "adsTimePct": 2
+        }
+      }
+    ],
+    "stock": [
+      {
+        "id": "uss_stk_ultra",
+        "name": "Ultralight Hollow",
+        "visualType": "stock_skeleton",
+        "pros": [
+          "-12% ADS Time",
+          "+14% ADS Strafe",
+          "+4% Movement Speed"
+        ],
+        "cons": [
+          "+10% Hit Flinch"
+        ],
+        "modifiers": {
+          "adsTimePct": -12,
+          "adsMovementSpeedPct": 14,
+          "movementSpeedPct": 4,
+          "hitFlinchPct": 10
+        }
+      }
+    ],
+    "perk": [
+      {
+        "id": "uss_prk_sleight",
+        "name": "Sleight of Hand",
+        "visualType": "none",
+        "pros": [
+          "-18% Reload Time"
+        ],
+        "cons": [],
+        "modifiers": {
+          "reloadTimePct": -18
+        }
+      }
+    ],
+    "laser": [
+      {
+        "id": "uss_las_owc",
+        "name": "OWC Laser - Tactical",
+        "visualType": "laser_green",
+        "pros": [
+          "-8% ADS Time",
+          "-12% ADS Spread"
+        ],
+        "cons": [
+          "Visible ADS Laser"
+        ],
+        "modifiers": {
+          "adsTimePct": -8,
+          "adsSpreadPct": -12
+        }
+      }
+    ],
+    "underbarrel": [
+      {
+        "id": "uss_ub_merc",
+        "name": "Merc Foregrip",
+        "visualType": "grip_vertical",
+        "pros": [
+          "-18% Hipfire Spread",
+          "-12% Vertical Recoil"
+        ],
+        "cons": [
+          "+6% ADS Time"
+        ],
+        "modifiers": {
+          "hipfireSpreadPct": -18,
+          "verticalRecoilPct": -12,
+          "adsTimePct": 6
+        }
+      }
+    ],
+    "ammunition": [
+      {
+        "id": "uss_mag_41ae",
+        "name": ".41 AE 32-Round Mags",
+        "visualType": "mag_extended",
+        "pros": [
+          "32 Round .41 AE",
+          "+15% Damage",
+          "+22% Damage Range",
+          "+20% Bullet Speed"
+        ],
+        "cons": [
+          "+6% Vertical Recoil",
+          "+5% ADS Time"
+        ],
+        "modifiers": {
+          "magSizeSet": 32,
+          "damagePct": 15,
+          "rangePct": 22,
+          "bulletSpeedPct": 20,
+          "verticalRecoilPct": 6,
+          "adsTimePct": 5
+        }
+      }
+    ],
+    "rear_grip": [
+      {
+        "id": "uss_grp_gran",
+        "name": "Granulated Grip Tape",
+        "visualType": "grip_tape",
+        "pros": [
+          "-14% ADS Spread"
+        ],
+        "cons": [
+          "-4% ADS Strafe"
+        ],
+        "modifiers": {
+          "adsSpreadPct": -14,
+          "adsMovementSpeedPct": -4
+        }
+      }
+    ]
+  },
+  "perfectBuilds": {
+    "MP": {
+      "verified": true,
+      "equipped": {
+        "muzzle": "uss_muz_mono",
+        "barrel": "uss_bar_carbine",
+        "stock": "uss_stk_ultra",
+        "ammunition": "uss_mag_41ae",
+        "rear_grip": "uss_grp_gran"
+      },
+      "why": "Dominant Season 11 USS 9: .41 AE 32-Round 3-tap range + FSS Carbine Pro + Ultralight Hollow strafe."
+    },
+    "BR_250": {
+      "verified": true,
+      "equipped": {
+        "muzzle": "uss_muz_mono",
+        "barrel": "uss_bar_carbine",
+        "underbarrel": "uss_ub_merc",
+        "ammunition": "uss_mag_41ae",
+        "rear_grip": "uss_grp_gran"
+      },
+      "why": "AR-like mid-range .41 AE lethality with Merc hipfire backup for BR."
+    },
+    "BR_300": {
+      "verified": true,
+      "equipped": {
+        "muzzle": "uss_muz_mono",
+        "barrel": "uss_bar_carbine",
+        "underbarrel": "uss_ub_merc",
+        "ammunition": "uss_mag_41ae",
+        "rear_grip": "uss_grp_gran"
+      },
+      "why": "Top BR hybrid SMG shredding 300 HP Kinetic targets from 0\u201340m."
+    }
+  },
+  "modelUrl": "./assets/models/qq9.glb",
+  "modelTransform": {
+    "rotationDeg": [
+      0,
+      180,
+      0
+    ],
+    "scale": 0.86,
+    "offset": [
+      -0.18,
+      0,
+      0
+    ]
+  },
+  "modelSockets": {
+    "muzzle": [
+      1.26,
+      0.14,
+      0
+    ],
+    "barrel": [
+      1.06,
+      0.14,
+      0
+    ],
+    "optic": [
+      0.16,
+      0.36,
+      0
+    ],
+    "stock": [
+      -1.08,
+      0.06,
+      0
+    ],
+    "perk": [
+      -0.22,
+      0.12,
+      0.12
+    ],
+    "laser": [
+      0.8,
+      0.18,
+      0.13
+    ],
+    "underbarrel": [
+      0.82,
+      -0.08,
+      0
+    ],
+    "ammunition": [
+      0.38,
+      -0.3,
+      0
+    ],
+    "rear_grip": [
+      -0.26,
+      -0.24,
+      0
+    ]
+  },
+  "modelCredit": {
+    "title": "HK MP5 (9mm submachine gun)",
+    "author": "quick_loop",
+    "url": "https://sketchfab.com/3d-models/none-c503d96157614fb78b5953d49e643b78",
+    "license": "CC Attribution"
+  }
+}

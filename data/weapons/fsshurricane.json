@@ -1,0 +1,381 @@
+{
+  "id": "fsshurricane",
+  "name": "FSS Hurricane",
+  "class": "SMG",
+  "archetype": "SMG",
+  "ecosystem": "mw2_mw3",
+  "fireMode": "full-auto",
+  "mpTier": "A",
+  "brTier": "A",
+  "verified": false,
+  "verifiedBuild": true,
+  "attachmentsSource": "verified",
+  "patchVersion": "Season 11 (Dec 2026) \u2014 Verified Attachments & Builds (Estimated Stats)",
+  "baseStats": {
+    "rpm": 750,
+    "adsTimeMs": 220,
+    "sprintToFireMs": 125,
+    "reloadTimeMs": 2150,
+    "magSize": 50,
+    "movementSpeedMs": 6.75,
+    "adsMovementSpeedMs": 3.95,
+    "bulletSpeedMs": 560,
+    "adsSpreadScore": 0.46,
+    "hipfireSpreadScore": 2.15,
+    "verticalRecoil": 0.96,
+    "horizontalRecoil": 0.82,
+    "hitFlinch": 0.78
+  },
+  "damageRanges": [
+    {
+      "maxMeters": 16,
+      "damage": 27
+    },
+    {
+      "maxMeters": 28,
+      "damage": 22
+    },
+    {
+      "maxMeters": 999,
+      "damage": 18
+    }
+  ],
+  "hitboxMultipliers": {
+    "head": 1.4,
+    "upperChest": 1.1,
+    "lowerChest": 1.0,
+    "arms": 1.0,
+    "legs": 0.9
+  },
+  "attachments": {
+    "muzzle": [
+      {
+        "id": "fss_muz_silentfire",
+        "name": "Silentfire XG6",
+        "visualType": "suppressor_long",
+        "pros": [
+          "Silenced",
+          "+20% Damage Range",
+          "+15% Bullet Speed"
+        ],
+        "cons": [
+          "+8% ADS Time"
+        ],
+        "modifiers": {
+          "rangePct": 20,
+          "bulletSpeedPct": 15,
+          "adsTimePct": 8,
+          "silenced": true
+        }
+      },
+      {
+        "id": "fss_muz_xten",
+        "name": "XTEN Ported 290",
+        "visualType": "muzzle_brake",
+        "pros": [
+          "-16% Vertical Recoil",
+          "-8% Horizontal Recoil"
+        ],
+        "cons": [
+          "+6% ADS Time"
+        ],
+        "modifiers": {
+          "verticalRecoilPct": -16,
+          "horizontalRecoilPct": -8,
+          "adsTimePct": 6
+        }
+      }
+    ],
+    "barrel": [
+      {
+        "id": "fss_bar_x7",
+        "name": "FSS-X7 Barrel",
+        "visualType": "barrel_silenced",
+        "pros": [
+          "Integrated Suppressor",
+          "+18% Damage Range",
+          "-10% Vertical Recoil",
+          "+15% Bullet Speed"
+        ],
+        "cons": [
+          "+6% ADS Time",
+          "Locks Muzzle Slot"
+        ],
+        "modifiers": {
+          "rangePct": 18,
+          "verticalRecoilPct": -10,
+          "bulletSpeedPct": 15,
+          "adsTimePct": 6,
+          "silenced": true
+        },
+        "conflictsWith": [
+          "muzzle"
+        ]
+      },
+      {
+        "id": "fss_bar_coldforge",
+        "name": "FTac Coldforge 16\"",
+        "visualType": "barrel_long",
+        "pros": [
+          "+30% Damage Range",
+          "+25% Bullet Speed",
+          "-12% Vertical Recoil"
+        ],
+        "cons": [
+          "+12% ADS Time",
+          "-3% Movement Speed"
+        ],
+        "modifiers": {
+          "rangePct": 30,
+          "bulletSpeedPct": 25,
+          "verticalRecoilPct": -12,
+          "adsTimePct": 12,
+          "movementSpeedPct": -3
+        }
+      }
+    ],
+    "optic": [
+      {
+        "id": "fss_opt_cronen",
+        "name": "Cronen Mini Pro",
+        "visualType": "optic_reddot",
+        "pros": [
+          "Clean 1x Reflex Sight"
+        ],
+        "cons": [
+          "+2% ADS Time"
+        ],
+        "modifiers": {
+          "adsTimePct": 2
+        }
+      }
+    ],
+    "stock": [
+      {
+        "id": "fss_stk_torrent",
+        "name": "Torrent Span-9",
+        "visualType": "stock_skeleton",
+        "pros": [
+          "-10% ADS Time",
+          "+12% ADS Strafe",
+          "-8% Sprint-to-Fire"
+        ],
+        "cons": [
+          "+8% Vertical Recoil"
+        ],
+        "modifiers": {
+          "adsTimePct": -10,
+          "adsMovementSpeedPct": 12,
+          "sprintToFirePct": -8,
+          "verticalRecoilPct": 8
+        }
+      },
+      {
+        "id": "fss_stk_demo",
+        "name": "Demo Quicksilver Collapsed",
+        "visualType": "stock_none",
+        "pros": [
+          "-14% ADS Time",
+          "+5% Movement Speed"
+        ],
+        "cons": [
+          "+14% Vertical Recoil",
+          "+12% Hit Flinch"
+        ],
+        "modifiers": {
+          "adsTimePct": -14,
+          "movementSpeedPct": 5,
+          "verticalRecoilPct": 14,
+          "hitFlinchPct": 12
+        }
+      }
+    ],
+    "perk": [
+      {
+        "id": "fss_prk_sleight",
+        "name": "Sleight of Hand",
+        "visualType": "none",
+        "pros": [
+          "-18% Reload Time"
+        ],
+        "cons": [],
+        "modifiers": {
+          "reloadTimePct": -18
+        }
+      }
+    ],
+    "laser": [
+      {
+        "id": "fss_las_peq",
+        "name": "SZ 1MW PEQ",
+        "visualType": "laser_green",
+        "pros": [
+          "-9% ADS Time",
+          "-12% ADS Spread"
+        ],
+        "cons": [
+          "Visible ADS Laser"
+        ],
+        "modifiers": {
+          "adsTimePct": -9,
+          "adsSpreadPct": -12
+        }
+      },
+      {
+        "id": "fss_las_vlk",
+        "name": "VLK LZR 7mW",
+        "visualType": "laser_red",
+        "pros": [
+          "-16% Sprint-to-Fire",
+          "-20% Hipfire Spread"
+        ],
+        "cons": [
+          "Visible Laser"
+        ],
+        "modifiers": {
+          "sprintToFirePct": -16,
+          "hipfireSpreadPct": -20
+        }
+      }
+    ],
+    "underbarrel": [
+      {
+        "id": "fss_ub_sharkfin",
+        "name": "FSS Sharkfin 90",
+        "visualType": "grip_angled",
+        "pros": [
+          "-14% ADS Spread",
+          "-10% Hit Flinch"
+        ],
+        "cons": [],
+        "modifiers": {
+          "adsSpreadPct": -14,
+          "hitFlinchPct": -10
+        }
+      },
+      {
+        "id": "fss_ub_edge47",
+        "name": "Edge-47 Grip",
+        "visualType": "grip_vertical",
+        "pros": [
+          "-15% Vertical Recoil",
+          "-12% Horizontal Recoil"
+        ],
+        "cons": [
+          "+7% ADS Time"
+        ],
+        "modifiers": {
+          "verticalRecoilPct": -15,
+          "horizontalRecoilPct": -12,
+          "adsTimePct": 7
+        }
+      }
+    ],
+    "ammunition": [
+      {
+        "id": "fss_mag_fast",
+        "name": "50 Round Fast Reload",
+        "visualType": "mag_standard",
+        "pros": [
+          "-16% Reload Time"
+        ],
+        "cons": [],
+        "modifiers": {
+          "magSizeSet": 50,
+          "reloadTimePct": -16
+        }
+      }
+    ],
+    "rear_grip": [
+      {
+        "id": "fss_grp_xten",
+        "name": "XTEN Grip",
+        "visualType": "grip_tape",
+        "pros": [
+          "-8% ADS Time",
+          "-14% Sprint-to-Fire"
+        ],
+        "cons": [
+          "+6% Vertical Recoil"
+        ],
+        "modifiers": {
+          "adsTimePct": -8,
+          "sprintToFirePct": -14,
+          "verticalRecoilPct": 6
+        }
+      },
+      {
+        "id": "fss_grp_phantom",
+        "name": "Phantom Grip",
+        "visualType": "grip_tape",
+        "pros": [
+          "-12% ADS Spread",
+          "-8% Horizontal Recoil"
+        ],
+        "cons": [
+          "-4% ADS Strafe"
+        ],
+        "modifiers": {
+          "adsSpreadPct": -12,
+          "horizontalRecoilPct": -8,
+          "adsMovementSpeedPct": -4
+        }
+      }
+    ]
+  },
+  "perfectBuilds": {
+    "MP": {
+      "verified": true,
+      "equipped": {
+        "barrel": "fss_bar_x7",
+        "stock": "fss_stk_torrent",
+        "laser": "fss_las_peq",
+        "underbarrel": "fss_ub_sharkfin",
+        "rear_grip": "fss_grp_xten"
+      },
+      "why": "Integrated FSS-X7 silence + Torrent Span-9 strafe + XTEN & SZ 1MW PEQ snap with zero BSA penalty."
+    },
+    "BR_250": {
+      "verified": true,
+      "equipped": {
+        "muzzle": "fss_muz_silentfire",
+        "barrel": "fss_bar_coldforge",
+        "laser": "fss_las_vlk",
+        "underbarrel": "fss_ub_edge47",
+        "rear_grip": "fss_grp_phantom"
+      },
+      "why": "Extended Coldforge range + Silentfire XG6 velocity with 50-rd base mag for BR 250 HP."
+    },
+    "BR_300": {
+      "verified": true,
+      "equipped": {
+        "muzzle": "fss_muz_silentfire",
+        "barrel": "fss_bar_coldforge",
+        "laser": "fss_las_vlk",
+        "underbarrel": "fss_ub_edge47",
+        "rear_grip": "fss_grp_phantom"
+      },
+      "why": "Max range, recoil stability, and 50-rd mag capacity for 300 HP Kinetic duels."
+    }
+  },
+  "modelUrl": "./assets/models/archetypes/p90.glb",
+  "modelTransform": {
+    "rotationDeg": [
+      0,
+      0,
+      0
+    ],
+    "scale": 0.9,
+    "offset": [
+      -0.15,
+      0,
+      0
+    ]
+  },
+  "modelCredit": {
+    "title": "FN P90 SMG",
+    "author": "datucarl",
+    "url": "https://sketchfab.com/3d-models/none-39ef289b3e4247f28950cf63b1a175dd",
+    "license": "CC Attribution"
+  }
+}

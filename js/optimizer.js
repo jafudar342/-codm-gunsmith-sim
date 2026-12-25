@@ -272,26 +272,49 @@ export function isExactBuildMatch(eqA = {}, eqB = {}) {
 
 /**
  * Resolve the Reference Perfect Meta Build for a weapon + mode.
- * Uses curated Season Meta build if valid, otherwise falls back to #1 Optimizer build.
+ * Only marks isVerified = true if weapon.verifiedBuild === true AND every single
+ * attachment ID exists on weapon.attachments with zero conflicts.
  */
 export function getReferencePerfectBuild(weapon, mode) {
   const curated = weapon?.perfectBuilds?.[mode.id];
   if (curated?.equipped) {
-    // Verify at least 3 attachment IDs resolve cleanly in weapon.attachments
-    let validCount = 0;
+    const entries = Object.entries(curated.equipped).filter(([, id]) => Boolean(id));
     const cleanEq = {};
-    for (const slot of ATTACHMENT_SLOTS) {
-      const id = curated.equipped[slot];
-      if (id && weapon.attachments?.[slot]?.some((a) => a.id === id)) {
-        cleanEq[slot] = id;
-        validCount++;
+    let allValid = entries.length > 0 && entries.length <= MAX_ATTACHMENTS;
+
+    for (const [slot, id] of entries) {
+      if (!ATTACHMENT_SLOTS.includes(slot)) {
+        allValid = false;
+        break;
+      }
+      const att = weapon.attachments?.[slot]?.find((a) => a.id === id);
+      if (!att) {
+        allValid = false;
+        break;
+      }
+      cleanEq[slot] = id;
+    }
+
+    // Check conflicts between all pairs
+    if (allValid) {
+      for (const [slot, id] of Object.entries(cleanEq)) {
+        const att = weapon.attachments?.[slot]?.find((a) => a.id === id);
+        for (const cSlot of att?.conflictsWith || []) {
+          if (cleanEq[cSlot]) {
+            allValid = false;
+            break;
+          }
+        }
       }
     }
-    if (validCount >= 3) {
+
+    if (allValid) {
+      const isVerified = Boolean(weapon.verifiedBuild === true || curated.verified === true);
       return {
         equipped: cleanEq,
-        why: curated.why || `Curated Season Meta build optimized for ${mode.label}.`,
-        isCurated: true
+        why: curated.why || `Reference ${mode.label} build.`,
+        isCurated: true,
+        isVerified
       };
     }
   }
@@ -300,8 +323,9 @@ export function getReferencePerfectBuild(weapon, mode) {
   const top = optimizeBuilds(weapon, mode, goalId)[0];
   return {
     equipped: top?.equipped || {},
-    why: `Top algorithmic ${mode.label} build balancing TTK, handling, and control.`,
-    isCurated: false
+    why: `Algorithmic ${mode.label} estimate (unverified weapon build).`,
+    isCurated: false,
+    isVerified: false
   };
 }
 
@@ -331,7 +355,10 @@ export function evaluateBuildVerdict(weapon, mode, currentEquipped = {}, distanc
 
   let grade = 'SUBOPTIMAL';
   let gradeClass = 'grade-sub';
-  if (exactMatch || score >= 98) {
+  if (!refBuild.isVerified) {
+    grade = 'COMMUNITY / UNVERIFIED';
+    gradeClass = 'grade-a';
+  } else if (exactMatch || score >= 98) {
     grade = '★ PERFECT META';
     gradeClass = 'grade-perfect';
   } else if (score >= 90) {
@@ -416,7 +443,9 @@ export function evaluateBuildVerdict(weapon, mode, currentEquipped = {}, distanc
   }
 
   return {
-    isPerfect: exactMatch,
+    isPerfect: exactMatch && refBuild.isVerified,
+    isVerifiedBuild: refBuild.isVerified,
+    isExactMatch: exactMatch,
     score,
     grade,
     gradeClass,

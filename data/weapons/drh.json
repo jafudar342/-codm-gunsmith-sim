@@ -1,0 +1,337 @@
+{
+  "id": "drh",
+  "name": "DR-H",
+  "class": "Assault Rifle",
+  "archetype": "AR",
+  "ecosystem": "mw19",
+  "fireMode": "full-auto",
+  "mpTier": "S",
+  "brTier": "A",
+  "verified": false,
+  "verifiedBuild": true,
+  "attachmentsSource": "verified",
+  "patchVersion": "Season 11 (Dec 2026) \u2014 Verified Attachments & Builds (Estimated Stats)",
+  "baseStats": {
+    "rpm": 570,
+    "adsTimeMs": 260,
+    "sprintToFireMs": 145,
+    "reloadTimeMs": 2200,
+    "magSize": 20,
+    "movementSpeedMs": 6.32,
+    "adsMovementSpeedMs": 3.15,
+    "bulletSpeedMs": 680,
+    "adsSpreadScore": 0.4,
+    "hipfireSpreadScore": 2.85,
+    "verticalRecoil": 1.12,
+    "horizontalRecoil": 0.85,
+    "hitFlinch": 0.84
+  },
+  "damageRanges": [
+    {
+      "maxMeters": 22,
+      "damage": 32
+    },
+    {
+      "maxMeters": 36,
+      "damage": 26
+    },
+    {
+      "maxMeters": 999,
+      "damage": 22
+    }
+  ],
+  "hitboxMultipliers": {
+    "head": 1.45,
+    "upperChest": 1.18,
+    "lowerChest": 1.0,
+    "arms": 1.0,
+    "legs": 0.9
+  },
+  "attachments": {
+    "muzzle": [
+      {
+        "id": "drh_muz_tac",
+        "name": "Tactical Suppressor",
+        "visualType": "suppressor_short",
+        "pros": [
+          "Silenced"
+        ],
+        "cons": [
+          "+4% ADS Time"
+        ],
+        "modifiers": {
+          "adsTimePct": 4,
+          "silenced": true
+        }
+      },
+      {
+        "id": "drh_muz_mono",
+        "name": "Monolithic Suppressor",
+        "visualType": "suppressor_long",
+        "pros": [
+          "Silenced",
+          "+25% Damage Range"
+        ],
+        "cons": [
+          "+10% ADS Time",
+          "+8% ADS Spread"
+        ],
+        "modifiers": {
+          "rangePct": 25,
+          "adsTimePct": 10,
+          "adsSpreadPct": 8,
+          "silenced": true
+        }
+      }
+    ],
+    "barrel": [
+      {
+        "id": "drh_bar_ranger",
+        "name": "OWC Ranger",
+        "visualType": "barrel_long",
+        "pros": [
+          "+24% Damage Range",
+          "+20% Bullet Speed",
+          "-10% ADS Spread",
+          "-8% Vertical Recoil"
+        ],
+        "cons": [
+          "+11% ADS Time",
+          "-3% Movement Speed"
+        ],
+        "modifiers": {
+          "rangePct": 24,
+          "bulletSpeedPct": 20,
+          "adsSpreadPct": -10,
+          "verticalRecoilPct": -8,
+          "adsTimePct": 11,
+          "movementSpeedPct": -3
+        }
+      }
+    ],
+    "optic": [
+      {
+        "id": "drh_opt_reddot",
+        "name": "Classic Red Dot Sight",
+        "visualType": "optic_reddot",
+        "pros": [
+          "Clean 1x Sight"
+        ],
+        "cons": [
+          "+3% ADS Time"
+        ],
+        "modifiers": {
+          "adsTimePct": 3
+        }
+      }
+    ],
+    "stock": [
+      {
+        "id": "drh_stk_none",
+        "name": "No Stock",
+        "visualType": "stock_none",
+        "pros": [
+          "-14% ADS Time",
+          "+5% Movement Speed",
+          "+12% ADS Strafe"
+        ],
+        "cons": [
+          "+14% Vertical Recoil",
+          "+12% ADS Spread",
+          "+15% Hit Flinch"
+        ],
+        "modifiers": {
+          "adsTimePct": -14,
+          "movementSpeedPct": 5,
+          "adsMovementSpeedPct": 12,
+          "verticalRecoilPct": 14,
+          "adsSpreadPct": 12,
+          "hitFlinchPct": 15
+        }
+      },
+      {
+        "id": "drh_stk_steady",
+        "name": "RTC Steady Stock",
+        "visualType": "stock_heavy",
+        "pros": [
+          "-12% Vertical Recoil",
+          "-18% Hit Flinch"
+        ],
+        "cons": [
+          "+8% ADS Time"
+        ],
+        "modifiers": {
+          "verticalRecoilPct": -12,
+          "hitFlinchPct": -18,
+          "adsTimePct": 8
+        }
+      }
+    ],
+    "perk": [
+      {
+        "id": "drh_prk_sleight",
+        "name": "Sleight of Hand",
+        "visualType": "none",
+        "pros": [
+          "-18% Reload Time"
+        ],
+        "cons": [],
+        "modifiers": {
+          "reloadTimePct": -18
+        }
+      }
+    ],
+    "laser": [
+      {
+        "id": "drh_las_owc",
+        "name": "OWC Laser - Tactical",
+        "visualType": "laser_green",
+        "pros": [
+          "-8% ADS Time",
+          "-12% ADS Spread"
+        ],
+        "cons": [
+          "Visible ADS Laser"
+        ],
+        "modifiers": {
+          "adsTimePct": -8,
+          "adsSpreadPct": -12
+        }
+      }
+    ],
+    "underbarrel": [
+      {
+        "id": "drh_ub_ranger",
+        "name": "Ranger Foregrip",
+        "visualType": "grip_vertical",
+        "pros": [
+          "-15% Vertical Recoil",
+          "-10% ADS Spread"
+        ],
+        "cons": [
+          "+8% ADS Time"
+        ],
+        "modifiers": {
+          "verticalRecoilPct": -15,
+          "adsSpreadPct": -10,
+          "adsTimePct": 8
+        }
+      }
+    ],
+    "ammunition": [
+      {
+        "id": "drh_mag_25otm",
+        "name": "25 Round OTM Mag",
+        "visualType": "mag_extended",
+        "pros": [
+          "25 Round OTM",
+          "+16% Damage",
+          "Lethal 3-Tap Potential"
+        ],
+        "cons": [
+          "+4% ADS Time",
+          "+8% Vertical Recoil"
+        ],
+        "modifiers": {
+          "magSizeSet": 25,
+          "damagePct": 16,
+          "adsTimePct": 4,
+          "verticalRecoilPct": 8
+        }
+      },
+      {
+        "id": "drh_mag_30otm",
+        "name": "30 Round OTM Mag",
+        "visualType": "mag_extended",
+        "pros": [
+          "30 Round OTM",
+          "+16% Damage"
+        ],
+        "cons": [
+          "+8% ADS Time",
+          "+10% Reload Time",
+          "+8% Vertical Recoil"
+        ],
+        "modifiers": {
+          "magSizeSet": 30,
+          "damagePct": 16,
+          "adsTimePct": 8,
+          "reloadTimePct": 10,
+          "verticalRecoilPct": 8
+        }
+      }
+    ],
+    "rear_grip": [
+      {
+        "id": "drh_grp_gran",
+        "name": "Granulated Grip Tape",
+        "visualType": "grip_tape",
+        "pros": [
+          "-14% ADS Spread"
+        ],
+        "cons": [
+          "-4% ADS Strafe"
+        ],
+        "modifiers": {
+          "adsSpreadPct": -14,
+          "adsMovementSpeedPct": -4
+        }
+      }
+    ]
+  },
+  "perfectBuilds": {
+    "MP": {
+      "verified": true,
+      "equipped": {
+        "muzzle": "drh_muz_tac",
+        "barrel": "drh_bar_ranger",
+        "stock": "drh_stk_none",
+        "ammunition": "drh_mag_25otm",
+        "rear_grip": "drh_grp_gran"
+      },
+      "why": "Iconic 3-tap Ranked MP DR-H: 25 Round OTM + OWC Ranger + Tactical Suppressor + No Stock + Granulated BSA."
+    },
+    "BR_250": {
+      "verified": true,
+      "equipped": {
+        "muzzle": "drh_muz_mono",
+        "barrel": "drh_bar_ranger",
+        "underbarrel": "drh_ub_ranger",
+        "ammunition": "drh_mag_30otm",
+        "rear_grip": "drh_grp_gran"
+      },
+      "why": "30 Round OTM hard-hitting BR beam with extended range."
+    },
+    "BR_300": {
+      "verified": true,
+      "equipped": {
+        "muzzle": "drh_muz_mono",
+        "barrel": "drh_bar_ranger",
+        "underbarrel": "drh_ub_ranger",
+        "ammunition": "drh_mag_30otm",
+        "rear_grip": "drh_grp_gran"
+      },
+      "why": "Max OTM damage + 30-rd sustain to crack 300 HP Kinetic armor."
+    }
+  },
+  "modelUrl": "./assets/models/archetypes/scar.glb",
+  "modelTransform": {
+    "rotationDeg": [
+      0,
+      0,
+      0
+    ],
+    "scale": 0.9,
+    "offset": [
+      -0.15,
+      0,
+      0
+    ]
+  },
+  "modelCredit": {
+    "title": "FN SCAR MK-17 Rifle",
+    "author": "Socksthecat",
+    "url": "https://sketchfab.com/3d-models/none-8b6d05a9f7ca464fac840b37e8e9e144",
+    "license": "CC Attribution"
+  }
+}

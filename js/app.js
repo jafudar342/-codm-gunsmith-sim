@@ -6,6 +6,9 @@ import {
   HITBOXES,
   getEquippedCount,
   canEquipAttachment,
+  getSlotConflicts,
+  applyEquipWithConflicts,
+  sanitizeEquipped,
   computeWeaponStats,
   computeBallisticsAtDistance,
   computeTtkCurve,
@@ -82,6 +85,7 @@ const state = {
   armoryClass: 'ALL',
   armoryTier: 'ALL',
   armorySearch: '',
+  armoryScope: 'verified', // 'verified' | 'all'
   metaIntelMode: 'mp',
   rangeSubMode: 'free', // 'free' | 'drill' | 'spray'
   rangeBehavior: 'static', // 'static' | 'strafe' | 'peek' | 'popup'
@@ -294,13 +298,10 @@ function getCurrentWeapon() {
 
 function getEffectiveEquipped() {
   if (!state.hoverPreview) return state.equipped;
+  const weapon = getCurrentWeapon();
   const { slot, attachmentId } = state.hoverPreview;
-  const check = canEquipAttachment(state.equipped, slot, attachmentId);
-  if (!check.allowed) return state.equipped;
-  const copy = { ...state.equipped };
-  if (attachmentId) copy[slot] = attachmentId;
-  else delete copy[slot];
-  return copy;
+  const res = applyEquipWithConflicts(weapon, state.equipped, slot, attachmentId);
+  return res.allowed ? res.equipped : state.equipped;
 }
 
 async function fetchJson(relPath) {
@@ -324,8 +325,12 @@ async function loadWeapon(weaponId) {
       if (!catEntry) throw new Error(`Unknown weapon: ${weaponId}`);
 
       const resolved = JSON.parse(JSON.stringify(catEntry));
-      // Attach shared class attachment pool
-      resolved.attachments = state.attachmentsPools[resolved.attachmentPool || resolved.archetype] || {};
+      // Attach ecosystem-appropriate attachment pool (never stamp RTC/OWC onto BOCW/Vanguard/MW2-3)
+      const ecoKey = resolved.ecosystem || 'classic_codm';
+      const classKey = resolved.attachmentPool || resolved.archetype || 'AR';
+      const ecoPools = state.attachmentsPools.ecosystems?.[ecoKey] || state.attachmentsPools.ecosystems?.classic_codm || {};
+      resolved.attachments = ecoPools[classKey] || ecoPools.AR || {};
+      resolved.attachmentsSource = resolved.attachmentsSource || 'ecosystem_fallback';
 
       // Map real PBR .glb model from dedicated models or archetypes manifest
       const archId = resolved.modelArchetype || 'm13';
@@ -405,24 +410,37 @@ function updateCalloutContent() {
   if (!weapon) return;
   const count = getEquippedCount(state.equipped);
   const atLimit = count >= MAX_ATTACHMENTS;
+  const conflicts = getSlotConflicts(weapon, state.equipped);
 
   for (const slot of ATTACHMENT_SLOTS) {
     const chip = calloutNodes[slot];
     const svgObj = calloutSvgEls[slot];
     if (!chip || !svgObj) continue;
 
-    const eqId = state.equipped[slot];
     const pool = weapon.attachments?.[slot] || [];
+    const hasOptions = pool.length > 0;
+    chip.classList.toggle('hidden', !hasOptions);
+    if (!hasOptions) {
+      svgObj.line.style.display = 'none';
+      svgObj.dot.style.display = 'none';
+      continue;
+    }
+
+    const eqId = state.equipped[slot];
     const eqObj = pool.find((a) => a.id === eqId);
+    const conflict = conflicts[slot];
     const isLocked = atLimit && !eqId;
     const isActive = state.activeSlot === slot;
 
     chip.classList.toggle('equipped', Boolean(eqObj));
     chip.classList.toggle('active', isActive);
     chip.classList.toggle('locked', isLocked);
+    chip.classList.toggle('conflict-locked', Boolean(conflict));
 
     chip.querySelector('.callout-att-name').textContent = eqObj
       ? eqObj.name
+      : conflict
+      ? `LOCKED BY ${SLOT_LABELS[conflict.bySlot].toUpperCase()}`
       : isLocked
       ? 'Locked (5/5)'
       : '+ Empty';
@@ -431,9 +449,11 @@ function updateCalloutContent() {
       ? '#38bdf8'
       : eqObj
       ? 'rgba(245, 185, 59, 0.8)'
+      : conflict
+      ? 'rgba(239, 68, 68, 0.55)'
       : 'rgba(148, 163, 184, 0.4)';
     svgObj.line.setAttribute('stroke', strokeColor);
-    svgObj.dot.setAttribute('fill', isActive ? '#38bdf8' : eqObj ? '#f5b93b' : '#94a3b8');
+    svgObj.dot.setAttribute('fill', isActive ? '#38bdf8' : eqObj ? '#f5b93b' : conflict ? '#ef4444' : '#94a3b8');
   }
 }
 
@@ -458,7 +478,7 @@ function handleAnchorsProjected(projected, width, height) {
     const svgObj = calloutSvgEls[slot];
     if (!pt || !chip || !svgObj) continue;
 
-    if (!pt.visible) {
+    if (!pt.visible || chip.classList.contains('hidden')) {
       chip.style.display = 'none';
       svgObj.line.style.display = 'none';
       svgObj.dot.style.display = 'none';
@@ -497,14 +517,22 @@ const SHORT_SLOT_LABELS = {
 };
 
 function renderMobileSlotStrip() {
+  const weapon = getCurrentWeapon();
+  if (!weapon) return;
   const count = getEquippedCount(state.equipped);
+  const conflicts = getSlotConflicts(weapon, state.equipped);
   els.mobSlotCount.textContent = `${count}/${MAX_ATTACHMENTS}`;
   els.mobSlotChips.innerHTML = '';
   for (const slot of ATTACHMENT_SLOTS) {
+    const pool = weapon.attachments?.[slot] || [];
+    if (pool.length === 0) continue;
     const isEq = Boolean(state.equipped[slot]);
+    const conflict = conflicts[slot];
     const btn = document.createElement('button');
-    btn.className = `mob-slot-chip ${isEq ? 'equipped' : ''}`;
-    btn.innerHTML = `${isEq ? '<span class="mob-slot-dot"></span>' : ''}<span>${SHORT_SLOT_LABELS[slot] || SLOT_LABELS[slot]}</span>`;
+    btn.className = `mob-slot-chip ${isEq ? 'equipped' : ''} ${conflict ? 'conflict-locked' : ''}`;
+    const label = conflict ? `${SHORT_SLOT_LABELS[slot]} 🔒` : SHORT_SLOT_LABELS[slot] || SLOT_LABELS[slot];
+    btn.innerHTML = `${isEq ? '<span class="mob-slot-dot"></span>' : ''}<span>${label}</span>`;
+    btn.title = conflict ? `Locked by ${SLOT_LABELS[conflict.bySlot]}` : SLOT_LABELS[slot];
     btn.addEventListener('click', () => openSlotTray(slot));
     els.mobSlotChips.appendChild(btn);
   }
@@ -552,6 +580,7 @@ function renderAttachmentTray() {
 
   els.trayQuickSlots.innerHTML = '';
   for (const s of ATTACHMENT_SLOTS) {
+    if ((weapon.attachments?.[s] || []).length === 0) continue;
     const qbtn = document.createElement('button');
     qbtn.className = `qslot-btn ${state.equipped[s] ? 'equipped' : ''} ${s === slot ? 'active' : ''}`;
     qbtn.textContent = SLOT_LABELS[s];
@@ -600,17 +629,21 @@ function renderAttachmentTray() {
 }
 
 function handleEquip(slot, attachmentId) {
-  const check = canEquipAttachment(state.equipped, slot, attachmentId);
-  if (!check.allowed) {
-    els.limitWarning.textContent = check.reason;
+  const weapon = getCurrentWeapon();
+  const res = applyEquipWithConflicts(weapon, state.equipped, slot, attachmentId);
+  if (!res.allowed) {
+    els.limitWarning.textContent = res.reason;
     els.limitWarning.classList.remove('hidden');
-    showToast(check.reason);
+    showToast(res.reason);
     return;
   }
 
   els.limitWarning.classList.add('hidden');
-  if (!attachmentId) delete state.equipped[slot];
-  else state.equipped[slot] = attachmentId;
+  state.equipped = res.equipped;
+  if (res.autoUnequipped.length > 0) {
+    const names = res.autoUnequipped.map((s) => SLOT_LABELS[s]).join(', ');
+    showToast(`Auto-unequipped ${names} (conflicts with ${SLOT_LABELS[slot]})`);
+  }
 
   renderAll();
   if (state.activeSlot) renderAttachmentTray();
@@ -633,7 +666,11 @@ function renderTelemetryAndVerdict() {
   els.verdictGradeBadge.textContent = verdict.grade;
   els.verdictScore.textContent = `${verdict.score}%`;
 
-  if (verdict.isPerfect) {
+  if (!verdict.isVerifiedBuild) {
+    els.verdictTitle.textContent = `COMMUNITY / UNVERIFIED BUILD (${mode.shortLabel})`;
+    els.verdictDetails.innerHTML = `<span>${verdict.summary}</span>`;
+    els.btnApplyPerfect.classList.toggle('hidden', verdict.isExactMatch);
+  } else if (verdict.isPerfect) {
     els.verdictTitle.textContent = `★ PERFECT BUILD — Optimal for ${mode.label}`;
     els.verdictDetails.innerHTML = `<span>${verdict.summary}</span>`;
     els.btnApplyPerfect.classList.add('hidden');
@@ -870,17 +907,27 @@ function renderArmoryModal() {
   const q = state.armorySearch.trim().toLowerCase();
   const tierKey = state.currentModeId === 'MP' ? 'mpTier' : 'brTier';
 
-  const filtered = state.catalog.filter((w) => {
-    if (state.armoryClass !== 'ALL' && w.archetype !== state.armoryClass) return false;
-    if (state.armoryTier !== 'ALL' && w[tierKey] !== state.armoryTier) return false;
-    if (q && !w.name.toLowerCase().includes(q) && !w.class.toLowerCase().includes(q)) return false;
-    return true;
-  });
+  const filtered = state.catalog
+    .filter((w) => {
+      const isVerified = Boolean(state.weaponOverridesIndex[w.id]?.verifiedBuild);
+      if (state.armoryScope === 'verified' && !isVerified) return false;
+      if (state.armoryClass !== 'ALL' && w.archetype !== state.armoryClass) return false;
+      if (state.armoryTier !== 'ALL' && w[tierKey] !== state.armoryTier) return false;
+      if (q && !w.name.toLowerCase().includes(q) && !w.class.toLowerCase().includes(q)) return false;
+      return true;
+    })
+    .sort((a, b) => {
+      const va = state.weaponOverridesIndex[a.id]?.verifiedBuild ? 1 : 0;
+      const vb = state.weaponOverridesIndex[b.id]?.verifiedBuild ? 1 : 0;
+      if (va !== vb) return vb - va;
+      return a.name.localeCompare(b.name);
+    });
 
   els.armoryCountTag.textContent = `${filtered.length} / ${state.catalog.length} WEAPONS`;
 
   els.armoryWeaponGrid.innerHTML = '';
   for (const w of filtered) {
+    const isVerified = Boolean(state.weaponOverridesIndex[w.id]?.verifiedBuild);
     const card = document.createElement('button');
     card.className = `armory-gun-card ${w.id === state.currentWeaponId ? 'selected' : ''}`;
     card.innerHTML = `
@@ -888,16 +935,20 @@ function renderArmoryModal() {
         <span class="meta-gun-name">${w.name}</span>
         <span class="tier-pill tier-${w[tierKey] || 'B'}">${state.currentModeId === 'MP' ? 'MP' : 'BR'} ${w[tierKey] || 'B'}</span>
       </div>
-      <div class="micro-label">${w.class}</div>
+      <div class="meta-gun-head">
+        <span class="micro-label">${w.class}</span>
+        ${isVerified ? '<span class="verified-chip">✓ VERIFIED</span>' : ''}
+      </div>
       <div class="armory-gun-stats">
         <span>${w.baseStats.rpm} RPM</span>
         <span>DMG ${w.damageRanges[0].damage}</span>
-        <span>${w.baseStats.adsTimeMs}ms</span>
+        <span>MAG ${w.baseStats.magSize}</span>
       </div>
     `;
     card.addEventListener('click', async () => {
-      await loadWeapon(w.id);
       state.equipped = {};
+      state.hoverPreview = null;
+      await loadWeapon(w.id);
       closeSlotTray();
       els.armoryModal.classList.add('hidden');
       renderAll();
@@ -1352,6 +1403,14 @@ function bindEvents() {
     });
   });
 
+  document.querySelectorAll('[data-armory-scope]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      state.armoryScope = btn.dataset.armoryScope;
+      document.querySelectorAll('[data-armory-scope]').forEach((b) => b.classList.toggle('active', b === btn));
+      renderArmoryModal();
+    });
+  });
+
   // Meta Intel MP / BR Filter
   document.querySelectorAll('[data-meta-mode]').forEach((btn) => {
     btn.addEventListener('click', () => {
@@ -1711,7 +1770,7 @@ async function init() {
 
     state.modes = modesData.modes || [];
     state.catalog = catalogData.weapons || [];
-    state.attachmentsPools = poolsData.pools || {};
+    state.attachmentsPools = poolsData || {};
     state.archetypesManifest = archData.archetypes || {};
     state.attachmentModelsManifest = attManifestData || { attachments: {} };
     state.metaFeed = metaData;
@@ -1736,6 +1795,7 @@ async function init() {
     }
 
     await loadWeapon(state.currentWeaponId);
+    state.equipped = sanitizeEquipped(getCurrentWeapon(), state.equipped);
 
     const mode = getCurrentMode();
     state.distanceMeters = mode.defaultRange;

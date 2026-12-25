@@ -1,0 +1,350 @@
+{
+  "id": "type19",
+  "name": "Type 19",
+  "class": "Assault Rifle",
+  "archetype": "AR",
+  "ecosystem": "classic_codm",
+  "fireMode": "full-auto",
+  "mpTier": "S",
+  "brTier": "S",
+  "verified": false,
+  "verifiedBuild": true,
+  "attachmentsSource": "verified",
+  "patchVersion": "Season 11 (Dec 2026) \u2014 Verified Attachments & Builds (Estimated Stats)",
+  "baseStats": {
+    "rpm": 750,
+    "adsTimeMs": 255,
+    "sprintToFireMs": 140,
+    "reloadTimeMs": 2050,
+    "magSize": 32,
+    "movementSpeedMs": 6.45,
+    "adsMovementSpeedMs": 3.35,
+    "bulletSpeedMs": 690,
+    "adsSpreadScore": 0.36,
+    "hipfireSpreadScore": 2.7,
+    "verticalRecoil": 0.95,
+    "horizontalRecoil": 0.8,
+    "hitFlinch": 0.76
+  },
+  "damageRanges": [
+    {
+      "maxMeters": 23,
+      "damage": 27
+    },
+    {
+      "maxMeters": 40,
+      "damage": 23
+    },
+    {
+      "maxMeters": 999,
+      "damage": 20
+    }
+  ],
+  "hitboxMultipliers": {
+    "head": 1.48,
+    "upperChest": 1.15,
+    "lowerChest": 1.0,
+    "arms": 1.0,
+    "legs": 0.9
+  },
+  "attachments": {
+    "muzzle": [
+      {
+        "id": "t19_muz_north",
+        "name": "North-Industry Heavy Suppressor",
+        "visualType": "suppressor_long",
+        "pros": [
+          "Silenced",
+          "+20% Damage Range",
+          "-10% Vertical Recoil"
+        ],
+        "cons": [
+          "+7% ADS Time"
+        ],
+        "modifiers": {
+          "rangePct": 20,
+          "verticalRecoilPct": -10,
+          "adsTimePct": 7,
+          "silenced": true
+        }
+      }
+    ],
+    "barrel": [
+      {
+        "id": "t19_bar_long",
+        "name": "Accurate/Supportive Long Barrel",
+        "visualType": "barrel_long",
+        "pros": [
+          "+30% Damage Range",
+          "+28% Bullet Speed",
+          "-12% ADS Spread",
+          "-10% Vertical Recoil"
+        ],
+        "cons": [
+          "+10% ADS Time",
+          "-3% Movement Speed"
+        ],
+        "modifiers": {
+          "rangePct": 30,
+          "bulletSpeedPct": 28,
+          "adsSpreadPct": -12,
+          "verticalRecoilPct": -10,
+          "adsTimePct": 10,
+          "movementSpeedPct": -3
+        }
+      }
+    ],
+    "optic": [
+      {
+        "id": "t19_opt_reddot",
+        "name": "Classic Red Dot Sight",
+        "visualType": "optic_reddot",
+        "pros": [
+          "Clean 1x Sight"
+        ],
+        "cons": [
+          "+2% ADS Time"
+        ],
+        "modifiers": {
+          "adsTimePct": 2
+        }
+      }
+    ],
+    "stock": [
+      {
+        "id": "t19_stk_agile",
+        "name": "Agile Stock",
+        "visualType": "stock_skeleton",
+        "pros": [
+          "-10% ADS Time",
+          "+14% ADS Strafe"
+        ],
+        "cons": [
+          "+8% Hit Flinch"
+        ],
+        "modifiers": {
+          "adsTimePct": -10,
+          "adsMovementSpeedPct": 14,
+          "hitFlinchPct": 8
+        }
+      }
+    ],
+    "perk": [
+      {
+        "id": "t19_prk_sleight",
+        "name": "Sleight of Hand",
+        "visualType": "none",
+        "pros": [
+          "-18% Reload Time"
+        ],
+        "cons": [],
+        "modifiers": {
+          "reloadTimePct": -18
+        }
+      }
+    ],
+    "laser": [
+      {
+        "id": "t19_las_tac",
+        "name": "Tactical Laser",
+        "visualType": "laser_green",
+        "pros": [
+          "-8% ADS Time",
+          "-12% ADS Spread"
+        ],
+        "cons": [
+          "Visible ADS Laser"
+        ],
+        "modifiers": {
+          "adsTimePct": -8,
+          "adsSpreadPct": -12
+        }
+      }
+    ],
+    "underbarrel": [
+      {
+        "id": "t19_ub_laserfg",
+        "name": "Laser Integrated Foregrip",
+        "visualType": "grip_vertical",
+        "pros": [
+          "-14% Vertical Recoil",
+          "-12% ADS Spread",
+          "-8% ADS Time"
+        ],
+        "cons": [
+          "Visible Laser",
+          "Locks Laser Slot"
+        ],
+        "modifiers": {
+          "verticalRecoilPct": -14,
+          "adsSpreadPct": -12,
+          "adsTimePct": -8
+        },
+        "conflictsWith": [
+          "laser"
+        ]
+      }
+    ],
+    "ammunition": [
+      {
+        "id": "t19_mag_fast",
+        "name": "Fast Reload Mag",
+        "visualType": "mag_extended",
+        "pros": [
+          "42 Round Fast Reload",
+          "-14% Reload Time"
+        ],
+        "cons": [
+          "+4% ADS Time"
+        ],
+        "modifiers": {
+          "magSizeSet": 42,
+          "reloadTimePct": -14,
+          "adsTimePct": 4
+        }
+      },
+      {
+        "id": "t19_mag_sniper",
+        "name": "Hi-Accuracy Sniper Ammo",
+        "visualType": "mag_extended",
+        "pros": [
+          "15 Round Semi-Auto DMR",
+          "+75% Damage",
+          "+40% Bullet Speed"
+        ],
+        "cons": [
+          "-55% Fire Rate",
+          "+12% ADS Time"
+        ],
+        "modifiers": {
+          "magSizeSet": 15,
+          "damagePct": 75,
+          "bulletSpeedPct": 40,
+          "rpmPct": -55,
+          "adsTimePct": 12
+        }
+      }
+    ],
+    "rear_grip": [
+      {
+        "id": "t19_grp_poly",
+        "name": "Polymer Grip",
+        "visualType": "grip_tape",
+        "pros": [
+          "-14% ADS Spread",
+          "-15% Hit Flinch"
+        ],
+        "cons": [
+          "-3% ADS Strafe"
+        ],
+        "modifiers": {
+          "adsSpreadPct": -14,
+          "hitFlinchPct": -15,
+          "adsMovementSpeedPct": -3
+        }
+      }
+    ]
+  },
+  "perfectBuilds": {
+    "MP": {
+      "verified": true,
+      "equipped": {
+        "muzzle": "t19_muz_north",
+        "barrel": "t19_bar_long",
+        "stock": "t19_stk_agile",
+        "ammunition": "t19_mag_fast",
+        "rear_grip": "t19_grp_poly"
+      },
+      "why": "S-Tier flex AR: North-Industry Heavy Suppressor + Accurate Long Barrel + 42-rd Fast Reload + Polymer Grip."
+    },
+    "BR_250": {
+      "verified": true,
+      "equipped": {
+        "muzzle": "t19_muz_north",
+        "barrel": "t19_bar_long",
+        "underbarrel": "t19_ub_laserfg",
+        "ammunition": "t19_mag_fast",
+        "rear_grip": "t19_grp_poly"
+      },
+      "why": "Zero-recoil BR beam with Laser Integrated Foregrip and 42-round Fast Mag."
+    },
+    "BR_300": {
+      "verified": true,
+      "equipped": {
+        "muzzle": "t19_muz_north",
+        "barrel": "t19_bar_long",
+        "underbarrel": "t19_ub_laserfg",
+        "ammunition": "t19_mag_fast",
+        "rear_grip": "t19_grp_poly"
+      },
+      "why": "Elite 300 HP Kinetic beam combining integrated laser foregrip stability and high bullet velocity."
+    }
+  },
+  "modelUrl": "./assets/models/m13.glb",
+  "modelTransform": {
+    "rotationDeg": [
+      0,
+      90,
+      0
+    ],
+    "scale": 0.92,
+    "offset": [
+      -0.15,
+      0,
+      0
+    ]
+  },
+  "modelSockets": {
+    "muzzle": [
+      1.28,
+      0.14,
+      0
+    ],
+    "barrel": [
+      0.76,
+      0.14,
+      0
+    ],
+    "optic": [
+      -0.36,
+      0.38,
+      0
+    ],
+    "stock": [
+      -1.15,
+      0.06,
+      0
+    ],
+    "perk": [
+      -0.32,
+      0.1,
+      0.12
+    ],
+    "laser": [
+      0.42,
+      0.18,
+      0.14
+    ],
+    "underbarrel": [
+      0.24,
+      -0.06,
+      0
+    ],
+    "ammunition": [
+      -0.18,
+      -0.34,
+      0
+    ],
+    "rear_grip": [
+      -0.68,
+      -0.32,
+      0
+    ]
+  },
+  "modelCredit": {
+    "title": "M4 Carbine",
+    "author": "Nigel",
+    "url": "https://sketchfab.com/3d-models/none-ce0746fc01624e678652784aec9c9cd4",
+    "license": "CC Attribution"
+  }
+}

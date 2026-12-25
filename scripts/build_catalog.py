@@ -243,9 +243,29 @@ HITBOX_BY_CLASS = {
     "PISTOL": {"head": 1.4, "upperChest": 1.1, "lowerChest": 1.0, "arms": 1.0, "legs": 0.9}
 }
 
+# Ecosystem mapping for non-classic CODM weapons (Cold War, Vanguard, MWII/MWIII)
+ECOSYSTEM_MAP = {
+    # Cold War (BOCW)
+    "krig6": "bocw", "ffar1": "bocw", "em2": "bocw", "groza": "bocw", "xm4": "bocw",
+    "grav": "bocw", "mac10": "bocw", "ots9": "bocw", "lapa": "bocw", "ksp45": "bocw",
+    "ppsh41": "bocw", "lw3tundra": "bocw", "zrg20mm": "bocw", "type63": "bocw",
+    # Vanguard
+    "bp50": "vanguard", "mg42": "vanguard", "machinepistol": "vanguard", "dobvra": "vanguard",
+    # MWII / MWIII
+    "fsshurricane": "mw2_mw3", "bal27": "mw2_mw3", "statichv": "mw2_mw3", "iso": "mw2_mw3",
+    "raalmg": "mw2_mw3", "bruenmk9": "mw2_mw3", "ram7": "mw2_mw3", "so14": "mw2_mw3",
+    "lms": "mw2_mw3", "vlkrogue": "mw2_mw3", "vmp": "bocw",
+    # MW19
+    "m13": "mw19", "qq9": "mw19", "drh": "mw19", "uss9": "mw19", "kilo141": "mw19",
+    "grau556": "mw19", "oden": "mw19", "asval": "mw19", "fennec": "mw19", "cx9": "mw19",
+    "striker45": "mw19", "hdr": "mw19", "rytec": "mw19", "spr208": "mw19", "jak12": "mw19",
+    "r90": "mw19", "deagle": "mw19"
+}
+
 weapons = []
 for row in ROSTER:
     wid, name, ckey, clabel, arch, fmode, mp_t, br_t, rpm, dmg1, rng1, ads, mag, bv, vrec, bsa = row
+    eco = ECOSYSTEM_MAP.get(wid, "classic_codm")
     if rng1 >= 999:
         ranges = [{"maxMeters": 999, "damage": dmg1}]
     elif ckey == "SHOTGUN":
@@ -271,11 +291,14 @@ for row in ROSTER:
         "name": name,
         "class": clabel,
         "archetype": ckey,
+        "ecosystem": eco,
         "modelArchetype": arch,
         "fireMode": fmode,
         "mpTier": mp_t,
         "brTier": br_t,
         "verified": False,
+        "verifiedBuild": False,
+        "attachmentsSource": "ecosystem_fallback",
         "patchVersion": "Season 11 (2026) — Placeholder / Estimated Stats",
         "baseStats": {
             "rpm": rpm,
@@ -295,7 +318,7 @@ for row in ROSTER:
         "damageRanges": ranges,
         "hitboxMultipliers": HITBOX_BY_CLASS[ckey],
         "attachmentPool": ckey,
-        "perfectBuilds": CLASS_PERFECT_BUILDS[ckey]
+        "perfectBuilds": {}
     })
 
 OUT_FILE.write_text(json.dumps({"season": "Season 11 (Dec 2026)", "weapons": weapons}, indent=2) + "\n", encoding="utf-8")

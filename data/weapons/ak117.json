@@ -1,0 +1,279 @@
+{
+  "id": "ak117",
+  "name": "AK117",
+  "class": "Assault Rifle",
+  "archetype": "AR",
+  "ecosystem": "classic_codm",
+  "fireMode": "full-auto",
+  "mpTier": "A",
+  "brTier": "S",
+  "verified": false,
+  "verifiedBuild": true,
+  "attachmentsSource": "verified",
+  "patchVersion": "Season 11 (Dec 2026) \u2014 Verified Attachments & Builds (Estimated Stats)",
+  "baseStats": {
+    "rpm": 770,
+    "adsTimeMs": 260,
+    "sprintToFireMs": 148,
+    "reloadTimeMs": 2150,
+    "magSize": 30,
+    "movementSpeedMs": 6.38,
+    "adsMovementSpeedMs": 3.22,
+    "bulletSpeedMs": 680,
+    "adsSpreadScore": 0.38,
+    "hipfireSpreadScore": 2.8,
+    "verticalRecoil": 0.94,
+    "horizontalRecoil": 0.84,
+    "hitFlinch": 0.78
+  },
+  "damageRanges": [
+    {
+      "maxMeters": 22,
+      "damage": 25
+    },
+    {
+      "maxMeters": 38,
+      "damage": 22
+    },
+    {
+      "maxMeters": 999,
+      "damage": 20
+    }
+  ],
+  "hitboxMultipliers": {
+    "head": 1.45,
+    "upperChest": 1.12,
+    "lowerChest": 1.0,
+    "arms": 1.0,
+    "legs": 0.9
+  },
+  "attachments": {
+    "muzzle": [
+      {
+        "id": "ak117_muz_mono",
+        "name": "Monolithic Suppressor",
+        "visualType": "suppressor_long",
+        "pros": [
+          "Silenced",
+          "+25% Damage Range"
+        ],
+        "cons": [
+          "+10% ADS Time",
+          "+8% ADS Spread"
+        ],
+        "modifiers": {
+          "rangePct": 25,
+          "adsTimePct": 10,
+          "adsSpreadPct": 8,
+          "silenced": true
+        }
+      }
+    ],
+    "barrel": [
+      {
+        "id": "ak117_bar_marksman",
+        "name": "OWC Marksman",
+        "visualType": "barrel_long",
+        "pros": [
+          "+35% Damage Range",
+          "+28% Bullet Speed",
+          "-14% Vertical Recoil",
+          "-12% ADS Spread"
+        ],
+        "cons": [
+          "+15% ADS Time",
+          "-4% Movement Speed"
+        ],
+        "modifiers": {
+          "rangePct": 35,
+          "bulletSpeedPct": 28,
+          "verticalRecoilPct": -14,
+          "adsSpreadPct": -12,
+          "adsTimePct": 15,
+          "movementSpeedPct": -4
+        }
+      }
+    ],
+    "optic": [
+      {
+        "id": "ak117_opt_reddot",
+        "name": "Classic Red Dot Sight",
+        "visualType": "optic_reddot",
+        "pros": [
+          "Clean 1x Sight"
+        ],
+        "cons": [
+          "+3% ADS Time"
+        ],
+        "modifiers": {
+          "adsTimePct": 3
+        }
+      }
+    ],
+    "stock": [
+      {
+        "id": "ak117_stk_none",
+        "name": "No Stock",
+        "visualType": "stock_none",
+        "pros": [
+          "-14% ADS Time",
+          "+5% Movement Speed",
+          "+12% ADS Strafe"
+        ],
+        "cons": [
+          "+14% Vertical Recoil",
+          "+12% ADS Spread"
+        ],
+        "modifiers": {
+          "adsTimePct": -14,
+          "movementSpeedPct": 5,
+          "adsMovementSpeedPct": 12,
+          "verticalRecoilPct": 14,
+          "adsSpreadPct": 12
+        }
+      }
+    ],
+    "perk": [
+      {
+        "id": "ak117_prk_sleight",
+        "name": "Sleight of Hand",
+        "visualType": "none",
+        "pros": [
+          "-18% Reload Time"
+        ],
+        "cons": [],
+        "modifiers": {
+          "reloadTimePct": -18
+        }
+      }
+    ],
+    "laser": [
+      {
+        "id": "ak117_las_owc",
+        "name": "OWC Laser - Tactical",
+        "visualType": "laser_green",
+        "pros": [
+          "-8% ADS Time",
+          "-12% ADS Spread"
+        ],
+        "cons": [
+          "Visible ADS Laser"
+        ],
+        "modifiers": {
+          "adsTimePct": -8,
+          "adsSpreadPct": -12
+        }
+      }
+    ],
+    "underbarrel": [
+      {
+        "id": "ak117_ub_ranger",
+        "name": "Ranger Foregrip",
+        "visualType": "grip_vertical",
+        "pros": [
+          "-15% Vertical Recoil",
+          "-10% ADS Spread"
+        ],
+        "cons": [
+          "+8% ADS Time"
+        ],
+        "modifiers": {
+          "verticalRecoilPct": -15,
+          "adsSpreadPct": -10,
+          "adsTimePct": 8
+        }
+      }
+    ],
+    "ammunition": [
+      {
+        "id": "ak117_mag_48",
+        "name": "48 Round Extended Mag",
+        "visualType": "mag_extended",
+        "pros": [
+          "48 Round Capacity"
+        ],
+        "cons": [
+          "+6% ADS Time",
+          "+10% Reload Time"
+        ],
+        "modifiers": {
+          "magSizeSet": 48,
+          "adsTimePct": 6,
+          "reloadTimePct": 10
+        }
+      }
+    ],
+    "rear_grip": [
+      {
+        "id": "ak117_grp_gran",
+        "name": "Granulated Grip Tape",
+        "visualType": "grip_tape",
+        "pros": [
+          "-14% ADS Spread"
+        ],
+        "cons": [
+          "-4% ADS Strafe"
+        ],
+        "modifiers": {
+          "adsSpreadPct": -14,
+          "adsMovementSpeedPct": -4
+        }
+      }
+    ]
+  },
+  "perfectBuilds": {
+    "MP": {
+      "verified": true,
+      "equipped": {
+        "muzzle": "ak117_muz_mono",
+        "barrel": "ak117_bar_marksman",
+        "stock": "ak117_stk_none",
+        "laser": "ak117_las_owc",
+        "ammunition": "ak117_mag_48"
+      },
+      "why": "Snappy No Stock + OWC Laser MP flex build with 48-rd sustain and Marksman range."
+    },
+    "BR_250": {
+      "verified": true,
+      "equipped": {
+        "muzzle": "ak117_muz_mono",
+        "barrel": "ak117_bar_marksman",
+        "laser": "ak117_las_owc",
+        "ammunition": "ak117_mag_48",
+        "rear_grip": "ak117_grp_gran"
+      },
+      "why": "King of BR auto-aim beam: Monolithic + OWC Marksman + 48-rd mag + Granulated BSA."
+    },
+    "BR_300": {
+      "verified": true,
+      "equipped": {
+        "muzzle": "ak117_muz_mono",
+        "barrel": "ak117_bar_marksman",
+        "laser": "ak117_las_owc",
+        "ammunition": "ak117_mag_48",
+        "rear_grip": "ak117_grp_gran"
+      },
+      "why": "Undisputed BR 300 HP Kinetic laser beam with effortless mid-long range tracking."
+    }
+  },
+  "modelUrl": "./assets/models/archetypes/ak.glb",
+  "modelTransform": {
+    "rotationDeg": [
+      0,
+      0,
+      0
+    ],
+    "scale": 0.9,
+    "offset": [
+      -0.15,
+      0,
+      0
+    ]
+  },
+  "modelCredit": {
+    "title": "Assault Rifle / AK-47",
+    "author": "ApfelTV",
+    "url": "https://sketchfab.com/3d-models/none-b85cc2acb3274f45967df708c0b3bf8e",
+    "license": "CC Attribution"
+  }
+}

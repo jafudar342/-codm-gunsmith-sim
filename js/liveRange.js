@@ -100,6 +100,7 @@ export class LiveTargetRange {
   setConfig({ weapon, stats, mode, opticVisual, silenced, subMode, behavior, sensitivity }) {
     const weaponChanged = weapon && (!this.weapon || this.weapon.id !== weapon.id);
     const modeChanged = mode && (!this.mode || this.mode.id !== mode.id);
+    const prevMag = this.stats?.magSize;
 
     if (weapon) this.weapon = weapon;
     if (stats) this.stats = stats;
@@ -110,10 +111,13 @@ export class LiveTargetRange {
     if (behavior) this.behavior = behavior;
     if (typeof sensitivity === 'number') this.sensitivity = sensitivity;
 
+    const safeMag = Number.isFinite(this.stats?.magSize) && this.stats.magSize > 0 ? this.stats.magSize : 30;
     if (weaponChanged || modeChanged || this.targets.length === 0) {
       this.resetRange();
-    } else if (this.stats && this.ammo > this.stats.magSize) {
-      this.ammo = this.stats.magSize;
+    } else if (prevMag !== safeMag || !Number.isFinite(this.ammo)) {
+      this.ammo = safeMag;
+      this.reloading = false;
+      this.reloadElapsed = 0;
     }
     this._emitHud();
   }

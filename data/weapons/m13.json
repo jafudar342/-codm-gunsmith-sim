@@ -3,10 +3,14 @@
   "name": "M13",
   "class": "Assault Rifle",
   "archetype": "AR",
+  "ecosystem": "mw19",
   "fireMode": "full-auto",
+  "mpTier": "A",
+  "brTier": "S",
   "verified": false,
-  "patchVersion": "Placeholder \u2014 awaiting in-game sync",
-  "description": "High-fire-rate tactical assault rifle with strong headshot potential and versatile mid-to-long range customization.",
+  "verifiedBuild": true,
+  "attachmentsSource": "verified",
+  "patchVersion": "Season 11 (Dec 2026) \u2014 Verified Attachments & Builds (Estimated Stats)",
   "baseStats": {
     "rpm": 880,
     "adsTimeMs": 265,
@@ -46,7 +50,7 @@
   "attachments": {
     "muzzle": [
       {
-        "id": "m13_muzzle_monolithic",
+        "id": "m13_muz_mono",
         "name": "Monolithic Suppressor",
         "visualType": "suppressor_long",
         "pros": [
@@ -55,7 +59,7 @@
         ],
         "cons": [
           "+10% ADS Time",
-          "+8% ADS Bullet Spread"
+          "+8% ADS Spread"
         ],
         "modifiers": {
           "rangePct": 25,
@@ -65,63 +69,25 @@
         }
       },
       {
-        "id": "m13_muzzle_tactical",
-        "name": "OWC Light Suppressor",
+        "id": "m13_muz_tac",
+        "name": "Tactical Suppressor",
         "visualType": "suppressor_short",
         "pros": [
-          "Silenced",
-          "-4% Vertical Recoil"
-        ],
-        "cons": [
-          "-15% Damage Range"
-        ],
-        "modifiers": {
-          "rangePct": -15,
-          "verticalRecoilPct": -4,
-          "silenced": true
-        }
-      },
-      {
-        "id": "m13_muzzle_compensator",
-        "name": "OWC Light Compensator",
-        "visualType": "muzzle_brake",
-        "pros": [
-          "-12% Vertical Recoil",
-          "-8% Horizontal Recoil"
-        ],
-        "cons": [
-          "+6% ADS Time",
-          "+5% ADS Bullet Spread"
-        ],
-        "modifiers": {
-          "verticalRecoilPct": -12,
-          "horizontalRecoilPct": -8,
-          "adsTimePct": 6,
-          "adsSpreadPct": 5
-        }
-      },
-      {
-        "id": "m13_muzzle_flashguard",
-        "name": "MIP Light Flash Guard",
-        "visualType": "flash_hider",
-        "pros": [
-          "-10% ADS Bullet Spread",
-          "-8% Hipfire Spread"
+          "Silenced"
         ],
         "cons": [
           "+5% ADS Time"
         ],
         "modifiers": {
-          "adsSpreadPct": -10,
-          "hipfireSpreadPct": -8,
-          "adsTimePct": 5
+          "adsTimePct": 5,
+          "silenced": true
         }
       }
     ],
     "barrel": [
       {
-        "id": "m13_barrel_heavy",
-        "name": "RTC Heavy Long Barrel",
+        "id": "m13_bar_heavy",
+        "name": "Heavy Long Barrel",
         "visualType": "barrel_long",
         "pros": [
           "+35% Damage Range",
@@ -143,26 +109,30 @@
         }
       },
       {
-        "id": "m13_barrel_silenced",
-        "name": "RTC Silenced Barrel",
+        "id": "m13_bar_silencer",
+        "name": "Silencer Barrel",
         "visualType": "barrel_silenced",
         "pros": [
-          "Silenced",
+          "Integrated Suppressor",
           "-8% ADS Time",
           "+10% Bullet Speed"
         ],
         "cons": [
-          "+6% Vertical Recoil"
+          "+6% Vertical Recoil",
+          "Locks Muzzle Slot"
         ],
         "modifiers": {
           "adsTimePct": -8,
           "bulletSpeedPct": 10,
           "verticalRecoilPct": 6,
           "silenced": true
-        }
+        },
+        "conflictsWith": [
+          "muzzle"
+        ]
       },
       {
-        "id": "m13_barrel_mini",
+        "id": "m13_bar_mini",
         "name": "RTC Mini Barrel",
         "visualType": "barrel_short",
         "pros": [
@@ -171,25 +141,23 @@
         ],
         "cons": [
           "-18% Damage Range",
-          "+10% Vertical Recoil",
-          "+12% ADS Spread"
+          "+10% Vertical Recoil"
         ],
         "modifiers": {
           "adsTimePct": -14,
           "movementSpeedPct": 4,
           "rangePct": -18,
-          "verticalRecoilPct": 10,
-          "adsSpreadPct": 12
+          "verticalRecoilPct": 10
         }
       }
     ],
     "optic": [
       {
-        "id": "m13_optic_reddot",
+        "id": "m13_opt_reddot",
         "name": "Classic Red Dot Sight",
         "visualType": "optic_reddot",
         "pros": [
-          "Clean 1x Precision Sight"
+          "Clean 1x Sight"
         ],
         "cons": [
           "+3% ADS Time"
@@ -199,11 +167,11 @@
         }
       },
       {
-        "id": "m13_optic_holo",
+        "id": "m13_opt_holo",
         "name": "Holographic Sight 2",
         "visualType": "optic_holo",
         "pros": [
-          "Clear 1.5x Sight Picture",
+          "1.5x Sight",
           "-4% ADS Spread"
         ],
         "cons": [
@@ -213,33 +181,17 @@
           "adsSpreadPct": -4,
           "adsTimePct": 5
         }
-      },
-      {
-        "id": "m13_optic_tac3x",
-        "name": "3X Tactical Scope 1",
-        "visualType": "optic_scope_mid",
-        "pros": [
-          "3x Long-Range Zoom",
-          "-6% Vertical Recoil"
-        ],
-        "cons": [
-          "+10% ADS Time"
-        ],
-        "modifiers": {
-          "verticalRecoilPct": -6,
-          "adsTimePct": 10
-        }
       }
     ],
     "stock": [
       {
-        "id": "m13_stock_nostock",
+        "id": "m13_stk_none",
         "name": "No Stock",
         "visualType": "stock_none",
         "pros": [
           "-14% ADS Time",
           "+5% Movement Speed",
-          "+12% ADS Movement Speed"
+          "+12% ADS Strafe"
         ],
         "cons": [
           "+14% Vertical Recoil",
@@ -256,7 +208,7 @@
         }
       },
       {
-        "id": "m13_stock_skeleton",
+        "id": "m13_stk_tactical",
         "name": "RTC Assault Tactical",
         "visualType": "stock_skeleton",
         "pros": [
@@ -265,7 +217,7 @@
           "-6% Horizontal Recoil"
         ],
         "cons": [
-          "-6% ADS Movement Speed"
+          "-6% ADS Strafe"
         ],
         "modifiers": {
           "adsSpreadPct": -8,
@@ -273,34 +225,11 @@
           "horizontalRecoilPct": -6,
           "adsMovementSpeedPct": -6
         }
-      },
-      {
-        "id": "m13_stock_steady",
-        "name": "M13 Heavy Stock",
-        "visualType": "stock_heavy",
-        "pros": [
-          "-12% Vertical Recoil",
-          "-10% Horizontal Recoil",
-          "-18% Hit Flinch",
-          "-8% ADS Spread"
-        ],
-        "cons": [
-          "+9% ADS Time",
-          "-10% ADS Movement Speed"
-        ],
-        "modifiers": {
-          "verticalRecoilPct": -12,
-          "horizontalRecoilPct": -10,
-          "hitFlinchPct": -18,
-          "adsSpreadPct": -8,
-          "adsTimePct": 9,
-          "adsMovementSpeedPct": -10
-        }
       }
     ],
     "perk": [
       {
-        "id": "m13_perk_sleight",
+        "id": "m13_prk_sleight",
         "name": "Sleight of Hand",
         "visualType": "none",
         "pros": [
@@ -310,75 +239,23 @@
         "modifiers": {
           "reloadTimePct": -18
         }
-      },
-      {
-        "id": "m13_perk_longshot",
-        "name": "Long Shot",
-        "visualType": "none",
-        "pros": [
-          "+10% Damage Range"
-        ],
-        "cons": [],
-        "modifiers": {
-          "rangePct": 10
-        }
-      },
-      {
-        "id": "m13_perk_tough",
-        "name": "Tough",
-        "visualType": "none",
-        "pros": [
-          "-20% Hit Flinch"
-        ],
-        "cons": [],
-        "modifiers": {
-          "hitFlinchPct": -20
-        }
       }
     ],
     "laser": [
       {
-        "id": "m13_laser_owc",
+        "id": "m13_las_owc",
         "name": "OWC Laser - Tactical",
         "visualType": "laser_green",
         "pros": [
           "-8% ADS Time",
-          "-12% ADS Bullet Spread"
+          "-12% ADS Spread"
         ],
         "cons": [
-          "Visible Laser in ADS"
+          "Visible ADS Laser"
         ],
         "modifiers": {
           "adsTimePct": -8,
           "adsSpreadPct": -12
-        }
-      },
-      {
-        "id": "m13_laser_mip",
-        "name": "MIP Laser 5mW",
-        "visualType": "laser_red",
-        "pros": [
-          "-22% Hipfire Spread",
-          "-18% Sprint-to-Fire"
-        ],
-        "cons": [
-          "Visible Hipfire Laser"
-        ],
-        "modifiers": {
-          "hipfireSpreadPct": -22,
-          "sprintToFirePct": -18
-        }
-      },
-      {
-        "id": "m13_laser_rtc",
-        "name": "RTC Laser 1mW",
-        "visualType": "laser_cyan",
-        "pros": [
-          "-14% Hipfire Spread"
-        ],
-        "cons": [],
-        "modifiers": {
-          "hipfireSpreadPct": -14
         }
       }
     ],
@@ -389,12 +266,12 @@
         "visualType": "grip_vertical",
         "pros": [
           "-16% Vertical Recoil",
-          "-10% ADS Bullet Spread",
+          "-10% ADS Spread",
           "-8% Horizontal Recoil"
         ],
         "cons": [
           "+9% ADS Time",
-          "-10% ADS Movement Speed"
+          "-10% ADS Strafe"
         ],
         "modifiers": {
           "verticalRecoilPct": -16,
@@ -403,102 +280,15 @@
           "adsTimePct": 9,
           "adsMovementSpeedPct": -10
         }
-      },
-      {
-        "id": "m13_ub_operator",
-        "name": "Operator Foregrip",
-        "visualType": "grip_stubby",
-        "pros": [
-          "-14% Vertical Recoil"
-        ],
-        "cons": [
-          "+6% ADS Time"
-        ],
-        "modifiers": {
-          "verticalRecoilPct": -14,
-          "adsTimePct": 6
-        }
-      },
-      {
-        "id": "m13_ub_angled",
-        "name": "Tactical Foregrip A",
-        "visualType": "grip_angled",
-        "pros": [
-          "-12% ADS Bullet Spread",
-          "-6% Horizontal Recoil"
-        ],
-        "cons": [
-          "-4% ADS Movement Speed"
-        ],
-        "modifiers": {
-          "adsSpreadPct": -12,
-          "horizontalRecoilPct": -6,
-          "adsMovementSpeedPct": -4
-        }
-      },
-      {
-        "id": "m13_ub_merc",
-        "name": "Merc Foregrip",
-        "visualType": "grip_vertical",
-        "pros": [
-          "-18% Hipfire Spread",
-          "-10% Vertical Recoil"
-        ],
-        "cons": [
-          "+7% ADS Time",
-          "-3% Movement Speed"
-        ],
-        "modifiers": {
-          "hipfireSpreadPct": -18,
-          "verticalRecoilPct": -10,
-          "adsTimePct": 7,
-          "movementSpeedPct": -3
-        }
       }
     ],
     "ammunition": [
       {
-        "id": "m13_mag_ext40",
-        "name": "Large Extended Mag A",
+        "id": "m13_mag_300",
+        "name": ".300 RTC Double Stack 40 Round",
         "visualType": "mag_extended",
         "pros": [
-          "+10 Magazine Capacity"
-        ],
-        "cons": [
-          "+4% ADS Time",
-          "+6% Reload Time"
-        ],
-        "modifiers": {
-          "magSizeAdd": 10,
-          "adsTimePct": 4,
-          "reloadTimePct": 6
-        }
-      },
-      {
-        "id": "m13_mag_ext60",
-        "name": "Large Extended Mag B",
-        "visualType": "mag_drum",
-        "pros": [
-          "+30 Magazine Capacity"
-        ],
-        "cons": [
-          "+8% ADS Time",
-          "+14% Reload Time",
-          "-3% Movement Speed"
-        ],
-        "modifiers": {
-          "magSizeAdd": 30,
-          "adsTimePct": 8,
-          "reloadTimePct": 14,
-          "movementSpeedPct": -3
-        }
-      },
-      {
-        "id": "m13_mag_double300",
-        "name": ".300 RTC Double Stack 40-Rd",
-        "visualType": "mag_extended",
-        "pros": [
-          "+10 Magazine Capacity",
+          "40 Round Mag",
           "+20% Damage Range",
           "+30% Bullet Speed",
           "Silenced"
@@ -508,117 +298,147 @@
           "+8% Reload Time"
         ],
         "modifiers": {
-          "magSizeAdd": 10,
+          "magSizeSet": 40,
           "rangePct": 20,
           "bulletSpeedPct": 30,
           "adsTimePct": 6,
           "reloadTimePct": 8,
           "silenced": true
         }
+      },
+      {
+        "id": "m13_mag_60",
+        "name": "Large Extended Mag B",
+        "visualType": "mag_drum",
+        "pros": [
+          "60 Round Mag"
+        ],
+        "cons": [
+          "+8% ADS Time",
+          "+14% Reload Time",
+          "-3% Movement Speed"
+        ],
+        "modifiers": {
+          "magSizeSet": 60,
+          "adsTimePct": 8,
+          "reloadTimePct": 14,
+          "movementSpeedPct": -3
+        }
       }
     ],
     "rear_grip": [
       {
-        "id": "m13_grip_granulated",
+        "id": "m13_grp_gran",
         "name": "Granulated Grip Tape",
         "visualType": "grip_tape",
         "pros": [
-          "-14% ADS Bullet Spread"
+          "-14% ADS Spread"
         ],
         "cons": [
-          "-4% ADS Movement Speed"
+          "-4% ADS Strafe"
         ],
         "modifiers": {
           "adsSpreadPct": -14,
           "adsMovementSpeedPct": -4
         }
-      },
-      {
-        "id": "m13_grip_stippled",
-        "name": "Stippled Grip Tape",
-        "visualType": "grip_tape",
-        "pros": [
-          "-6% ADS Time",
-          "-16% Sprint-to-Fire"
-        ],
-        "cons": [
-          "+10% ADS Bullet Spread",
-          "+6% Vertical Recoil"
-        ],
-        "modifiers": {
-          "adsTimePct": -6,
-          "sprintToFirePct": -16,
-          "adsSpreadPct": 10,
-          "verticalRecoilPct": 6
-        }
-      },
-      {
-        "id": "m13_grip_rubberized",
-        "name": "Rubberized Grip Tape",
-        "visualType": "grip_tape",
-        "pros": [
-          "-13% Vertical Recoil"
-        ],
-        "cons": [
-          "+8% ADS Bullet Spread"
-        ],
-        "modifiers": {
-          "verticalRecoilPct": -13,
-          "adsSpreadPct": 8
-        }
       }
     ]
   },
-  "modelUrl": "./assets/models/m13.glb",
-  "mpTier": "A",
-  "brTier": "S",
   "perfectBuilds": {
     "MP": {
+      "verified": true,
       "equipped": {
-        "barrel": "m13_barrel_silenced",
-        "stock": "m13_stock_nostock",
-        "laser": "m13_laser_owc",
-        "ammunition": "m13_mag_double300",
-        "rear_grip": "m13_grip_granulated"
+        "barrel": "m13_bar_heavy",
+        "stock": "m13_stk_none",
+        "laser": "m13_las_owc",
+        "ammunition": "m13_mag_300",
+        "rear_grip": "m13_grp_gran"
       },
-      "why": "Silenced .300 RTC velocity + No Stock & OWC Laser ADS snap + tight Granulated BSA."
+      "why": "Heavy Long Barrel + silenced .300 RTC 40-rd velocity paired with No Stock & OWC Laser snap."
     },
     "BR_250": {
+      "verified": true,
       "equipped": {
-        "muzzle": "m13_muzzle_monolithic",
-        "barrel": "m13_barrel_heavy",
+        "muzzle": "m13_muz_mono",
+        "barrel": "m13_bar_heavy",
         "underbarrel": "m13_ub_ranger",
-        "ammunition": "m13_mag_ext60",
-        "rear_grip": "m13_grip_granulated"
+        "ammunition": "m13_mag_60",
+        "rear_grip": "m13_grp_gran"
       },
-      "why": "Long-range beam: max bullet speed, extended range, low recoil, and 60-round capacity."
+      "why": "60-round zero-recoil beam with max bullet speed and range for BR 250 HP."
     },
     "BR_300": {
+      "verified": true,
       "equipped": {
-        "muzzle": "m13_muzzle_monolithic",
-        "barrel": "m13_barrel_heavy",
+        "muzzle": "m13_muz_mono",
+        "barrel": "m13_bar_heavy",
         "underbarrel": "m13_ub_ranger",
-        "ammunition": "m13_mag_ext60",
-        "rear_grip": "m13_grip_granulated"
+        "ammunition": "m13_mag_60",
+        "rear_grip": "m13_grp_gran"
       },
-      "why": "Zero-recoil 60-round Kinetic Overcharger melter with maximum bullet velocity and BSA."
+      "why": "60-round Kinetic Overcharger beam with peak bullet velocity and BSA."
     }
   },
+  "modelUrl": "./assets/models/m13.glb",
   "modelTransform": {
-    "rotationDeg": [0, 90, 0],
+    "rotationDeg": [
+      0,
+      90,
+      0
+    ],
     "scale": 0.92,
-    "offset": [-0.15, 0, 0]
+    "offset": [
+      -0.15,
+      0,
+      0
+    ]
   },
   "modelSockets": {
-    "muzzle": [1.28, 0.14, 0],
-    "barrel": [0.76, 0.14, 0],
-    "optic": [-0.36, 0.38, 0],
-    "stock": [-1.15, 0.06, 0],
-    "perk": [-0.32, 0.10, 0.12],
-    "laser": [0.42, 0.18, 0.14],
-    "underbarrel": [0.24, -0.06, 0],
-    "ammunition": [-0.18, -0.34, 0],
-    "rear_grip": [-0.68, -0.32, 0]
+    "muzzle": [
+      1.28,
+      0.14,
+      0
+    ],
+    "barrel": [
+      0.76,
+      0.14,
+      0
+    ],
+    "optic": [
+      -0.36,
+      0.38,
+      0
+    ],
+    "stock": [
+      -1.15,
+      0.06,
+      0
+    ],
+    "perk": [
+      -0.32,
+      0.1,
+      0.12
+    ],
+    "laser": [
+      0.42,
+      0.18,
+      0.14
+    ],
+    "underbarrel": [
+      0.24,
+      -0.06,
+      0
+    ],
+    "ammunition": [
+      -0.18,
+      -0.34,
+      0
+    ],
+    "rear_grip": [
+      -0.68,
+      -0.32,
+      0
+    ]
   },
   "modelCredit": {
     "title": "M4 Carbine",

@@ -1,0 +1,319 @@
+{
+  "id": "bp50",
+  "name": "BP50",
+  "class": "Assault Rifle",
+  "archetype": "AR",
+  "ecosystem": "vanguard",
+  "fireMode": "full-auto",
+  "mpTier": "S",
+  "brTier": "S",
+  "verified": false,
+  "verifiedBuild": true,
+  "attachmentsSource": "verified",
+  "patchVersion": "Season 11 (Dec 2026) \u2014 Verified Attachments & Builds (Estimated Stats)",
+  "baseStats": {
+    "rpm": 920,
+    "adsTimeMs": 245,
+    "sprintToFireMs": 135,
+    "reloadTimeMs": 2050,
+    "magSize": 30,
+    "movementSpeedMs": 6.5,
+    "adsMovementSpeedMs": 3.55,
+    "bulletSpeedMs": 665,
+    "adsSpreadScore": 0.39,
+    "hipfireSpreadScore": 2.65,
+    "verticalRecoil": 0.98,
+    "horizontalRecoil": 0.84,
+    "hitFlinch": 0.78
+  },
+  "damageRanges": [
+    {
+      "maxMeters": 19,
+      "damage": 23
+    },
+    {
+      "maxMeters": 34,
+      "damage": 20
+    },
+    {
+      "maxMeters": 999,
+      "damage": 18
+    }
+  ],
+  "hitboxMultipliers": {
+    "head": 1.45,
+    "upperChest": 1.12,
+    "lowerChest": 1.0,
+    "arms": 1.0,
+    "legs": 0.9
+  },
+  "attachments": {
+    "muzzle": [
+      {
+        "id": "bp50_muz_maxim",
+        "name": "Maxim Silencer",
+        "visualType": "suppressor_long",
+        "pros": [
+          "Silenced",
+          "+18% Damage Range",
+          "-10% Vertical Recoil"
+        ],
+        "cons": [
+          "+6% ADS Time"
+        ],
+        "modifiers": {
+          "rangePct": 18,
+          "verticalRecoilPct": -10,
+          "adsTimePct": 6,
+          "silenced": true
+        }
+      }
+    ],
+    "barrel": [
+      {
+        "id": "bp50_bar_mauser",
+        "name": "Mauser 9mm Rapid Barrel",
+        "visualType": "barrel_short",
+        "pros": [
+          "+10% Fire Rate",
+          "-8% ADS Time"
+        ],
+        "cons": [
+          "-10% Damage Range",
+          "+10% Vertical Recoil"
+        ],
+        "modifiers": {
+          "rpmPct": 10,
+          "adsTimePct": -8,
+          "rangePct": -10,
+          "verticalRecoilPct": 10
+        }
+      },
+      {
+        "id": "bp50_bar_leroy",
+        "name": "Leroy 438mm Rapid",
+        "visualType": "barrel_long",
+        "pros": [
+          "+12% Fire Rate",
+          "+24% Damage Range",
+          "+20% Bullet Speed"
+        ],
+        "cons": [
+          "+8% ADS Time",
+          "+8% Vertical Recoil"
+        ],
+        "modifiers": {
+          "rpmPct": 12,
+          "rangePct": 24,
+          "bulletSpeedPct": 20,
+          "adsTimePct": 8,
+          "verticalRecoilPct": 8
+        }
+      }
+    ],
+    "optic": [
+      {
+        "id": "bp50_opt_slate",
+        "name": "Slate Reflector",
+        "visualType": "optic_reddot",
+        "pros": [
+          "Clean 1x Sight"
+        ],
+        "cons": [
+          "+2% ADS Time"
+        ],
+        "modifiers": {
+          "adsTimePct": 2
+        }
+      }
+    ],
+    "stock": [
+      {
+        "id": "bp50_stk_leroy",
+        "name": "Leroy Custom Stock",
+        "visualType": "stock_skeleton",
+        "pros": [
+          "-10% ADS Time",
+          "+14% ADS Strafe",
+          "+4% Movement Speed"
+        ],
+        "cons": [
+          "+8% Hit Flinch"
+        ],
+        "modifiers": {
+          "adsTimePct": -10,
+          "adsMovementSpeedPct": 14,
+          "movementSpeedPct": 4,
+          "hitFlinchPct": 8
+        }
+      }
+    ],
+    "perk": [
+      {
+        "id": "bp50_prk_sleight",
+        "name": "Sleight of Hand",
+        "visualType": "none",
+        "pros": [
+          "-18% Reload Time"
+        ],
+        "cons": [],
+        "modifiers": {
+          "reloadTimePct": -18
+        }
+      }
+    ],
+    "laser": [
+      {
+        "id": "bp50_las_tac",
+        "name": "Tactical Laser",
+        "visualType": "laser_green",
+        "pros": [
+          "-8% ADS Time",
+          "-12% ADS Spread"
+        ],
+        "cons": [
+          "Visible ADS Laser"
+        ],
+        "modifiers": {
+          "adsTimePct": -8,
+          "adsSpreadPct": -12
+        }
+      }
+    ],
+    "underbarrel": [
+      {
+        "id": "bp50_ub_carver",
+        "name": "Carver Foregrip",
+        "visualType": "grip_vertical",
+        "pros": [
+          "-14% Vertical Recoil",
+          "-12% Hipfire Spread"
+        ],
+        "cons": [
+          "+6% ADS Time"
+        ],
+        "modifiers": {
+          "verticalRecoilPct": -14,
+          "hipfireSpreadPct": -12,
+          "adsTimePct": 6
+        }
+      }
+    ],
+    "ammunition": [
+      {
+        "id": "bp50_mag_30",
+        "name": "30 Round Mag",
+        "visualType": "mag_standard",
+        "pros": [
+          "30 Round Fast Mag",
+          "+12% Damage",
+          "-10% Reload Time"
+        ],
+        "cons": [
+          "+4% Vertical Recoil"
+        ],
+        "modifiers": {
+          "magSizeSet": 30,
+          "damagePct": 12,
+          "reloadTimePct": -10,
+          "verticalRecoilPct": 4
+        }
+      },
+      {
+        "id": "bp50_mag_60",
+        "name": "60 Round Drum",
+        "visualType": "mag_drum",
+        "pros": [
+          "60 Round Drum Capacity"
+        ],
+        "cons": [
+          "+8% ADS Time",
+          "+12% Reload Time",
+          "-3% Movement Speed"
+        ],
+        "modifiers": {
+          "magSizeSet": 60,
+          "adsTimePct": 8,
+          "reloadTimePct": 12,
+          "movementSpeedPct": -3
+        }
+      }
+    ],
+    "rear_grip": [
+      {
+        "id": "bp50_grp_stip",
+        "name": "Stippled Grip",
+        "visualType": "grip_tape",
+        "pros": [
+          "-8% ADS Time",
+          "-14% Sprint-to-Fire",
+          "-8% Vertical Recoil"
+        ],
+        "cons": [
+          "+6% ADS Spread"
+        ],
+        "modifiers": {
+          "adsTimePct": -8,
+          "sprintToFirePct": -14,
+          "verticalRecoilPct": -8,
+          "adsSpreadPct": 6
+        }
+      }
+    ]
+  },
+  "perfectBuilds": {
+    "MP": {
+      "verified": true,
+      "equipped": {
+        "muzzle": "bp50_muz_maxim",
+        "barrel": "bp50_bar_leroy",
+        "stock": "bp50_stk_leroy",
+        "ammunition": "bp50_mag_30",
+        "rear_grip": "bp50_grp_stip"
+      },
+      "why": "S-Tier Ranked MP BP50: Leroy 438mm Rapid + 30 Round Mag DPS + Maxim Silencer + Leroy Custom Stock mobility."
+    },
+    "BR_250": {
+      "verified": true,
+      "equipped": {
+        "muzzle": "bp50_muz_maxim",
+        "barrel": "bp50_bar_leroy",
+        "underbarrel": "bp50_ub_carver",
+        "ammunition": "bp50_mag_60",
+        "rear_grip": "bp50_grp_stip"
+      },
+      "why": "60 Round Drum high-RPM BR laser with Maxim Silencer and Carver recoil control."
+    },
+    "BR_300": {
+      "verified": true,
+      "equipped": {
+        "muzzle": "bp50_muz_maxim",
+        "barrel": "bp50_bar_leroy",
+        "underbarrel": "bp50_ub_carver",
+        "ammunition": "bp50_mag_60",
+        "rear_grip": "bp50_grp_stip"
+      },
+      "why": "60-round Kinetic Overcharger shredder with blazing Leroy 438mm fire rate."
+    }
+  },
+  "modelUrl": "./assets/models/archetypes/bullpup.glb",
+  "modelTransform": {
+    "rotationDeg": [
+      0,
+      90,
+      0
+    ],
+    "scale": 0.9,
+    "offset": [
+      -0.15,
+      0,
+      0
+    ]
+  },
+  "modelCredit": {
+    "title": "Burst Assault Rifle (FAMAS)",
+    "author": "Ultra Magnus",
+    "url": "https://sketchfab.com/3d-models/none-6a573c19b8f74595894826f81be50ef7",
+    "license": "CC Attribution"
+  }
+}

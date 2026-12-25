@@ -1,0 +1,303 @@
+{
+  "id": "lw3tundra",
+  "name": "LW3-Tundra",
+  "class": "Sniper",
+  "archetype": "SNIPER",
+  "ecosystem": "bocw",
+  "fireMode": "bolt-action",
+  "mpTier": "S",
+  "brTier": "S",
+  "verified": false,
+  "verifiedBuild": true,
+  "attachmentsSource": "verified",
+  "patchVersion": "Season 11 (Dec 2026) \u2014 Verified Attachments & Builds (Estimated Stats)",
+  "baseStats": {
+    "rpm": 52,
+    "adsTimeMs": 385,
+    "sprintToFireMs": 240,
+    "reloadTimeMs": 2800,
+    "magSize": 5,
+    "movementSpeedMs": 5.85,
+    "adsMovementSpeedMs": 2.25,
+    "bulletSpeedMs": 1200,
+    "adsSpreadScore": 0.04,
+    "hipfireSpreadScore": 5.2,
+    "verticalRecoil": 2.3,
+    "horizontalRecoil": 0.42,
+    "hitFlinch": 1.5
+  },
+  "damageRanges": [
+    {
+      "maxMeters": 999,
+      "damage": 91
+    }
+  ],
+  "hitboxMultipliers": {
+    "head": 3.5,
+    "upperChest": 1.5,
+    "lowerChest": 1.25,
+    "arms": 1.15,
+    "legs": 0.9
+  },
+  "attachments": {
+    "muzzle": [
+      {
+        "id": "tun_muz_tac",
+        "name": "Tactical Suppressor",
+        "visualType": "suppressor_long",
+        "pros": [
+          "Silenced",
+          "+8% Bullet Speed"
+        ],
+        "cons": [
+          "+4% ADS Time"
+        ],
+        "modifiers": {
+          "bulletSpeedPct": 8,
+          "adsTimePct": 4,
+          "silenced": true
+        }
+      }
+    ],
+    "barrel": [
+      {
+        "id": "tun_bar_tiger",
+        "name": "28.2\" Tiger Team",
+        "visualType": "barrel_long",
+        "pros": [
+          "+14% Fire Rate",
+          "+22% Bullet Speed",
+          "+10% Damage"
+        ],
+        "cons": [
+          "+6% ADS Time",
+          "-10% Mag Reserve"
+        ],
+        "modifiers": {
+          "rpmPct": 14,
+          "bulletSpeedPct": 22,
+          "damagePct": 10,
+          "adsTimePct": 6
+        }
+      },
+      {
+        "id": "tun_bar_hammer",
+        "name": "29.1\" Combat Recon",
+        "visualType": "barrel_long",
+        "pros": [
+          "+32% Bullet Speed",
+          "-18% Hit Flinch"
+        ],
+        "cons": [
+          "+12% ADS Time"
+        ],
+        "modifiers": {
+          "bulletSpeedPct": 32,
+          "hitFlinchPct": -18,
+          "adsTimePct": 12
+        }
+      }
+    ],
+    "optic": [
+      {
+        "id": "tun_opt_default",
+        "name": "Default Sniper Scope",
+        "visualType": "optic_sniper",
+        "pros": [
+          "Crisp 8x Cold War Scope"
+        ],
+        "cons": [],
+        "modifiers": {}
+      }
+    ],
+    "stock": [
+      {
+        "id": "tun_stk_bandit",
+        "name": "Bandit Steady Stock",
+        "visualType": "stock_heavy",
+        "pros": [
+          "-24% Hit Flinch",
+          "+10% ADS Strafe"
+        ],
+        "cons": [
+          "+4% ADS Time"
+        ],
+        "modifiers": {
+          "hitFlinchPct": -24,
+          "adsMovementSpeedPct": 10,
+          "adsTimePct": 4
+        }
+      }
+    ],
+    "perk": [
+      {
+        "id": "tun_prk_fmj",
+        "name": "FMJ",
+        "visualType": "none",
+        "pros": [
+          "Wallbang Penetration",
+          "+8% Bullet Speed"
+        ],
+        "cons": [],
+        "modifiers": {
+          "bulletSpeedPct": 8
+        }
+      }
+    ],
+    "laser": [
+      {
+        "id": "tun_las_aim",
+        "name": "Aim Assist Laser",
+        "visualType": "laser_green",
+        "pros": [
+          "-8% ADS Time",
+          "-12% ADS Spread"
+        ],
+        "cons": [
+          "Visible ADS Laser"
+        ],
+        "modifiers": {
+          "adsTimePct": -8,
+          "adsSpreadPct": -12
+        }
+      }
+    ],
+    "underbarrel": [],
+    "ammunition": [
+      {
+        "id": "tun_mag_7",
+        "name": "7 Rnd Mag",
+        "visualType": "mag_extended",
+        "pros": [
+          "7 Round Capacity"
+        ],
+        "cons": [
+          "+3% ADS Time"
+        ],
+        "modifiers": {
+          "magSizeSet": 7,
+          "adsTimePct": 3
+        }
+      }
+    ],
+    "rear_grip": [
+      {
+        "id": "tun_grp_serpent",
+        "name": "Serpent Wrap",
+        "visualType": "grip_tape",
+        "pros": [
+          "-15% ADS Time"
+        ],
+        "cons": [
+          "+8% Sprint-to-Fire"
+        ],
+        "modifiers": {
+          "adsTimePct": -15,
+          "sprintToFirePct": 8
+        }
+      }
+    ]
+  },
+  "perfectBuilds": {
+    "MP": {
+      "verified": true,
+      "equipped": {
+        "muzzle": "tun_muz_tac",
+        "barrel": "tun_bar_tiger",
+        "perk": "tun_prk_fmj",
+        "ammunition": "tun_mag_7",
+        "rear_grip": "tun_grp_serpent"
+      },
+      "why": "#1 Ranked MP Sniper: 28.2\" Tiger Team fire rate + Serpent Wrap quickscope ADS + 7 Rnd Mag + FMJ."
+    },
+    "BR_250": {
+      "verified": true,
+      "equipped": {
+        "muzzle": "tun_muz_tac",
+        "barrel": "tun_bar_hammer",
+        "stock": "tun_stk_bandit",
+        "ammunition": "tun_mag_7",
+        "rear_grip": "tun_grp_serpent"
+      },
+      "why": "Combat Recon peak velocity + Bandit Steady flinch resistance for long-range BR."
+    },
+    "BR_300": {
+      "verified": true,
+      "equipped": {
+        "muzzle": "tun_muz_tac",
+        "barrel": "tun_bar_hammer",
+        "stock": "tun_stk_bandit",
+        "ammunition": "tun_mag_7",
+        "rear_grip": "tun_grp_serpent"
+      },
+      "why": "Max bullet speed and zero-flinch steadiness for 100m+ Kinetic Overcharger headshots."
+    }
+  },
+  "modelUrl": "./assets/models/dlq33.glb",
+  "modelTransform": {
+    "rotationDeg": [
+      0,
+      0,
+      0
+    ],
+    "scale": 0.94,
+    "offset": [
+      -0.14,
+      0,
+      0
+    ]
+  },
+  "modelSockets": {
+    "muzzle": [
+      1.36,
+      0.14,
+      0
+    ],
+    "barrel": [
+      0.92,
+      0.14,
+      0
+    ],
+    "optic": [
+      -0.18,
+      0.38,
+      0
+    ],
+    "stock": [
+      -1.12,
+      0.04,
+      0
+    ],
+    "perk": [
+      -0.36,
+      0.1,
+      0.12
+    ],
+    "laser": [
+      0.52,
+      0.18,
+      0.12
+    ],
+    "underbarrel": [
+      0.42,
+      -0.04,
+      0
+    ],
+    "ammunition": [
+      -0.12,
+      -0.26,
+      0
+    ],
+    "rear_grip": [
+      -0.64,
+      -0.24,
+      0
+    ]
+  },
+  "modelCredit": {
+    "title": "Sniper M2000 Intervention Cheytac",
+    "author": "Romain DI CORATO",
+    "url": "https://sketchfab.com/3d-models/none-76c578516bb54e13859c8737473a2310",
+    "license": "CC Attribution"
+  }
+}

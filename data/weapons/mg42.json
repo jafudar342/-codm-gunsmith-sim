@@ -1,0 +1,318 @@
+{
+  "id": "mg42",
+  "name": "MG42",
+  "class": "LMG",
+  "archetype": "LMG",
+  "ecosystem": "vanguard",
+  "fireMode": "full-auto",
+  "mpTier": "S",
+  "brTier": "S",
+  "verified": false,
+  "verifiedBuild": true,
+  "attachmentsSource": "verified",
+  "patchVersion": "Season 11 (Dec 2026) \u2014 Verified Attachments & Builds (Estimated Stats)",
+  "baseStats": {
+    "rpm": 1150,
+    "adsTimeMs": 340,
+    "sprintToFireMs": 205,
+    "reloadTimeMs": 3600,
+    "magSize": 125,
+    "movementSpeedMs": 5.75,
+    "adsMovementSpeedMs": 2.45,
+    "bulletSpeedMs": 780,
+    "adsSpreadScore": 0.42,
+    "hipfireSpreadScore": 3.3,
+    "verticalRecoil": 0.96,
+    "horizontalRecoil": 0.86,
+    "hitFlinch": 0.88
+  },
+  "damageRanges": [
+    {
+      "maxMeters": 24,
+      "damage": 21
+    },
+    {
+      "maxMeters": 42,
+      "damage": 19
+    },
+    {
+      "maxMeters": 999,
+      "damage": 17
+    }
+  ],
+  "hitboxMultipliers": {
+    "head": 1.4,
+    "upperChest": 1.1,
+    "lowerChest": 1.0,
+    "arms": 1.0,
+    "legs": 0.9
+  },
+  "attachments": {
+    "muzzle": [
+      {
+        "id": "mg42_muz_booster",
+        "name": "Recoil Booster",
+        "visualType": "muzzle_brake",
+        "pros": [
+          "+12% Fire Rate"
+        ],
+        "cons": [
+          "+12% Vertical Recoil",
+          "+10% ADS Spread"
+        ],
+        "modifiers": {
+          "rpmPct": 12,
+          "verticalRecoilPct": 12,
+          "adsSpreadPct": 10
+        }
+      },
+      {
+        "id": "mg42_muz_maxim",
+        "name": "Maxim Silencer",
+        "visualType": "suppressor_long",
+        "pros": [
+          "Silenced",
+          "+15% Damage Range",
+          "-10% Vertical Recoil"
+        ],
+        "cons": [
+          "+6% ADS Time"
+        ],
+        "modifiers": {
+          "rangePct": 15,
+          "verticalRecoilPct": -10,
+          "adsTimePct": 6,
+          "silenced": true
+        }
+      }
+    ],
+    "barrel": [
+      {
+        "id": "mg42_bar_vdd682",
+        "name": "VDD 682mm 31M",
+        "visualType": "barrel_long",
+        "pros": [
+          "+28% Damage Range",
+          "+25% Bullet Speed",
+          "-18% Vertical Recoil",
+          "-14% Horizontal Recoil"
+        ],
+        "cons": [
+          "+10% ADS Time",
+          "-3% Movement Speed"
+        ],
+        "modifiers": {
+          "rangePct": 28,
+          "bulletSpeedPct": 25,
+          "verticalRecoilPct": -18,
+          "horizontalRecoilPct": -14,
+          "adsTimePct": 10,
+          "movementSpeedPct": -3
+        }
+      }
+    ],
+    "optic": [
+      {
+        "id": "mg42_opt_slate",
+        "name": "Slate Reflector",
+        "visualType": "optic_reddot",
+        "pros": [
+          "Clean 1x Sight"
+        ],
+        "cons": [
+          "+2% ADS Time"
+        ],
+        "modifiers": {
+          "adsTimePct": 2
+        }
+      }
+    ],
+    "stock": [
+      {
+        "id": "mg42_stk_vdd64m",
+        "name": "VDD 64M",
+        "visualType": "stock_heavy",
+        "pros": [
+          "-16% Vertical Recoil",
+          "-14% Horizontal Recoil",
+          "-20% Hit Flinch"
+        ],
+        "cons": [
+          "+6% ADS Time"
+        ],
+        "modifiers": {
+          "verticalRecoilPct": -16,
+          "horizontalRecoilPct": -14,
+          "hitFlinchPct": -20,
+          "adsTimePct": 6
+        }
+      },
+      {
+        "id": "mg42_stk_krausnick",
+        "name": "Krausnick S91MG",
+        "visualType": "stock_skeleton",
+        "pros": [
+          "-12% ADS Time",
+          "+10% ADS Strafe",
+          "+4% Movement Speed"
+        ],
+        "cons": [
+          "+10% Vertical Recoil"
+        ],
+        "modifiers": {
+          "adsTimePct": -12,
+          "adsMovementSpeedPct": 10,
+          "movementSpeedPct": 4,
+          "verticalRecoilPct": 10
+        }
+      }
+    ],
+    "perk": [
+      {
+        "id": "mg42_prk_disable",
+        "name": "Disable",
+        "visualType": "none",
+        "pros": [
+          "Slows Hit Targets",
+          "-10% Hit Flinch"
+        ],
+        "cons": [],
+        "modifiers": {
+          "hitFlinchPct": -10
+        }
+      }
+    ],
+    "laser": [
+      {
+        "id": "mg42_las_tac",
+        "name": "Tactical Laser",
+        "visualType": "laser_green",
+        "pros": [
+          "-8% ADS Time",
+          "-12% ADS Spread"
+        ],
+        "cons": [
+          "Visible ADS Laser"
+        ],
+        "modifiers": {
+          "adsTimePct": -8,
+          "adsSpreadPct": -12
+        }
+      }
+    ],
+    "underbarrel": [
+      {
+        "id": "mg42_ub_carver",
+        "name": "Carver Foregrip",
+        "visualType": "grip_vertical",
+        "pros": [
+          "-14% Vertical Recoil",
+          "-12% Hipfire Spread"
+        ],
+        "cons": [
+          "+6% ADS Time"
+        ],
+        "modifiers": {
+          "verticalRecoilPct": -14,
+          "hipfireSpreadPct": -12,
+          "adsTimePct": 6
+        }
+      }
+    ],
+    "ammunition": [
+      {
+        "id": "mg42_mag_arisaka",
+        "name": "6.5 Arisaka 125 Round Drum",
+        "visualType": "mag_drum",
+        "pros": [
+          "125 Round Arisaka Drum",
+          "-25% Vertical Recoil",
+          "-20% Horizontal Recoil"
+        ],
+        "cons": [
+          "-6% Damage"
+        ],
+        "modifiers": {
+          "magSizeSet": 125,
+          "verticalRecoilPct": -25,
+          "horizontalRecoilPct": -20,
+          "damagePct": -6
+        }
+      }
+    ],
+    "rear_grip": [
+      {
+        "id": "mg42_grp_stip",
+        "name": "Stippled Grip",
+        "visualType": "grip_tape",
+        "pros": [
+          "-10% ADS Time",
+          "-16% Sprint-to-Fire"
+        ],
+        "cons": [
+          "+6% ADS Spread"
+        ],
+        "modifiers": {
+          "adsTimePct": -10,
+          "sprintToFirePct": -16,
+          "adsSpreadPct": 6
+        }
+      }
+    ]
+  },
+  "perfectBuilds": {
+    "MP": {
+      "verified": true,
+      "equipped": {
+        "muzzle": "mg42_muz_booster",
+        "barrel": "mg42_bar_vdd682",
+        "stock": "mg42_stk_krausnick",
+        "ammunition": "mg42_mag_arisaka",
+        "rear_grip": "mg42_grp_stip"
+      },
+      "why": "S-Tier MG42: Recoil Booster + VDD 682mm 31M + 6.5 Arisaka 125-rd zero-recoil laser + Krausnick S91MG agility."
+    },
+    "BR_250": {
+      "verified": true,
+      "equipped": {
+        "muzzle": "mg42_muz_maxim",
+        "barrel": "mg42_bar_vdd682",
+        "stock": "mg42_stk_vdd64m",
+        "ammunition": "mg42_mag_arisaka",
+        "rear_grip": "mg42_grp_stip"
+      },
+      "why": "Suppressed 125-round zero-recoil laser beam for BR squad wipes."
+    },
+    "BR_300": {
+      "verified": true,
+      "equipped": {
+        "muzzle": "mg42_muz_maxim",
+        "barrel": "mg42_bar_vdd682",
+        "stock": "mg42_stk_vdd64m",
+        "ammunition": "mg42_mag_arisaka",
+        "rear_grip": "mg42_grp_stip"
+      },
+      "why": "Maximum stability and 125-round Arisaka Drum DPS for 300 HP Kinetic Overcharger."
+    }
+  },
+  "modelUrl": "./assets/models/archetypes/lmg.glb",
+  "modelTransform": {
+    "rotationDeg": [
+      0,
+      90,
+      0
+    ],
+    "scale": 0.9,
+    "offset": [
+      -0.15,
+      0,
+      0
+    ]
+  },
+  "modelCredit": {
+    "title": "PKM Machine Gun",
+    "author": "Li Zheng",
+    "url": "https://sketchfab.com/3d-models/none-79bc67a78b434e65950f0257fe5f09a5",
+    "license": "CC Attribution"
+  }
+}

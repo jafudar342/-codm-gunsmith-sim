@@ -1,0 +1,327 @@
+{
+  "id": "switchblade",
+  "name": "Switchblade X9",
+  "class": "SMG",
+  "archetype": "SMG",
+  "ecosystem": "classic_codm",
+  "fireMode": "full-auto",
+  "mpTier": "S",
+  "brTier": "A",
+  "verified": false,
+  "verifiedBuild": true,
+  "attachmentsSource": "verified",
+  "patchVersion": "Season 11 (Dec 2026) \u2014 Verified Attachments & Builds (Estimated Stats)",
+  "baseStats": {
+    "rpm": 860,
+    "adsTimeMs": 195,
+    "sprintToFireMs": 108,
+    "reloadTimeMs": 1750,
+    "magSize": 30,
+    "movementSpeedMs": 6.95,
+    "adsMovementSpeedMs": 4.25,
+    "bulletSpeedMs": 525,
+    "adsSpreadScore": 0.48,
+    "hipfireSpreadScore": 1.95,
+    "verticalRecoil": 1.05,
+    "horizontalRecoil": 0.92,
+    "hitFlinch": 0.76
+  },
+  "damageRanges": [
+    {
+      "maxMeters": 13,
+      "damage": 26
+    },
+    {
+      "maxMeters": 22,
+      "damage": 21
+    },
+    {
+      "maxMeters": 999,
+      "damage": 17
+    }
+  ],
+  "hitboxMultipliers": {
+    "head": 1.35,
+    "upperChest": 1.1,
+    "lowerChest": 1.0,
+    "arms": 1.0,
+    "legs": 0.85
+  },
+  "attachments": {
+    "muzzle": [
+      {
+        "id": "sb_muz_tac",
+        "name": "Tactical Suppressor",
+        "visualType": "suppressor_short",
+        "pros": [
+          "Silenced",
+          "-4% ADS Spread"
+        ],
+        "cons": [
+          "+4% ADS Time"
+        ],
+        "modifiers": {
+          "adsSpreadPct": -4,
+          "adsTimePct": 4,
+          "silenced": true
+        }
+      },
+      {
+        "id": "sb_muz_mono",
+        "name": "Monolithic Suppressor",
+        "visualType": "suppressor_long",
+        "pros": [
+          "Silenced",
+          "+25% Damage Range"
+        ],
+        "cons": [
+          "+9% ADS Time",
+          "+7% ADS Spread"
+        ],
+        "modifiers": {
+          "rangePct": 25,
+          "adsTimePct": 9,
+          "adsSpreadPct": 7,
+          "silenced": true
+        }
+      }
+    ],
+    "barrel": [
+      {
+        "id": "sb_bar_ext",
+        "name": "MIP Extended Light Barrel",
+        "visualType": "barrel_long",
+        "pros": [
+          "+26% Damage Range",
+          "+20% Bullet Speed",
+          "-10% ADS Spread",
+          "-8% Vertical Recoil"
+        ],
+        "cons": [
+          "+8% ADS Time",
+          "-2% Movement Speed"
+        ],
+        "modifiers": {
+          "rangePct": 26,
+          "bulletSpeedPct": 20,
+          "adsSpreadPct": -10,
+          "verticalRecoilPct": -8,
+          "adsTimePct": 8,
+          "movementSpeedPct": -2
+        }
+      }
+    ],
+    "optic": [
+      {
+        "id": "sb_opt_reddot",
+        "name": "Classic Red Dot Sight",
+        "visualType": "optic_reddot",
+        "pros": [
+          "Clean 1x Sight"
+        ],
+        "cons": [
+          "+3% ADS Time"
+        ],
+        "modifiers": {
+          "adsTimePct": 3
+        }
+      }
+    ],
+    "stock": [
+      {
+        "id": "sb_stk_light",
+        "name": "YKM Light Stock",
+        "visualType": "stock_skeleton",
+        "pros": [
+          "+15% ADS Strafe",
+          "-6% ADS Time"
+        ],
+        "cons": [
+          "+8% Hit Flinch"
+        ],
+        "modifiers": {
+          "adsMovementSpeedPct": 15,
+          "adsTimePct": -6,
+          "hitFlinchPct": 8
+        }
+      },
+      {
+        "id": "sb_stk_none",
+        "name": "No Stock",
+        "visualType": "stock_none",
+        "pros": [
+          "-14% ADS Time",
+          "+5% Movement Speed"
+        ],
+        "cons": [
+          "+14% Vertical Recoil",
+          "+12% Hit Flinch"
+        ],
+        "modifiers": {
+          "adsTimePct": -14,
+          "movementSpeedPct": 5,
+          "verticalRecoilPct": 14,
+          "hitFlinchPct": 12
+        }
+      }
+    ],
+    "perk": [
+      {
+        "id": "sb_prk_sleight",
+        "name": "Sleight of Hand",
+        "visualType": "none",
+        "pros": [
+          "-18% Reload Time"
+        ],
+        "cons": [],
+        "modifiers": {
+          "reloadTimePct": -18
+        }
+      }
+    ],
+    "laser": [
+      {
+        "id": "sb_las_owc",
+        "name": "OWC Laser - Tactical",
+        "visualType": "laser_green",
+        "pros": [
+          "-8% ADS Time",
+          "-12% ADS Spread"
+        ],
+        "cons": [
+          "Visible ADS Laser"
+        ],
+        "modifiers": {
+          "adsTimePct": -8,
+          "adsSpreadPct": -12
+        }
+      },
+      {
+        "id": "sb_las_mip",
+        "name": "MIP Laser 5mW",
+        "visualType": "laser_red",
+        "pros": [
+          "-24% Hipfire Spread",
+          "-20% Sprint-to-Fire"
+        ],
+        "cons": [
+          "Visible Hipfire Laser"
+        ],
+        "modifiers": {
+          "hipfireSpreadPct": -24,
+          "sprintToFirePct": -20
+        }
+      }
+    ],
+    "underbarrel": [
+      {
+        "id": "sb_ub_merc",
+        "name": "Merc Foregrip",
+        "visualType": "grip_vertical",
+        "pros": [
+          "-20% Hipfire Spread",
+          "-12% Vertical Recoil"
+        ],
+        "cons": [
+          "+6% ADS Time"
+        ],
+        "modifiers": {
+          "hipfireSpreadPct": -20,
+          "verticalRecoilPct": -12,
+          "adsTimePct": 6
+        }
+      }
+    ],
+    "ammunition": [
+      {
+        "id": "sb_mag_ext",
+        "name": "Extended Mag A",
+        "visualType": "mag_extended",
+        "pros": [
+          "38 Round Capacity"
+        ],
+        "cons": [
+          "+4% ADS Time",
+          "+6% Reload Time"
+        ],
+        "modifiers": {
+          "magSizeSet": 38,
+          "adsTimePct": 4,
+          "reloadTimePct": 6
+        }
+      }
+    ],
+    "rear_grip": [
+      {
+        "id": "sb_grp_gran",
+        "name": "Granulated Grip Tape",
+        "visualType": "grip_tape",
+        "pros": [
+          "-14% ADS Spread"
+        ],
+        "cons": [
+          "-4% ADS Strafe"
+        ],
+        "modifiers": {
+          "adsSpreadPct": -14,
+          "adsMovementSpeedPct": -4
+        }
+      }
+    ]
+  },
+  "perfectBuilds": {
+    "MP": {
+      "verified": true,
+      "equipped": {
+        "muzzle": "sb_muz_tac",
+        "barrel": "sb_bar_ext",
+        "stock": "sb_stk_light",
+        "ammunition": "sb_mag_ext",
+        "rear_grip": "sb_grp_gran"
+      },
+      "why": "Top Ranked MP Switchblade: suppressed extended range, blazing YKM Light Stock strafe, 38-rd mag, and tight Granulated BSA."
+    },
+    "BR_250": {
+      "verified": true,
+      "equipped": {
+        "muzzle": "sb_muz_mono",
+        "barrel": "sb_bar_ext",
+        "laser": "sb_las_mip",
+        "underbarrel": "sb_ub_merc",
+        "ammunition": "sb_mag_ext"
+      },
+      "why": "CQC hipfire shredder with 38 rounds and extended range for BR."
+    },
+    "BR_300": {
+      "verified": true,
+      "equipped": {
+        "muzzle": "sb_muz_mono",
+        "barrel": "sb_bar_ext",
+        "laser": "sb_las_mip",
+        "underbarrel": "sb_ub_merc",
+        "ammunition": "sb_mag_ext"
+      },
+      "why": "Maximum hipfire density and extended mag for 300 HP Kinetic close-range fights."
+    }
+  },
+  "modelUrl": "./assets/models/archetypes/vector.glb",
+  "modelTransform": {
+    "rotationDeg": [
+      0,
+      0,
+      0
+    ],
+    "scale": 0.9,
+    "offset": [
+      -0.15,
+      0,
+      0
+    ]
+  },
+  "modelCredit": {
+    "title": "KRISS Vector-SubMachine Gun",
+    "author": "CastleBravo",
+    "url": "https://sketchfab.com/3d-models/none-87b326e5bc384dd7992021c1d512e7d1",
+    "license": "CC Attribution"
+  }
+}
