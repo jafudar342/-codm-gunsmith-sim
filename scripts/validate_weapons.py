@@ -113,16 +113,24 @@ def main() -> int:
         override_map[entry["id"]] = data
         validate_weapon(data, "override", errors)
 
+    wiki_count = 0
+    fallback_count = 0
     for cw in catalog:
         if cw["id"] in override_map:
             continue
-        eco = cw.get("ecosystem", "classic_codm")
-        ckey = cw.get("attachmentPool") or cw.get("archetype") or "AR"
         resolved = dict(cw)
-        resolved["attachments"] = pools.get(eco, pools.get("classic_codm", {})).get(ckey, {})
+        if cw.get("attachments"):
+            wiki_count += 1
+        else:
+            eco = cw.get("ecosystem", "classic_codm")
+            ckey = cw.get("attachmentPool") or cw.get("archetype") or "AR"
+            resolved["attachments"] = pools.get(eco, pools.get("classic_codm", {})).get(ckey, {})
+            fallback_count += 1
         validate_weapon(resolved, "catalog", errors)
 
-    print(f"Validated {len(override_map)} verified weapon overrides + {len(catalog) - len(override_map)} catalog weapons = {len(catalog)} total.")
+    print(
+        f"Validated {len(override_map)} verified overrides + {wiki_count} wiki-synced + {fallback_count} ecosystem fallback = {len(catalog)} total."
+    )
     if errors:
         print(f"VALIDATION ERRORS ({len(errors)}):", file=sys.stderr)
         for e in errors[:30]:

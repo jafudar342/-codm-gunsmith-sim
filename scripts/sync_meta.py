@@ -138,6 +138,10 @@ def main():
         "mpMetaTop": SEED_META["mpMetaTop"],
         "brMetaTop": SEED_META["brMetaTop"],
         "balanceHighlights": SEED_META["balanceHighlights"],
+        "verifiedBuildSource": {
+            "label": "Season 11 Meta",
+            "url": "https://www.reddit.com/r/CODMobile_Loadouts/"
+        },
         "feed": feed_items
     }
 

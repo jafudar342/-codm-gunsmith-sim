@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T22:14:49Z",
+  "updatedAt": "2026-12-28T17:11:31Z",
   "season": "Season 11 (Dec 2026)",
   "summary": "Verified Season 11 S-Tier roster: Lachmann-556, ISO Hemlock, RAM-7, BP50, Type 19, BAL-27 (ARs); USS 9, Static HV, VMP, FSS Hurricane (SMGs); Type 63 (Marksman); and 3-Line Rifle / LW3-Tundra (Snipers).",
   "mpMetaTop": [
@@ -68,13 +68,17 @@
       "note": "Fastest lethal Vanguard sniper in MP and 20-round .30-06 beast in BR."
     }
   ],
+  "verifiedBuildSource": {
+    "label": "Season 11 Meta",
+    "url": "https://www.reddit.com/r/CODMobile_Loadouts/"
+  },
   "feed": [
     {
       "title": "r/CODMobile_Loadouts \u2014 Community Gunsmith Builds & Discussions",
       "source": "Reddit",
       "channel": "Reddit",
       "url": "https://www.reddit.com/r/CODMobile_Loadouts/",
-      "publishedAt": "2026-12-25",
+      "publishedAt": "2026-12-28",
       "tag": "Loadouts"
     },
     {
@@ -82,7 +86,7 @@
       "source": "Reddit",
       "channel": "Reddit",
       "url": "https://www.reddit.com/r/CallOfDutyMobile/",
-      "publishedAt": "2026-12-25",
+      "publishedAt": "2026-12-28",
       "tag": "Patch Notes"
     },
     {
@@ -90,7 +94,7 @@
       "source": "YouTube",
       "channel": "YouTube",
       "url": "https://www.youtube.com/results?search_query=CODM+Season+11+meta+gunsmith+loadouts",
-      "publishedAt": "2026-12-25",
+      "publishedAt": "2026-12-28",
       "tag": "Video Analysis"
     },
     {
@@ -98,7 +102,7 @@
       "source": "YouTube",
       "channel": "YouTube",
       "url": "https://www.youtube.com/results?search_query=CODM+BR+meta+gunsmith+builds",
-      "publishedAt": "2026-12-25",
+      "publishedAt": "2026-12-28",
       "tag": "BR Meta"
     },
     {
@@ -106,7 +110,7 @@
       "source": "Patch Notes",
       "channel": "Patch Notes",
       "url": "https://www.callofduty.com/mobile",
-      "publishedAt": "2026-12-25",
+      "publishedAt": "2026-12-28",
       "tag": "Official"
     },
     {
@@ -114,7 +118,7 @@
       "source": "Forum",
       "channel": "Forum",
       "url": "https://www.reddit.com/r/CallOfDutyMobile/search/?q=gunsmith+meta&sort=new",
-      "publishedAt": "2026-12-25",
+      "publishedAt": "2026-12-28",
       "tag": "Community"
     }
   ]

@@ -260,6 +260,8 @@ const els = {
   armoryModal: document.getElementById('armoryModal'),
   btnCloseArmory: document.getElementById('btnCloseArmory'),
   btnArmoryVerifiedOnly: document.getElementById('btnArmoryVerifiedOnly'),
+  btnArmoryWikiSynced: document.getElementById('btnArmoryWikiSynced'),
+  btnArmoryAll: document.getElementById('btnArmoryAll'),
   armoryCountTag: document.getElementById('armoryCountTag'),
   armoryClassTabs: document.getElementById('armoryClassTabs'),
   armorySearchInput: document.getElementById('armorySearchInput'),
@@ -326,12 +328,16 @@ async function loadWeapon(weaponId) {
       if (!catEntry) throw new Error(`Unknown weapon: ${weaponId}`);
 
       const resolved = JSON.parse(JSON.stringify(catEntry));
-      // Attach ecosystem-appropriate attachment pool (never stamp RTC/OWC onto BOCW/Vanguard/MW2-3)
-      const ecoKey = resolved.ecosystem || 'classic_codm';
-      const classKey = resolved.attachmentPool || resolved.archetype || 'AR';
-      const ecoPools = state.attachmentsPools.ecosystems?.[ecoKey] || state.attachmentsPools.ecosystems?.classic_codm || {};
-      resolved.attachments = ecoPools[classKey] || ecoPools.AR || {};
-      resolved.attachmentsSource = resolved.attachmentsSource || 'ecosystem_fallback';
+      // Use real CoD Wiki scraped attachments if present; otherwise fall back to true ecosystem pool
+      if (resolved.attachments && Object.keys(resolved.attachments).length > 0) {
+        resolved.attachmentsSource = resolved.attachmentsSource || 'cod_wiki';
+      } else {
+        const ecoKey = resolved.ecosystem || 'classic_codm';
+        const classKey = resolved.attachmentPool || resolved.archetype || 'AR';
+        const ecoPools = state.attachmentsPools.ecosystems?.[ecoKey] || state.attachmentsPools.ecosystems?.classic_codm || {};
+        resolved.attachments = ecoPools[classKey] || ecoPools.AR || {};
+        resolved.attachmentsSource = resolved.attachmentsSource || 'ecosystem_fallback';
+      }
 
       // Map real PBR .glb model from dedicated models or archetypes manifest
       const archId = resolved.modelArchetype || 'm13';
@@ -667,19 +673,24 @@ function renderTelemetryAndVerdict() {
   els.verdictGradeBadge.textContent = verdict.grade;
   els.verdictScore.textContent = `${verdict.score}%`;
 
+  const srcLinkHtml = verdict.refBuild?.buildSourceUrl
+    ? ` <a href="${verdict.refBuild.buildSourceUrl}" target="_blank" rel="noopener noreferrer" style="color:var(--cyan);text-decoration:underline;margin-left:4px;font-size:10px">[${verdict.refBuild.buildSourceLabel || 'Source'} ↗]</a>`
+    : '';
+
   if (!verdict.isVerifiedBuild) {
     els.verdictTitle.textContent = `COMMUNITY / UNVERIFIED BUILD (${mode.shortLabel})`;
-    els.verdictDetails.innerHTML = `<span>${verdict.summary}</span>`;
+    els.verdictDetails.innerHTML = `<span>${verdict.summary}</span>${srcLinkHtml}`;
     els.btnApplyPerfect.classList.toggle('hidden', verdict.isExactMatch);
   } else if (verdict.isPerfect) {
     els.verdictTitle.textContent = `★ PERFECT BUILD — Optimal for ${mode.label}`;
-    els.verdictDetails.innerHTML = `<span>${verdict.summary}</span>`;
+    els.verdictDetails.innerHTML = `<span>${verdict.summary}</span>${srcLinkHtml}`;
     els.btnApplyPerfect.classList.add('hidden');
   } else {
     els.verdictTitle.textContent = `COMPARING VS. PERFECT BUILD (${mode.shortLabel})`;
-    els.verdictDetails.innerHTML = verdict.tradeoffs
-      .map((t) => `<span class="tradeoff-pill ${t.good ? 'good' : 'bad'}">${t.text}</span>`)
-      .join('');
+    els.verdictDetails.innerHTML =
+      verdict.tradeoffs
+        .map((t) => `<span class="tradeoff-pill ${t.good ? 'good' : 'bad'}">${t.text}</span>`)
+        .join('') + srcLinkHtml;
     els.btnApplyPerfect.classList.remove('hidden');
   }
 
@@ -705,9 +716,11 @@ function renderTelemetryAndVerdict() {
   els.mobPopTitle.textContent = verdict.isPerfect
     ? `★ PERFECT BUILD (${mode.shortLabel})`
     : `${verdict.grade} (${verdict.score}%) vs. Perfect`;
-  els.mobPopDetails.innerHTML = verdict.isPerfect
-    ? `<span>${verdict.summary}</span>`
-    : verdict.tradeoffs.map((t) => `<span class="tradeoff-pill ${t.good ? 'good' : 'bad'}">${t.text}</span>`).join('');
+  els.mobPopDetails.innerHTML =
+    (verdict.isPerfect
+      ? `<span>${verdict.summary}</span>`
+      : verdict.tradeoffs.map((t) => `<span class="tradeoff-pill ${t.good ? 'good' : 'bad'}">${t.text}</span>`).join('')) +
+    srcLinkHtml;
   els.btnMobApplyPerfect.classList.toggle('hidden', verdict.isPerfect);
 
   const ttkDiff = builtBal.effectiveTtkMs - refBal.effectiveTtkMs;
@@ -911,15 +924,17 @@ function renderArmoryModal() {
   const filtered = state.catalog
     .filter((w) => {
       const isVerified = Boolean(state.weaponOverridesIndex[w.id]?.verifiedBuild);
+      const isWiki = !isVerified && w.attachmentsSource === 'cod_wiki';
       if (state.armoryScope === 'verified' && !isVerified) return false;
+      if (state.armoryScope === 'wiki' && !isWiki) return false;
       if (state.armoryClass !== 'ALL' && w.archetype !== state.armoryClass) return false;
       if (state.armoryTier !== 'ALL' && w[tierKey] !== state.armoryTier) return false;
       if (q && !w.name.toLowerCase().includes(q) && !w.class.toLowerCase().includes(q)) return false;
       return true;
     })
     .sort((a, b) => {
-      const va = state.weaponOverridesIndex[a.id]?.verifiedBuild ? 1 : 0;
-      const vb = state.weaponOverridesIndex[b.id]?.verifiedBuild ? 1 : 0;
+      const va = state.weaponOverridesIndex[a.id]?.verifiedBuild ? 2 : a.attachmentsSource === 'cod_wiki' ? 1 : 0;
+      const vb = state.weaponOverridesIndex[b.id]?.verifiedBuild ? 2 : b.attachmentsSource === 'cod_wiki' ? 1 : 0;
       if (va !== vb) return vb - va;
       return a.name.localeCompare(b.name);
     });
@@ -929,6 +944,7 @@ function renderArmoryModal() {
   els.armoryWeaponGrid.innerHTML = '';
   for (const w of filtered) {
     const isVerified = Boolean(state.weaponOverridesIndex[w.id]?.verifiedBuild);
+    const isWiki = !isVerified && w.attachmentsSource === 'cod_wiki';
     const card = document.createElement('button');
     card.className = `armory-gun-card ${w.id === state.currentWeaponId ? 'selected' : ''}`;
     card.innerHTML = `
@@ -938,7 +954,7 @@ function renderArmoryModal() {
       </div>
       <div class="meta-gun-head">
         <span class="micro-label">${w.class}</span>
-        ${isVerified ? '<span class="verified-chip">✓ VERIFIED</span>' : ''}
+        ${isVerified ? '<span class="verified-chip">✓ VERIFIED</span>' : isWiki ? '<span class="mini-tag mini-tag-cyan">WIKI</span>' : ''}
       </div>
       <div class="armory-gun-stats">
         <span>${w.baseStats.rpm} RPM</span>
@@ -1780,9 +1796,12 @@ async function init() {
       state.weaponOverridesIndex[ov.id] = ov;
     }
     const verifiedCount = Object.values(state.weaponOverridesIndex).filter((v) => v.verifiedBuild).length;
-    if (els.btnArmoryVerifiedOnly) {
-      els.btnArmoryVerifiedOnly.textContent = `VERIFIED ONLY (${verifiedCount})`;
-    }
+    const wikiCount = state.catalog.filter(
+      (w) => !state.weaponOverridesIndex[w.id]?.verifiedBuild && w.attachmentsSource === 'cod_wiki'
+    ).length;
+    if (els.btnArmoryVerifiedOnly) els.btnArmoryVerifiedOnly.textContent = `VERIFIED (${verifiedCount})`;
+    if (els.btnArmoryWikiSynced) els.btnArmoryWikiSynced.textContent = `WIKI-SYNCED (${wikiCount})`;
+    if (els.btnArmoryAll) els.btnArmoryAll.textContent = `ALL (${state.catalog.length})`;
 
     const shared = parseHashState();
     if (shared?.w && (state.weaponOverridesIndex[shared.w] || state.catalog.some((w) => w.id === shared.w))) {
