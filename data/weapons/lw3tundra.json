@@ -57,6 +57,74 @@
           "adsTimePct": 4,
           "silenced": true
         }
+      },
+      {
+        "id": "lw3tundra_muz_stabilizer_308",
+        "name": "Stabilizer .308",
+        "visualType": "muzzle_brake",
+        "pros": [
+          "-13% Vertical Recoil",
+          "-9% Horizontal Recoil"
+        ],
+        "cons": [
+          "+5% ADS Time"
+        ],
+        "modifiers": {
+          "verticalRecoilPct": -13,
+          "horizontalRecoilPct": -9,
+          "adsTimePct": 5
+        }
+      },
+      {
+        "id": "lw3tundra_muz_infantry_compensator",
+        "name": "Infantry Compensator",
+        "visualType": "muzzle_brake",
+        "pros": [
+          "-13% Vertical Recoil",
+          "-9% Horizontal Recoil"
+        ],
+        "cons": [
+          "+5% ADS Time"
+        ],
+        "modifiers": {
+          "verticalRecoilPct": -13,
+          "horizontalRecoilPct": -9,
+          "adsTimePct": 5
+        }
+      },
+      {
+        "id": "lw3tundra_muz_wrapped_suppressor",
+        "name": "Wrapped Suppressor",
+        "visualType": "suppressor_long",
+        "pros": [
+          "Silenced",
+          "+10% Damage Range"
+        ],
+        "cons": [
+          "+4% ADS Time"
+        ],
+        "modifiers": {
+          "silenced": true,
+          "rangePct": 10,
+          "adsTimePct": 4
+        }
+      },
+      {
+        "id": "lw3tundra_muz_socom_eliminator",
+        "name": "SOCOM Eliminator",
+        "visualType": "muzzle_brake",
+        "pros": [
+          "-13% Vertical Recoil",
+          "-9% Horizontal Recoil"
+        ],
+        "cons": [
+          "+5% ADS Time"
+        ],
+        "modifiers": {
+          "verticalRecoilPct": -13,
+          "horizontalRecoilPct": -9,
+          "adsTimePct": 5
+        }
       }
     ],
     "barrel": [
@@ -96,6 +164,89 @@
           "hitFlinchPct": -18,
           "adsTimePct": 12
         }
+      },
+      {
+        "id": "lw3tundra_bar_28_2_extended",
+        "name": "28.2\" Extended",
+        "visualType": "barrel_long",
+        "pros": [
+          "+26% Damage Range",
+          "+22% Bullet Speed",
+          "-10% Vertical Recoil"
+        ],
+        "cons": [
+          "+11% ADS Time",
+          "-3% Movement Speed"
+        ],
+        "modifiers": {
+          "rangePct": 26,
+          "bulletSpeedPct": 22,
+          "verticalRecoilPct": -10,
+          "adsSpreadPct": -8,
+          "adsTimePct": 11,
+          "movementSpeedPct": -3
+        }
+      },
+      {
+        "id": "lw3tundra_bar_26_5_cavalry_lancer",
+        "name": "26.5\" Cavalry Lancer",
+        "visualType": "barrel_long",
+        "pros": [
+          "+26% Damage Range",
+          "+22% Bullet Speed",
+          "-10% Vertical Recoil"
+        ],
+        "cons": [
+          "+11% ADS Time",
+          "-3% Movement Speed"
+        ],
+        "modifiers": {
+          "rangePct": 26,
+          "bulletSpeedPct": 22,
+          "verticalRecoilPct": -10,
+          "adsSpreadPct": -8,
+          "adsTimePct": 11,
+          "movementSpeedPct": -3
+        }
+      },
+      {
+        "id": "lw3tundra_bar_25_8_rapid_fire",
+        "name": "25.8\" Rapid Fire",
+        "visualType": "barrel_long",
+        "pros": [
+          "+10% Fire Rate",
+          "+16% Bullet Speed"
+        ],
+        "cons": [
+          "+8% Vertical Recoil"
+        ],
+        "modifiers": {
+          "rpmPct": 10,
+          "bulletSpeedPct": 16,
+          "verticalRecoilPct": 8
+        }
+      },
+      {
+        "id": "lw3tundra_bar_26_5_hammer_forged",
+        "name": "26.5\" Hammer Forged",
+        "visualType": "barrel_long",
+        "pros": [
+          "+26% Damage Range",
+          "+22% Bullet Speed",
+          "-10% Vertical Recoil"
+        ],
+        "cons": [
+          "+11% ADS Time",
+          "-3% Movement Speed"
+        ],
+        "modifiers": {
+          "rangePct": 26,
+          "bulletSpeedPct": 22,
+          "verticalRecoilPct": -10,
+          "adsSpreadPct": -8,
+          "adsTimePct": 11,
+          "movementSpeedPct": -3
+        }
       }
     ],
     "optic": [
@@ -107,7 +258,127 @@
           "Crisp 8x Cold War Scope"
         ],
         "cons": [],
-        "modifiers": {}
+        "modifiers": {},
+        "sightType": "sniper"
+      },
+      {
+        "id": "lw3tundra_opt_3x_tactical_scope_a",
+        "name": "3X Tactical Scope A",
+        "visualType": "optic_scope_mid",
+        "pros": [
+          "Long-Range Optical Zoom",
+          "-8% Hit Flinch"
+        ],
+        "cons": [
+          "+6% ADS Time"
+        ],
+        "modifiers": {
+          "adsTimePct": 6,
+          "hitFlinchPct": -8
+        },
+        "sightType": "sniper"
+      },
+      {
+        "id": "lw3tundra_opt_tactical_scope",
+        "name": "Tactical Scope",
+        "visualType": "optic_scope_mid",
+        "pros": [
+          "Long-Range Optical Zoom",
+          "-8% Hit Flinch"
+        ],
+        "cons": [
+          "+6% ADS Time"
+        ],
+        "modifiers": {
+          "adsTimePct": 6,
+          "hitFlinchPct": -8
+        },
+        "sightType": "sniper"
+      },
+      {
+        "id": "lw3tundra_opt_3x_tactical_scope_b",
+        "name": "3X Tactical Scope B",
+        "visualType": "optic_scope_mid",
+        "pros": [
+          "Long-Range Optical Zoom",
+          "-8% Hit Flinch"
+        ],
+        "cons": [
+          "+6% ADS Time"
+        ],
+        "modifiers": {
+          "adsTimePct": 6,
+          "hitFlinchPct": -8
+        },
+        "sightType": "sniper"
+      },
+      {
+        "id": "lw3tundra_opt_3x_tactical_scope_c",
+        "name": "3X Tactical Scope C",
+        "visualType": "optic_scope_mid",
+        "pros": [
+          "Long-Range Optical Zoom",
+          "-8% Hit Flinch"
+        ],
+        "cons": [
+          "+6% ADS Time"
+        ],
+        "modifiers": {
+          "adsTimePct": 6,
+          "hitFlinchPct": -8
+        },
+        "sightType": "sniper"
+      },
+      {
+        "id": "lw3tundra_opt_4x_tactical_scope",
+        "name": "4X Tactical Scope",
+        "visualType": "optic_scope_mid",
+        "pros": [
+          "Long-Range Optical Zoom",
+          "-8% Hit Flinch"
+        ],
+        "cons": [
+          "+6% ADS Time"
+        ],
+        "modifiers": {
+          "adsTimePct": 6,
+          "hitFlinchPct": -8
+        },
+        "sightType": "sniper"
+      },
+      {
+        "id": "lw3tundra_opt_6x_tactical_scope_b",
+        "name": "6X Tactical Scope B",
+        "visualType": "optic_sniper",
+        "pros": [
+          "Long-Range Optical Zoom",
+          "-8% Hit Flinch"
+        ],
+        "cons": [
+          "+6% ADS Time"
+        ],
+        "modifiers": {
+          "adsTimePct": 6,
+          "hitFlinchPct": -8
+        },
+        "sightType": "sniper"
+      },
+      {
+        "id": "lw3tundra_opt_6x_tactical_scope_c",
+        "name": "6X Tactical Scope C",
+        "visualType": "optic_sniper",
+        "pros": [
+          "Long-Range Optical Zoom",
+          "-8% Hit Flinch"
+        ],
+        "cons": [
+          "+6% ADS Time"
+        ],
+        "modifiers": {
+          "adsTimePct": 6,
+          "hitFlinchPct": -8
+        },
+        "sightType": "sniper"
       }
     ],
     "stock": [
@@ -127,6 +398,96 @@
           "adsMovementSpeedPct": 10,
           "adsTimePct": 4
         }
+      },
+      {
+        "id": "lw3tundra_sto_tactical_stock",
+        "name": "Tactical Stock",
+        "visualType": "stock_skeleton",
+        "pros": [
+          "-9% ADS Time",
+          "+12% ADS Strafe"
+        ],
+        "cons": [
+          "+8% Hit Flinch"
+        ],
+        "modifiers": {
+          "adsTimePct": -9,
+          "adsMovementSpeedPct": 12,
+          "sprintToFirePct": -8,
+          "hitFlinchPct": 8
+        }
+      },
+      {
+        "id": "lw3tundra_sto_cqb_pad",
+        "name": "CQB Pad",
+        "visualType": "stock_skeleton",
+        "pros": [
+          "-9% ADS Time",
+          "+12% ADS Strafe"
+        ],
+        "cons": [
+          "+8% Hit Flinch"
+        ],
+        "modifiers": {
+          "adsTimePct": -9,
+          "adsMovementSpeedPct": 12,
+          "sprintToFirePct": -8,
+          "hitFlinchPct": 8
+        }
+      },
+      {
+        "id": "lw3tundra_sto_haste_stock",
+        "name": "Haste Stock",
+        "visualType": "stock_skeleton",
+        "pros": [
+          "-9% ADS Time",
+          "+12% ADS Strafe"
+        ],
+        "cons": [
+          "+8% Hit Flinch"
+        ],
+        "modifiers": {
+          "adsTimePct": -9,
+          "adsMovementSpeedPct": 12,
+          "sprintToFirePct": -8,
+          "hitFlinchPct": 8
+        }
+      },
+      {
+        "id": "lw3tundra_sto_marathon_stock",
+        "name": "Marathon Stock",
+        "visualType": "stock_skeleton",
+        "pros": [
+          "-9% ADS Time",
+          "+12% ADS Strafe"
+        ],
+        "cons": [
+          "+8% Hit Flinch"
+        ],
+        "modifiers": {
+          "adsTimePct": -9,
+          "adsMovementSpeedPct": 12,
+          "sprintToFirePct": -8,
+          "hitFlinchPct": 8
+        }
+      },
+      {
+        "id": "lw3tundra_sto_sas_combat_stock",
+        "name": "SAS Combat Stock",
+        "visualType": "stock_skeleton",
+        "pros": [
+          "-9% ADS Time",
+          "+12% ADS Strafe"
+        ],
+        "cons": [
+          "+8% Hit Flinch"
+        ],
+        "modifiers": {
+          "adsTimePct": -9,
+          "adsMovementSpeedPct": 12,
+          "sprintToFirePct": -8,
+          "hitFlinchPct": 8
+        }
       }
     ],
     "perk": [
@@ -141,6 +502,99 @@
         "cons": [],
         "modifiers": {
           "bulletSpeedPct": 8
+        }
+      },
+      {
+        "id": "lw3tundra_per_headshot_slow",
+        "name": "Headshot Slow",
+        "visualType": "none",
+        "pros": [
+          "-8% Sprint-to-Fire"
+        ],
+        "cons": [],
+        "modifiers": {
+          "sprintToFirePct": -8,
+          "perkEffect": "tactical"
+        }
+      },
+      {
+        "id": "lw3tundra_per_fast_switch",
+        "name": "Fast Switch",
+        "visualType": "none",
+        "pros": [
+          "-8% Sprint-to-Fire"
+        ],
+        "cons": [],
+        "modifiers": {
+          "sprintToFirePct": -8,
+          "perkEffect": "tactical"
+        }
+      },
+      {
+        "id": "lw3tundra_per_sleight_of_hand",
+        "name": "Sleight of Hand",
+        "visualType": "none",
+        "pros": [
+          "-18% Reload Time"
+        ],
+        "cons": [],
+        "modifiers": {
+          "reloadTimePct": -18
+        }
+      },
+      {
+        "id": "lw3tundra_per_wounding",
+        "name": "Wounding",
+        "visualType": "none",
+        "pros": [
+          "Tactical Combat Perk",
+          "-14% Hit Flinch"
+        ],
+        "cons": [],
+        "modifiers": {
+          "hitFlinchPct": -14,
+          "perkEffect": "wounding"
+        }
+      },
+      {
+        "id": "lw3tundra_per_full_ammo",
+        "name": "Full Ammo",
+        "visualType": "none",
+        "pros": [
+          "Tactical Combat Perk",
+          "-14% Hit Flinch"
+        ],
+        "cons": [],
+        "modifiers": {
+          "hitFlinchPct": -14,
+          "perkEffect": "full_ammo"
+        }
+      },
+      {
+        "id": "lw3tundra_per_disable",
+        "name": "Disable",
+        "visualType": "none",
+        "pros": [
+          "Slows Hit Targets",
+          "-8% Hit Flinch"
+        ],
+        "cons": [],
+        "modifiers": {
+          "hitFlinchPct": -8,
+          "perkEffect": "disable"
+        }
+      },
+      {
+        "id": "lw3tundra_per_bullet_return",
+        "name": "Bullet Return",
+        "visualType": "none",
+        "pros": [
+          "-8% Sprint-to-Fire"
+        ],
+        "cons": [],
+        "modifiers": {
+          "sprintToFirePct": -8,
+          "perkEffect": "tactical"
         }
       }
     ],
@@ -160,9 +614,94 @@
           "adsTimePct": -8,
           "adsSpreadPct": -12
         }
+      },
+      {
+        "id": "lw3tundra_las_tiger_team_spotlight",
+        "name": "Tiger Team Spotlight",
+        "visualType": "laser_red",
+        "pros": [
+          "+4% Movement Speed",
+          "-18% Hipfire Spread"
+        ],
+        "cons": [
+          "Visible Laser"
+        ],
+        "modifiers": {
+          "movementSpeedPct": 4,
+          "hipfireSpreadPct": -18
+        }
       }
     ],
-    "underbarrel": [],
+    "underbarrel": [
+      {
+        "id": "lw3tundra_und_infiltrator_grip",
+        "name": "Infiltrator Grip",
+        "visualType": "grip_vertical",
+        "pros": [
+          "-14% Vertical Recoil",
+          "-8% ADS Spread"
+        ],
+        "cons": [
+          "+7% ADS Time"
+        ],
+        "modifiers": {
+          "verticalRecoilPct": -14,
+          "adsSpreadPct": -8,
+          "adsTimePct": 7
+        }
+      },
+      {
+        "id": "lw3tundra_und_patrol_foregrip",
+        "name": "Patrol Foregrip",
+        "visualType": "grip_vertical",
+        "pros": [
+          "-14% Vertical Recoil",
+          "-8% ADS Spread"
+        ],
+        "cons": [
+          "+7% ADS Time"
+        ],
+        "modifiers": {
+          "verticalRecoilPct": -14,
+          "adsSpreadPct": -8,
+          "adsTimePct": 7
+        }
+      },
+      {
+        "id": "lw3tundra_und_striker_foregrip",
+        "name": "Striker Foregrip",
+        "visualType": "grip_vertical",
+        "pros": [
+          "-14% Vertical Recoil",
+          "-8% ADS Spread"
+        ],
+        "cons": [
+          "+7% ADS Time"
+        ],
+        "modifiers": {
+          "verticalRecoilPct": -14,
+          "adsSpreadPct": -8,
+          "adsTimePct": 7
+        }
+      },
+      {
+        "id": "lw3tundra_und_sfod_fast_foregrip",
+        "name": "SFOD Fast Foregrip",
+        "visualType": "grip_vertical",
+        "pros": [
+          "-14% Vertical Recoil",
+          "-8% ADS Spread"
+        ],
+        "cons": [
+          "+7% ADS Time"
+        ],
+        "modifiers": {
+          "verticalRecoilPct": -14,
+          "adsSpreadPct": -8,
+          "adsTimePct": 7
+        }
+      }
+    ],
     "ammunition": [
       {
         "id": "tun_mag_7",
@@ -177,6 +716,95 @@
         "modifiers": {
           "magSizeSet": 7,
           "adsTimePct": 3
+        }
+      },
+      {
+        "id": "lw3tundra_amm_7_rnd",
+        "name": "7 Rnd",
+        "visualType": "mag_extended",
+        "pros": [
+          "7 Round Capacity"
+        ],
+        "cons": [
+          "+4% ADS Time"
+        ],
+        "modifiers": {
+          "magSizeSet": 7,
+          "adsTimePct": 4
+        }
+      },
+      {
+        "id": "lw3tundra_amm_fast_mag",
+        "name": "Fast Mag",
+        "visualType": "mag_standard",
+        "pros": [
+          "-18% Reload Time"
+        ],
+        "cons": [],
+        "modifiers": {
+          "reloadTimePct": -18
+        }
+      },
+      {
+        "id": "lw3tundra_amm_7_rnd_speed_mag",
+        "name": "7 Rnd Speed Mag",
+        "visualType": "mag_extended",
+        "pros": [
+          "7 Round Capacity"
+        ],
+        "cons": [
+          "+4% ADS Time"
+        ],
+        "modifiers": {
+          "magSizeSet": 7,
+          "adsTimePct": 4
+        }
+      },
+      {
+        "id": "lw3tundra_amm_stanag_9_rnd",
+        "name": "STANAG 9 Rnd",
+        "visualType": "mag_extended",
+        "pros": [
+          "9 Round Capacity"
+        ],
+        "cons": [
+          "+4% ADS Time"
+        ],
+        "modifiers": {
+          "magSizeSet": 9,
+          "adsTimePct": 4
+        }
+      },
+      {
+        "id": "lw3tundra_amm_vandal_speed_loader",
+        "name": "Vandal Speed Loader",
+        "visualType": "mag_extended",
+        "pros": [
+          "+8 Magazine Capacity"
+        ],
+        "cons": [
+          "+3% ADS Time"
+        ],
+        "modifiers": {
+          "magSizeDelta": 8,
+          "adsTimePct": 3
+        }
+      },
+      {
+        "id": "lw3tundra_amm_salvo_9_rnd_fast_mag",
+        "name": "SALVO 9 Rnd Fast Mag",
+        "visualType": "mag_standard",
+        "pros": [
+          "9 Round Capacity",
+          "-18% Reload Time"
+        ],
+        "cons": [
+          "+4% ADS Time"
+        ],
+        "modifiers": {
+          "magSizeSet": 9,
+          "adsTimePct": 4,
+          "reloadTimePct": -18
         }
       }
     ],
@@ -194,6 +822,89 @@
         "modifiers": {
           "adsTimePct": -15,
           "sprintToFirePct": 8
+        }
+      },
+      {
+        "id": "lw3tundra_rea_rustle_grip_tape",
+        "name": "Rustle Grip Tape",
+        "visualType": "grip_tape",
+        "pros": [
+          "-13% ADS Spread",
+          "-12% Hit Flinch"
+        ],
+        "cons": [
+          "-3% ADS Strafe"
+        ],
+        "modifiers": {
+          "adsSpreadPct": -13,
+          "hitFlinchPct": -12,
+          "adsMovementSpeedPct": -3
+        }
+      },
+      {
+        "id": "lw3tundra_rea_dropshot_wrap",
+        "name": "Dropshot Wrap",
+        "visualType": "grip_tape",
+        "pros": [
+          "-13% ADS Spread",
+          "-12% Hit Flinch"
+        ],
+        "cons": [
+          "-3% ADS Strafe"
+        ],
+        "modifiers": {
+          "adsSpreadPct": -13,
+          "hitFlinchPct": -12,
+          "adsMovementSpeedPct": -3
+        }
+      },
+      {
+        "id": "lw3tundra_rea_field_tape",
+        "name": "Field Tape",
+        "visualType": "grip_tape",
+        "pros": [
+          "-13% Vertical Recoil"
+        ],
+        "cons": [
+          "+6% ADS Spread"
+        ],
+        "modifiers": {
+          "verticalRecoilPct": -13,
+          "adsSpreadPct": 6
+        }
+      },
+      {
+        "id": "lw3tundra_rea_scrapper_grip",
+        "name": "Scrapper Grip",
+        "visualType": "grip_tape",
+        "pros": [
+          "-13% ADS Spread",
+          "-12% Hit Flinch"
+        ],
+        "cons": [
+          "-3% ADS Strafe"
+        ],
+        "modifiers": {
+          "adsSpreadPct": -13,
+          "hitFlinchPct": -12,
+          "adsMovementSpeedPct": -3
+        }
+      },
+      {
+        "id": "lw3tundra_rea_airborne_elastic_wrap",
+        "name": "Airborne Elastic Wrap",
+        "visualType": "grip_tape",
+        "pros": [
+          "-8% ADS Time",
+          "-14% Sprint-to-Fire"
+        ],
+        "cons": [
+          "+6% ADS Spread"
+        ],
+        "modifiers": {
+          "adsTimePct": -8,
+          "sprintToFirePct": -14,
+          "adsSpreadPct": 6
         }
       }
     ]

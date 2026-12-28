@@ -82,6 +82,74 @@
           "hipfireSpreadPct": -10,
           "adsTimePct": 4
         }
+      },
+      {
+        "id": "ram7_muz_owc_light_compensator",
+        "name": "OWC Light Compensator",
+        "visualType": "muzzle_brake",
+        "pros": [
+          "-13% Vertical Recoil",
+          "-9% Horizontal Recoil"
+        ],
+        "cons": [
+          "+5% ADS Time"
+        ],
+        "modifiers": {
+          "verticalRecoilPct": -13,
+          "horizontalRecoilPct": -9,
+          "adsTimePct": 5
+        }
+      },
+      {
+        "id": "ram7_muz_rtc_light_muzzle_brake",
+        "name": "RTC Light Muzzle Brake",
+        "visualType": "muzzle_brake",
+        "pros": [
+          "-13% Vertical Recoil",
+          "-9% Horizontal Recoil"
+        ],
+        "cons": [
+          "+5% ADS Time"
+        ],
+        "modifiers": {
+          "verticalRecoilPct": -13,
+          "horizontalRecoilPct": -9,
+          "adsTimePct": 5
+        }
+      },
+      {
+        "id": "ram7_muz_owc_light_suppressor",
+        "name": "OWC Light Suppressor",
+        "visualType": "suppressor_short",
+        "pros": [
+          "Silenced"
+        ],
+        "cons": [
+          "Damage Range"
+        ],
+        "modifiers": {
+          "silenced": true
+        }
+      },
+      {
+        "id": "ram7_muz_monolithic_suppressor",
+        "name": "Monolithic Suppressor",
+        "visualType": "suppressor_long",
+        "pros": [
+          "Silenced",
+          "+ Damage Range"
+        ],
+        "cons": [
+          "+ 7.0% ADS Bullet Spread (except Oden, SR, MR)",
+          "+ ADS Time",
+          "+ 20.0% Aiming Crosshair Drift (SR, MR)",
+          "35.0% Lung Refresher (SR, MR)"
+        ],
+        "modifiers": {
+          "silenced": true,
+          "adsSpreadPct": 7.0,
+          "adsMovementSpeedPct": 5.0
+        }
       }
     ],
     "barrel": [
@@ -107,6 +175,47 @@
           "adsTimePct": 12,
           "movementSpeedPct": -3
         }
+      },
+      {
+        "id": "ram7_bar_ftac_13_5_compact",
+        "name": "FTAC 13.5\" Compact",
+        "visualType": "barrel_short",
+        "pros": [
+          "-12% ADS Time",
+          "+3% Movement Speed"
+        ],
+        "cons": [
+          "-12% Damage Range",
+          "+8% Vertical Recoil"
+        ],
+        "modifiers": {
+          "adsTimePct": -12,
+          "movementSpeedPct": 3,
+          "rangePct": -12,
+          "verticalRecoilPct": 8
+        }
+      },
+      {
+        "id": "ram7_bar_forge_tac_eclipse",
+        "name": "FORGE TAC Eclipse",
+        "visualType": "barrel_long",
+        "pros": [
+          "+26% Damage Range",
+          "+22% Bullet Speed",
+          "-10% Vertical Recoil"
+        ],
+        "cons": [
+          "+11% ADS Time",
+          "-3% Movement Speed"
+        ],
+        "modifiers": {
+          "rangePct": 26,
+          "bulletSpeedPct": 22,
+          "verticalRecoilPct": -10,
+          "adsSpreadPct": -8,
+          "adsTimePct": 11,
+          "movementSpeedPct": -3
+        }
       }
     ],
     "optic": [
@@ -122,7 +231,132 @@
         ],
         "modifiers": {
           "adsTimePct": 2
-        }
+        },
+        "sightType": "reddot"
+      },
+      {
+        "id": "ram7_opt_red_dot_sight_1",
+        "name": "Red Dot Sight 1",
+        "visualType": "optic_reddot",
+        "pros": [
+          "Clean 1x Precision Sight"
+        ],
+        "cons": [
+          "+2% ADS Time"
+        ],
+        "modifiers": {
+          "adsTimePct": 2
+        },
+        "sightType": "reddot"
+      },
+      {
+        "id": "ram7_opt_red_dot_sight_2",
+        "name": "Red Dot Sight 2",
+        "visualType": "optic_reddot",
+        "pros": [
+          "Clean 1x Precision Sight"
+        ],
+        "cons": [
+          "+2% ADS Time"
+        ],
+        "modifiers": {
+          "adsTimePct": 2
+        },
+        "sightType": "reddot"
+      },
+      {
+        "id": "ram7_opt_red_dot_sight_3",
+        "name": "Red Dot Sight 3",
+        "visualType": "optic_reddot",
+        "pros": [
+          "Clean 1x Precision Sight"
+        ],
+        "cons": [
+          "+2% ADS Time"
+        ],
+        "modifiers": {
+          "adsTimePct": 2
+        },
+        "sightType": "reddot"
+      },
+      {
+        "id": "ram7_opt_tactical_scope",
+        "name": "Tactical Scope",
+        "visualType": "optic_scope_mid",
+        "pros": [
+          "Long-Range Optical Zoom",
+          "-8% Hit Flinch"
+        ],
+        "cons": [
+          "+6% ADS Time"
+        ],
+        "modifiers": {
+          "adsTimePct": 6,
+          "hitFlinchPct": -8
+        },
+        "sightType": "sniper"
+      },
+      {
+        "id": "ram7_opt_red_dot_sight_4",
+        "name": "Red Dot Sight 4",
+        "visualType": "optic_reddot",
+        "pros": [
+          "Clean 1x Precision Sight"
+        ],
+        "cons": [
+          "+2% ADS Time"
+        ],
+        "modifiers": {
+          "adsTimePct": 2
+        },
+        "sightType": "reddot"
+      },
+      {
+        "id": "ram7_opt_red_dot_sight_5",
+        "name": "Red Dot Sight 5",
+        "visualType": "optic_reddot",
+        "pros": [
+          "Clean 1x Precision Sight"
+        ],
+        "cons": [
+          "+2% ADS Time"
+        ],
+        "modifiers": {
+          "adsTimePct": 2
+        },
+        "sightType": "reddot"
+      },
+      {
+        "id": "ram7_opt_red_dot_sight_6",
+        "name": "Red Dot Sight 6",
+        "visualType": "optic_reddot",
+        "pros": [
+          "Clean 1x Precision Sight"
+        ],
+        "cons": [
+          "+2% ADS Time"
+        ],
+        "modifiers": {
+          "adsTimePct": 2
+        },
+        "sightType": "reddot"
+      },
+      {
+        "id": "ram7_opt_classic_holographic_sight",
+        "name": "Classic Holographic Sight",
+        "visualType": "optic_holo",
+        "pros": [
+          "1.5x Holographic Sight",
+          "-4% ADS Spread"
+        ],
+        "cons": [
+          "+4% ADS Time"
+        ],
+        "modifiers": {
+          "adsTimePct": 4,
+          "adsSpreadPct": -4
+        },
+        "sightType": "holo"
       }
     ],
     "stock": [
@@ -144,6 +378,41 @@
           "movementSpeedPct": 4,
           "hitFlinchPct": 10
         }
+      },
+      {
+        "id": "ram7_sto_ftac_balance",
+        "name": "FTAC Balance",
+        "visualType": "stock_skeleton",
+        "pros": [
+          "-9% ADS Time",
+          "+12% ADS Strafe"
+        ],
+        "cons": [
+          "+8% Hit Flinch"
+        ],
+        "modifiers": {
+          "adsTimePct": -9,
+          "adsMovementSpeedPct": 12,
+          "sprintToFirePct": -8,
+          "hitFlinchPct": 8
+        }
+      },
+      {
+        "id": "ram7_sto_xrk_ultralight_hollow",
+        "name": "XRK Ultralight Hollow",
+        "visualType": "stock_skeleton",
+        "pros": [
+          "+ 20.0% ADS Movement Speed"
+        ],
+        "cons": [
+          "+ 5.0% Horizontal Recoil",
+          "+ 10.0% Vertical Recoil"
+        ],
+        "modifiers": {
+          "adsMovementSpeedPct": 20.0,
+          "horizontalRecoilPct": 5.0,
+          "verticalRecoilPct": 10.0
+        }
       }
     ],
     "perk": [
@@ -158,6 +427,99 @@
         "cons": [],
         "modifiers": {
           "bulletSpeedPct": 6
+        }
+      },
+      {
+        "id": "ram7_per_sleight_of_hand",
+        "name": "Sleight of Hand",
+        "visualType": "none",
+        "pros": [
+          "-18% Reload Time"
+        ],
+        "cons": [],
+        "modifiers": {
+          "reloadTimePct": -18
+        }
+      },
+      {
+        "id": "ram7_per_tough",
+        "name": "Tough",
+        "visualType": "none",
+        "pros": [
+          "Tactical Combat Perk",
+          "-14% Hit Flinch"
+        ],
+        "cons": [],
+        "modifiers": {
+          "hitFlinchPct": -14,
+          "perkEffect": "tough"
+        }
+      },
+      {
+        "id": "ram7_per_full_ammo",
+        "name": "Full Ammo",
+        "visualType": "none",
+        "pros": [
+          "Tactical Combat Perk",
+          "-14% Hit Flinch"
+        ],
+        "cons": [],
+        "modifiers": {
+          "hitFlinchPct": -14,
+          "perkEffect": "full_ammo"
+        }
+      },
+      {
+        "id": "ram7_per_disable",
+        "name": "Disable",
+        "visualType": "none",
+        "pros": [
+          "Slows Hit Targets",
+          "-8% Hit Flinch"
+        ],
+        "cons": [],
+        "modifiers": {
+          "hitFlinchPct": -8,
+          "perkEffect": "disable"
+        }
+      },
+      {
+        "id": "ram7_per_melee_master",
+        "name": "Melee Master",
+        "visualType": "none",
+        "pros": [
+          "-8% Sprint-to-Fire"
+        ],
+        "cons": [],
+        "modifiers": {
+          "sprintToFirePct": -8,
+          "perkEffect": "tactical"
+        }
+      },
+      {
+        "id": "ram7_per_wounding",
+        "name": "Wounding",
+        "visualType": "none",
+        "pros": [
+          "Tactical Combat Perk",
+          "-14% Hit Flinch"
+        ],
+        "cons": [],
+        "modifiers": {
+          "hitFlinchPct": -14,
+          "perkEffect": "wounding"
+        }
+      },
+      {
+        "id": "ram7_per_long_shot",
+        "name": "Long Shot",
+        "visualType": "none",
+        "pros": [
+          "+ 10.0% Damage Range"
+        ],
+        "cons": [],
+        "modifiers": {
+          "rangePct": 10.0
         }
       }
     ],
@@ -176,6 +538,38 @@
         "modifiers": {
           "adsTimePct": -8,
           "adsSpreadPct": -12
+        }
+      },
+      {
+        "id": "ram7_las_rtc_laser_1mw",
+        "name": "RTC Laser 1mW",
+        "visualType": "laser_cyan",
+        "pros": [
+          "-8% ADS Time",
+          "-12% ADS Spread"
+        ],
+        "cons": [
+          "Visible ADS Laser"
+        ],
+        "modifiers": {
+          "adsTimePct": -8,
+          "adsSpreadPct": -12
+        }
+      },
+      {
+        "id": "ram7_las_mip_laser_5mw",
+        "name": "MIP Laser 5mW",
+        "visualType": "laser_red",
+        "pros": [
+          "-22% Hipfire Spread",
+          "-18% Sprint-to-Fire"
+        ],
+        "cons": [
+          "Visible Hipfire Laser"
+        ],
+        "modifiers": {
+          "hipfireSpreadPct": -22,
+          "sprintToFirePct": -18
         }
       }
     ],
@@ -196,6 +590,74 @@
           "horizontalRecoilPct": -10,
           "adsMovementSpeedPct": -3
         }
+      },
+      {
+        "id": "ram7_und_strike_foregrip",
+        "name": "Strike Foregrip",
+        "visualType": "grip_vertical",
+        "pros": [
+          "-14% Vertical Recoil",
+          "-8% ADS Spread"
+        ],
+        "cons": [
+          "+7% ADS Time"
+        ],
+        "modifiers": {
+          "verticalRecoilPct": -14,
+          "adsSpreadPct": -8,
+          "adsTimePct": 7
+        }
+      },
+      {
+        "id": "ram7_und_merc_foregrip",
+        "name": "Merc Foregrip",
+        "visualType": "grip_vertical",
+        "pros": [
+          "-18% Hipfire Spread",
+          "-12% Vertical Recoil"
+        ],
+        "cons": [
+          "+6% ADS Time"
+        ],
+        "modifiers": {
+          "hipfireSpreadPct": -18,
+          "verticalRecoilPct": -12,
+          "adsTimePct": 6
+        }
+      },
+      {
+        "id": "ram7_und_ranger_foregrip",
+        "name": "Ranger Foregrip",
+        "visualType": "grip_vertical",
+        "pros": [
+          "-14% Vertical Recoil",
+          "-8% ADS Spread"
+        ],
+        "cons": [
+          "+7% ADS Time"
+        ],
+        "modifiers": {
+          "verticalRecoilPct": -14,
+          "adsSpreadPct": -8,
+          "adsTimePct": 7
+        }
+      },
+      {
+        "id": "ram7_und_operator_foregrip",
+        "name": "Operator Foregrip",
+        "visualType": "grip_stubby",
+        "pros": [
+          "-14% Vertical Recoil",
+          "-8% ADS Spread"
+        ],
+        "cons": [
+          "+7% ADS Time"
+        ],
+        "modifiers": {
+          "verticalRecoilPct": -14,
+          "adsSpreadPct": -8,
+          "adsTimePct": 7
+        }
       }
     ],
     "ammunition": [
@@ -215,6 +677,40 @@
           "adsTimePct": 6,
           "reloadTimePct": 10
         }
+      },
+      {
+        "id": "ram7_amm_extended_mag_a",
+        "name": "Extended Mag A",
+        "visualType": "mag_extended",
+        "pros": [
+          "+10 Magazine Capacity"
+        ],
+        "cons": [
+          "+4% ADS Time",
+          "+6% Reload Time"
+        ],
+        "modifiers": {
+          "magSizeDelta": 10,
+          "adsTimePct": 4,
+          "reloadTimePct": 6
+        }
+      },
+      {
+        "id": "ram7_amm_large_extended_mag_b",
+        "name": "Large Extended Mag B",
+        "visualType": "mag_drum",
+        "pros": [
+          "+20 Magazine Capacity"
+        ],
+        "cons": [
+          "+8% ADS Time",
+          "+14% Reload Time"
+        ],
+        "modifiers": {
+          "magSizeDelta": 20,
+          "adsTimePct": 8,
+          "reloadTimePct": 14
+        }
       }
     ],
     "rear_grip": [
@@ -231,6 +727,38 @@
         "modifiers": {
           "adsSpreadPct": -14,
           "adsMovementSpeedPct": -4
+        }
+      },
+      {
+        "id": "ram7_rea_rubberized_grip_tape",
+        "name": "Rubberized Grip Tape",
+        "visualType": "grip_tape",
+        "pros": [
+          "-13% Vertical Recoil"
+        ],
+        "cons": [
+          "+6% ADS Spread"
+        ],
+        "modifiers": {
+          "verticalRecoilPct": -13,
+          "adsSpreadPct": 6
+        }
+      },
+      {
+        "id": "ram7_rea_stippled_grip_tape",
+        "name": "Stippled Grip Tape",
+        "visualType": "grip_tape",
+        "pros": [
+          "-8% ADS Time",
+          "-14% Sprint-to-Fire"
+        ],
+        "cons": [
+          "+6% ADS Spread"
+        ],
+        "modifiers": {
+          "adsTimePct": -8,
+          "sprintToFirePct": -14,
+          "adsSpreadPct": 6
         }
       }
     ]

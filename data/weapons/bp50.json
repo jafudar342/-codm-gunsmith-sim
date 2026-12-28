@@ -67,6 +67,74 @@
           "adsTimePct": 6,
           "silenced": true
         }
+      },
+      {
+        "id": "bp50_muz_mk_2_stabilizer",
+        "name": "MK. 2 Stabilizer",
+        "visualType": "muzzle_brake",
+        "pros": [
+          "-13% Vertical Recoil",
+          "-9% Horizontal Recoil"
+        ],
+        "cons": [
+          "+5% ADS Time"
+        ],
+        "modifiers": {
+          "verticalRecoilPct": -13,
+          "horizontalRecoilPct": -9,
+          "adsTimePct": 5
+        }
+      },
+      {
+        "id": "bp50_muz_quicksilver_silencer",
+        "name": "Quicksilver Silencer",
+        "visualType": "suppressor_short",
+        "pros": [
+          "Silenced",
+          "+10% Damage Range"
+        ],
+        "cons": [
+          "+4% ADS Time"
+        ],
+        "modifiers": {
+          "silenced": true,
+          "rangePct": 10,
+          "adsTimePct": 4
+        }
+      },
+      {
+        "id": "bp50_muz_recoil_booster",
+        "name": "Recoil Booster",
+        "visualType": "muzzle_brake",
+        "pros": [
+          "+10% Fire Rate"
+        ],
+        "cons": [
+          "+10% Vertical Recoil",
+          "+8% ADS Spread"
+        ],
+        "modifiers": {
+          "rpmPct": 10,
+          "verticalRecoilPct": 10,
+          "adsSpreadPct": 8
+        }
+      },
+      {
+        "id": "bp50_muz_scythe_compensator",
+        "name": "Scythe Compensator",
+        "visualType": "muzzle_brake",
+        "pros": [
+          "-13% Vertical Recoil",
+          "-9% Horizontal Recoil"
+        ],
+        "cons": [
+          "+5% ADS Time"
+        ],
+        "modifiers": {
+          "verticalRecoilPct": -13,
+          "horizontalRecoilPct": -9,
+          "adsTimePct": 5
+        }
       }
     ],
     "barrel": [
@@ -109,6 +177,50 @@
           "adsTimePct": 8,
           "verticalRecoilPct": 8
         }
+      },
+      {
+        "id": "bp50_bar_maes_538mm_kort",
+        "name": "MAES 538MM Kort",
+        "visualType": "barrel_long",
+        "pros": [
+          "+26% Damage Range",
+          "+22% Bullet Speed",
+          "-10% Vertical Recoil"
+        ],
+        "cons": [
+          "+11% ADS Time",
+          "-3% Movement Speed"
+        ],
+        "modifiers": {
+          "rangePct": 26,
+          "bulletSpeedPct": 22,
+          "verticalRecoilPct": -10,
+          "adsSpreadPct": -8,
+          "adsTimePct": 11,
+          "movementSpeedPct": -3
+        }
+      },
+      {
+        "id": "bp50_bar_desmet_540mm_pmh",
+        "name": "DESMET 540mm PMH",
+        "visualType": "barrel_long",
+        "pros": [
+          "+26% Damage Range",
+          "+22% Bullet Speed",
+          "-10% Vertical Recoil"
+        ],
+        "cons": [
+          "+11% ADS Time",
+          "-3% Movement Speed"
+        ],
+        "modifiers": {
+          "rangePct": 26,
+          "bulletSpeedPct": 22,
+          "verticalRecoilPct": -10,
+          "adsSpreadPct": -8,
+          "adsTimePct": 11,
+          "movementSpeedPct": -3
+        }
       }
     ],
     "optic": [
@@ -124,7 +236,138 @@
         ],
         "modifiers": {
           "adsTimePct": 2
-        }
+        },
+        "sightType": "reddot"
+      },
+      {
+        "id": "bp50_opt_classic_red_dot_sight",
+        "name": "Classic Red Dot Sight",
+        "visualType": "optic_reddot",
+        "pros": [
+          "Clean 1x Precision Sight"
+        ],
+        "cons": [
+          "+2% ADS Time"
+        ],
+        "modifiers": {
+          "adsTimePct": 2
+        },
+        "sightType": "reddot"
+      },
+      {
+        "id": "bp50_opt_holographic_sight_1",
+        "name": "Holographic Sight 1",
+        "visualType": "optic_holo",
+        "pros": [
+          "1.5x Holographic Sight",
+          "-4% ADS Spread"
+        ],
+        "cons": [
+          "+4% ADS Time"
+        ],
+        "modifiers": {
+          "adsTimePct": 4,
+          "adsSpreadPct": -4
+        },
+        "sightType": "holo"
+      },
+      {
+        "id": "bp50_opt_red_dot_sight_6",
+        "name": "Red Dot Sight 6",
+        "visualType": "optic_reddot",
+        "pros": [
+          "Clean 1x Precision Sight"
+        ],
+        "cons": [
+          "+2% ADS Time"
+        ],
+        "modifiers": {
+          "adsTimePct": 2
+        },
+        "sightType": "reddot"
+      },
+      {
+        "id": "bp50_opt_holographic_sight_3",
+        "name": "Holographic Sight 3",
+        "visualType": "optic_holo",
+        "pros": [
+          "1.5x Holographic Sight",
+          "-4% ADS Spread"
+        ],
+        "cons": [
+          "+4% ADS Time"
+        ],
+        "modifiers": {
+          "adsTimePct": 4,
+          "adsSpreadPct": -4
+        },
+        "sightType": "holo"
+      },
+      {
+        "id": "bp50_opt_red_dot_sight_1",
+        "name": "Red Dot Sight 1",
+        "visualType": "optic_reddot",
+        "pros": [
+          "Clean 1x Precision Sight"
+        ],
+        "cons": [
+          "+2% ADS Time"
+        ],
+        "modifiers": {
+          "adsTimePct": 2
+        },
+        "sightType": "reddot"
+      },
+      {
+        "id": "bp50_opt_tactical_scope",
+        "name": "Tactical Scope",
+        "visualType": "optic_scope_mid",
+        "pros": [
+          "Long-Range Optical Zoom",
+          "-8% Hit Flinch"
+        ],
+        "cons": [
+          "+6% ADS Time"
+        ],
+        "modifiers": {
+          "adsTimePct": 6,
+          "hitFlinchPct": -8
+        },
+        "sightType": "sniper"
+      },
+      {
+        "id": "bp50_opt_classic_holographic_sight",
+        "name": "Classic Holographic Sight",
+        "visualType": "optic_holo",
+        "pros": [
+          "1.5x Holographic Sight",
+          "-4% ADS Spread"
+        ],
+        "cons": [
+          "+4% ADS Time"
+        ],
+        "modifiers": {
+          "adsTimePct": 4,
+          "adsSpreadPct": -4
+        },
+        "sightType": "holo"
+      },
+      {
+        "id": "bp50_opt_3x_tactical_scope_3",
+        "name": "3X Tactical Scope 3",
+        "visualType": "optic_scope_mid",
+        "pros": [
+          "Long-Range Optical Zoom",
+          "-8% Hit Flinch"
+        ],
+        "cons": [
+          "+6% ADS Time"
+        ],
+        "modifiers": {
+          "adsTimePct": 6,
+          "hitFlinchPct": -8
+        },
+        "sightType": "sniper"
       }
     ],
     "stock": [
@@ -146,6 +389,81 @@
           "movementSpeedPct": 4,
           "hitFlinchPct": 8
         }
+      },
+      {
+        "id": "bp50_sto_leroy_custom",
+        "name": "LEROY Custom",
+        "visualType": "stock_skeleton",
+        "pros": [
+          "-9% ADS Time",
+          "+12% ADS Strafe"
+        ],
+        "cons": [
+          "+8% Hit Flinch"
+        ],
+        "modifiers": {
+          "adsTimePct": -9,
+          "adsMovementSpeedPct": 12,
+          "sprintToFirePct": -8,
+          "hitFlinchPct": 8
+        }
+      },
+      {
+        "id": "bp50_sto_maes_skeletal",
+        "name": "MAES Skeletal",
+        "visualType": "stock_skeleton",
+        "pros": [
+          "-9% ADS Time",
+          "+12% ADS Strafe"
+        ],
+        "cons": [
+          "+8% Hit Flinch"
+        ],
+        "modifiers": {
+          "adsTimePct": -9,
+          "adsMovementSpeedPct": 12,
+          "sprintToFirePct": -8,
+          "hitFlinchPct": 8
+        }
+      },
+      {
+        "id": "bp50_sto_removed_stock",
+        "name": "Removed Stock",
+        "visualType": "stock_none",
+        "pros": [
+          "-14% ADS Time",
+          "+5% Movement Speed",
+          "+12% ADS Strafe"
+        ],
+        "cons": [
+          "+14% Vertical Recoil",
+          "+12% Hit Flinch"
+        ],
+        "modifiers": {
+          "adsTimePct": -14,
+          "movementSpeedPct": 5,
+          "adsMovementSpeedPct": 12,
+          "verticalRecoilPct": 14,
+          "hitFlinchPct": 12
+        }
+      },
+      {
+        "id": "bp50_sto_desmet_nom_11s",
+        "name": "DESMET NOM 11S",
+        "visualType": "stock_skeleton",
+        "pros": [
+          "-9% ADS Time",
+          "+12% ADS Strafe"
+        ],
+        "cons": [
+          "+8% Hit Flinch"
+        ],
+        "modifiers": {
+          "adsTimePct": -9,
+          "adsMovementSpeedPct": 12,
+          "sprintToFirePct": -8,
+          "hitFlinchPct": 8
+        }
       }
     ],
     "perk": [
@@ -160,12 +478,123 @@
         "modifiers": {
           "reloadTimePct": -18
         }
+      },
+      {
+        "id": "bp50_per_tough",
+        "name": "Tough",
+        "visualType": "none",
+        "pros": [
+          "Tactical Combat Perk",
+          "-14% Hit Flinch"
+        ],
+        "cons": [],
+        "modifiers": {
+          "hitFlinchPct": -14,
+          "perkEffect": "tough"
+        }
+      },
+      {
+        "id": "bp50_per_full_ammo",
+        "name": "Full Ammo",
+        "visualType": "none",
+        "pros": [
+          "Tactical Combat Perk",
+          "-14% Hit Flinch"
+        ],
+        "cons": [],
+        "modifiers": {
+          "hitFlinchPct": -14,
+          "perkEffect": "full_ammo"
+        }
+      },
+      {
+        "id": "bp50_per_fmj",
+        "name": "FMJ",
+        "visualType": "none",
+        "pros": [
+          "Wallbang Penetration",
+          "+8% Bullet Speed"
+        ],
+        "cons": [],
+        "modifiers": {
+          "bulletSpeedPct": 8,
+          "perkEffect": "fmj"
+        }
+      },
+      {
+        "id": "bp50_per_disable",
+        "name": "Disable",
+        "visualType": "none",
+        "pros": [
+          "Slows Hit Targets",
+          "-8% Hit Flinch"
+        ],
+        "cons": [],
+        "modifiers": {
+          "hitFlinchPct": -8,
+          "perkEffect": "disable"
+        }
+      },
+      {
+        "id": "bp50_per_melee_master",
+        "name": "Melee Master",
+        "visualType": "none",
+        "pros": [
+          "-8% Sprint-to-Fire"
+        ],
+        "cons": [],
+        "modifiers": {
+          "sprintToFirePct": -8,
+          "perkEffect": "tactical"
+        }
+      },
+      {
+        "id": "bp50_per_wounding",
+        "name": "Wounding",
+        "visualType": "none",
+        "pros": [
+          "Tactical Combat Perk",
+          "-14% Hit Flinch"
+        ],
+        "cons": [],
+        "modifiers": {
+          "hitFlinchPct": -14,
+          "perkEffect": "wounding"
+        }
+      },
+      {
+        "id": "bp50_per_long_shot",
+        "name": "Long Shot",
+        "visualType": "none",
+        "pros": [
+          "+ 10.0% Damage Range"
+        ],
+        "cons": [],
+        "modifiers": {
+          "rangePct": 10.0
+        }
       }
     ],
     "laser": [
       {
         "id": "bp50_las_tac",
         "name": "Tactical Laser",
+        "visualType": "laser_green",
+        "pros": [
+          "-8% ADS Time",
+          "-12% ADS Spread"
+        ],
+        "cons": [
+          "Visible ADS Laser"
+        ],
+        "modifiers": {
+          "adsTimePct": -8,
+          "adsSpreadPct": -12
+        }
+      },
+      {
+        "id": "bp50_las_aim_assist_laser",
+        "name": "Aim Assist Laser",
         "visualType": "laser_green",
         "pros": [
           "-8% ADS Time",
@@ -196,6 +625,22 @@
           "verticalRecoilPct": -14,
           "hipfireSpreadPct": -12,
           "adsTimePct": 6
+        }
+      },
+      {
+        "id": "bp50_und_m1941_hand_stop",
+        "name": "M1941 Hand Stop",
+        "visualType": "grip_angled",
+        "pros": [
+          "-10% Vertical Recoil",
+          "-10% Horizontal Recoil"
+        ],
+        "cons": [
+          "-4% Hipfire Spread"
+        ],
+        "modifiers": {
+          "verticalRecoilPct": -10,
+          "horizontalRecoilPct": -10
         }
       }
     ],
@@ -237,6 +682,55 @@
           "reloadTimePct": 12,
           "movementSpeedPct": -3
         }
+      },
+      {
+        "id": "bp50_amm_5_56mm_45_round_mags",
+        "name": "5.56MM 45 Round Mags",
+        "visualType": "mag_extended",
+        "pros": [
+          "45 Round Capacity"
+        ],
+        "cons": [
+          "+7% ADS Time",
+          "+10% Reload Time"
+        ],
+        "modifiers": {
+          "magSizeSet": 45,
+          "adsTimePct": 7,
+          "reloadTimePct": 10
+        }
+      },
+      {
+        "id": "bp50_amm_30_russian_short_60_round_dr",
+        "name": ".30 Russian Short 60 Round Drums",
+        "visualType": "mag_drum",
+        "pros": [
+          "60 Round Capacity"
+        ],
+        "cons": [
+          "+7% ADS Time",
+          "+10% Reload Time"
+        ],
+        "modifiers": {
+          "magSizeSet": 60,
+          "adsTimePct": 7,
+          "reloadTimePct": 10
+        }
+      },
+      {
+        "id": "bp50_amm_7_62_54mmr_30_round_mags",
+        "name": "7.62\u00d754MMR 30 Round Mags",
+        "visualType": "mag_extended",
+        "pros": [
+          "30 Round Capacity"
+        ],
+        "cons": [
+          "+4% ADS Time"
+        ],
+        "modifiers": {
+          "magSizeSet": 30,
+          "adsTimePct": 4
+        }
       }
     ],
     "rear_grip": [
@@ -257,6 +751,140 @@
           "sprintToFirePct": -14,
           "verticalRecoilPct": -8,
           "adsSpreadPct": 6
+        }
+      },
+      {
+        "id": "bp50_rea_granular_grip",
+        "name": "Granular Grip",
+        "visualType": "grip_tape",
+        "pros": [
+          "-13% ADS Spread",
+          "-12% Hit Flinch"
+        ],
+        "cons": [
+          "-3% ADS Strafe"
+        ],
+        "modifiers": {
+          "adsSpreadPct": -13,
+          "hitFlinchPct": -12,
+          "adsMovementSpeedPct": -3
+        }
+      },
+      {
+        "id": "bp50_rea_fabric_grip",
+        "name": "Fabric Grip",
+        "visualType": "grip_tape",
+        "pros": [
+          "-13% ADS Spread",
+          "-12% Hit Flinch"
+        ],
+        "cons": [
+          "-3% ADS Strafe"
+        ],
+        "modifiers": {
+          "adsSpreadPct": -13,
+          "hitFlinchPct": -12,
+          "adsMovementSpeedPct": -3
+        }
+      },
+      {
+        "id": "bp50_rea_pine_tar_grip",
+        "name": "Pine Tar Grip",
+        "visualType": "grip_tape",
+        "pros": [
+          "-13% Vertical Recoil"
+        ],
+        "cons": [
+          "+6% ADS Spread"
+        ],
+        "modifiers": {
+          "verticalRecoilPct": -13,
+          "adsSpreadPct": 6
+        }
+      },
+      {
+        "id": "bp50_rea_polymer_grip",
+        "name": "Polymer Grip",
+        "visualType": "grip_tape",
+        "pros": [
+          "20.0% ADS Time (Type 19)",
+          "30.0% Hit Flinch"
+        ],
+        "cons": [
+          "+ 30.0% Sprint-to-Fire Delay (Type 19)",
+          "3.0% Movement Speed (Type 19)"
+        ],
+        "modifiers": {
+          "adsTimePct": 20.0,
+          "hitFlinchPct": 30.0,
+          "sprintToFirePct": 30.0,
+          "movementSpeedPct": 3.0
+        }
+      },
+      {
+        "id": "bp50_rea_rubber_grip",
+        "name": "Rubber Grip",
+        "visualType": "grip_tape",
+        "pros": [
+          "-13% Vertical Recoil"
+        ],
+        "cons": [
+          "+6% ADS Spread"
+        ],
+        "modifiers": {
+          "verticalRecoilPct": -13,
+          "adsSpreadPct": 6
+        }
+      },
+      {
+        "id": "bp50_rea_hatched_grip",
+        "name": "Hatched Grip",
+        "visualType": "grip_tape",
+        "pros": [
+          "-13% ADS Spread",
+          "-12% Hit Flinch"
+        ],
+        "cons": [
+          "-3% ADS Strafe"
+        ],
+        "modifiers": {
+          "adsSpreadPct": -13,
+          "hitFlinchPct": -12,
+          "adsMovementSpeedPct": -3
+        }
+      },
+      {
+        "id": "bp50_rea_leather_grip",
+        "name": "Leather Grip",
+        "visualType": "grip_tape",
+        "pros": [
+          "-13% ADS Spread",
+          "-12% Hit Flinch"
+        ],
+        "cons": [
+          "-3% ADS Strafe"
+        ],
+        "modifiers": {
+          "adsSpreadPct": -13,
+          "hitFlinchPct": -12,
+          "adsMovementSpeedPct": -3
+        }
+      },
+      {
+        "id": "bp50_rea_bakelite_grip",
+        "name": "Bakelite Grip",
+        "visualType": "grip_tape",
+        "pros": [
+          "-13% ADS Spread",
+          "-12% Hit Flinch"
+        ],
+        "cons": [
+          "-3% ADS Strafe"
+        ],
+        "modifiers": {
+          "adsSpreadPct": -13,
+          "hitFlinchPct": -12,
+          "adsMovementSpeedPct": -3
         }
       }
     ]

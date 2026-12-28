@@ -153,6 +153,27 @@
           "adsTimePct": 12,
           "movementSpeedPct": -3
         }
+      },
+      {
+        "id": "fsshurricane_bar_ftac_coldforge_16",
+        "name": "FTac Coldforge 16\"",
+        "visualType": "barrel_long",
+        "pros": [
+          "+28% Damage Range",
+          "+24% Bullet Speed",
+          "-10% Vertical Recoil"
+        ],
+        "cons": [
+          "+12% ADS Time",
+          "-3% Movement Speed"
+        ],
+        "modifiers": {
+          "rangePct": 28,
+          "bulletSpeedPct": 24,
+          "verticalRecoilPct": -10,
+          "adsTimePct": 12,
+          "movementSpeedPct": -3
+        }
       }
     ],
     "optic": [
@@ -162,6 +183,39 @@
         "visualType": "optic_reddot",
         "pros": [
           "Clean 1x Reflex Sight"
+        ],
+        "cons": [
+          "+2% ADS Time"
+        ],
+        "modifiers": {
+          "adsTimePct": 2
+        },
+        "sightType": "reddot"
+      },
+      {
+        "id": "fsshurricane_opt_sz_holotherm",
+        "name": "SZ Holotherm",
+        "visualType": "optic_holo",
+        "pros": [
+          "1.5x Sight",
+          "-5% ADS Spread"
+        ],
+        "cons": [
+          "+5% ADS Time"
+        ],
+        "modifiers": {
+          "adsSpreadPct": -5,
+          "adsTimePct": 5
+        },
+        "sightType": "holo"
+      },
+      {
+        "id": "fsshurricane_opt_sz_sigma_iv_optic",
+        "name": "SZ Sigma-IV Optic",
+        "visualType": "optic_reddot",
+        "sightType": "reddot",
+        "pros": [
+          "Clean 1x Sight"
         ],
         "cons": [
           "+2% ADS Time"
@@ -211,6 +265,27 @@
           "sprintToFirePct": -8,
           "verticalRecoilPct": 8
         }
+      },
+      {
+        "id": "fsshurricane_sto_demo_quicksilver_collapsed",
+        "name": "Demo Quicksilver Collapsed",
+        "visualType": "stock_none",
+        "pros": [
+          "-14% ADS Time",
+          "+5% Movement Speed",
+          "+12% ADS Strafe"
+        ],
+        "cons": [
+          "+14% Vertical Recoil",
+          "+12% Hit Flinch"
+        ],
+        "modifiers": {
+          "adsTimePct": -14,
+          "movementSpeedPct": 5,
+          "adsMovementSpeedPct": 12,
+          "verticalRecoilPct": 14,
+          "hitFlinchPct": 12
+        }
       }
     ],
     "perk": [
@@ -224,6 +299,19 @@
         "cons": [],
         "modifiers": {
           "reloadTimePct": -18
+        }
+      },
+      {
+        "id": "fsshurricane_per_fmj",
+        "name": "FMJ",
+        "visualType": "none",
+        "pros": [
+          "Wallbang Penetration",
+          "+6% Bullet Speed"
+        ],
+        "cons": [],
+        "modifiers": {
+          "bulletSpeedPct": 6
         }
       }
     ],
@@ -322,6 +410,23 @@
         "modifiers": {
           "magSizeSet": 50,
           "reloadTimePct": -16
+        }
+      },
+      {
+        "id": "fsshurricane_amm_extended_mag",
+        "name": "Extended Mag",
+        "visualType": "mag_extended",
+        "pros": [
+          "+15 Magazine Capacity"
+        ],
+        "cons": [
+          "+5% ADS Time",
+          "+7% Reload Time"
+        ],
+        "modifiers": {
+          "magSizeDelta": 15,
+          "adsTimePct": 5,
+          "reloadTimePct": 7
         }
       }
     ],

@@ -73,6 +73,25 @@
           "adsTimePct": 6,
           "silenced": true
         }
+      },
+      {
+        "id": "dlq33_muz_monolithic_suppressor",
+        "name": "Monolithic Suppressor",
+        "visualType": "suppressor_long",
+        "pros": [
+          "Silenced",
+          "+25% Damage Range"
+        ],
+        "cons": [
+          "+10% ADS Time",
+          "+8% ADS Spread"
+        ],
+        "modifiers": {
+          "rangePct": 25,
+          "adsTimePct": 10,
+          "adsSpreadPct": 8,
+          "silenced": true
+        }
       }
     ],
     "barrel": [
@@ -111,6 +130,29 @@
           "adsTimePct": 14,
           "movementSpeedPct": -4
         }
+      },
+      {
+        "id": "dlq33_bar_owc_ranger",
+        "name": "OWC Ranger",
+        "visualType": "barrel_long",
+        "pros": [
+          "+22% Damage Range",
+          "+18% Bullet Speed",
+          "-10% ADS Spread",
+          "-8% Vertical Recoil"
+        ],
+        "cons": [
+          "+12% ADS Time",
+          "-3% Movement Speed"
+        ],
+        "modifiers": {
+          "rangePct": 22,
+          "bulletSpeedPct": 18,
+          "adsSpreadPct": -10,
+          "verticalRecoilPct": -8,
+          "adsTimePct": 12,
+          "movementSpeedPct": -3
+        }
       }
     ],
     "optic": [
@@ -122,7 +164,40 @@
           "Balanced 8x Ballistic Reticle"
         ],
         "cons": [],
-        "modifiers": {}
+        "modifiers": {},
+        "sightType": "sniper"
+      },
+      {
+        "id": "dlq33_opt_classic_red_dot_sight",
+        "name": "Classic Red Dot Sight",
+        "visualType": "optic_reddot",
+        "pros": [
+          "Clean 1x Sight"
+        ],
+        "cons": [
+          "+3% ADS Time"
+        ],
+        "modifiers": {
+          "adsTimePct": 3
+        },
+        "sightType": "reddot"
+      },
+      {
+        "id": "dlq33_opt_holographic_sight_2",
+        "name": "Holographic Sight 2",
+        "visualType": "optic_holo",
+        "pros": [
+          "1.5x Sight",
+          "-4% ADS Spread"
+        ],
+        "cons": [
+          "+5% ADS Time"
+        ],
+        "modifiers": {
+          "adsSpreadPct": -4,
+          "adsTimePct": 5
+        },
+        "sightType": "holo"
       }
     ],
     "stock": [
@@ -159,6 +234,29 @@
           "verticalRecoilPct": -15,
           "adsTimePct": 10
         }
+      },
+      {
+        "id": "dlq33_sto_no_stock",
+        "name": "No Stock",
+        "visualType": "stock_none",
+        "pros": [
+          "-14% ADS Time",
+          "+5% Movement Speed",
+          "+12% ADS Strafe"
+        ],
+        "cons": [
+          "+14% Vertical Recoil",
+          "+12% ADS Spread",
+          "+15% Hit Flinch"
+        ],
+        "modifiers": {
+          "adsTimePct": -14,
+          "movementSpeedPct": 5,
+          "adsMovementSpeedPct": 12,
+          "verticalRecoilPct": 14,
+          "adsSpreadPct": 12,
+          "hitFlinchPct": 15
+        }
       }
     ],
     "perk": [
@@ -173,6 +271,18 @@
         "cons": [],
         "modifiers": {
           "bulletSpeedPct": 8
+        }
+      },
+      {
+        "id": "dlq33_per_sleight_of_hand",
+        "name": "Sleight of Hand",
+        "visualType": "none",
+        "pros": [
+          "-18% Reload Time"
+        ],
+        "cons": [],
+        "modifiers": {
+          "reloadTimePct": -18
         }
       }
     ],
@@ -191,6 +301,22 @@
         "modifiers": {
           "adsTimePct": -9,
           "adsSpreadPct": -10
+        }
+      },
+      {
+        "id": "dlq33_las_mip_laser_5mw",
+        "name": "MIP Laser 5mW",
+        "visualType": "laser_red",
+        "pros": [
+          "-22% Hipfire Spread",
+          "-18% Sprint-to-Fire"
+        ],
+        "cons": [
+          "Visible Hipfire Laser"
+        ],
+        "modifiers": {
+          "hipfireSpreadPct": -22,
+          "sprintToFirePct": -18
         }
       }
     ],
@@ -246,6 +372,21 @@
           "adsTimePct": -6,
           "sprintToFirePct": -14,
           "hitFlinchPct": 10
+        }
+      },
+      {
+        "id": "dlq33_rea_granulated_grip_tape",
+        "name": "Granulated Grip Tape",
+        "visualType": "grip_tape",
+        "pros": [
+          "-14% ADS Spread"
+        ],
+        "cons": [
+          "-4% ADS Strafe"
+        ],
+        "modifiers": {
+          "adsSpreadPct": -14,
+          "adsMovementSpeedPct": -4
         }
       }
     ]

@@ -76,6 +76,74 @@
           "adsTimePct": 5,
           "silenced": true
         }
+      },
+      {
+        "id": "3linerifle_muz_iscove_flash_hider",
+        "name": "ISCOVE Flash Hider",
+        "visualType": "flash_hider",
+        "pros": [
+          "-12% ADS Spread",
+          "-12% Hipfire Spread"
+        ],
+        "cons": [
+          "+4% ADS Time"
+        ],
+        "modifiers": {
+          "adsSpreadPct": -12,
+          "hipfireSpreadPct": -12,
+          "adsTimePct": 4
+        }
+      },
+      {
+        "id": "3linerifle_muz_mk_2_stabilizer",
+        "name": "MK. 2 Stabilizer",
+        "visualType": "muzzle_brake",
+        "pros": [
+          "-13% Vertical Recoil",
+          "-9% Horizontal Recoil"
+        ],
+        "cons": [
+          "+5% ADS Time"
+        ],
+        "modifiers": {
+          "verticalRecoilPct": -13,
+          "horizontalRecoilPct": -9,
+          "adsTimePct": 5
+        }
+      },
+      {
+        "id": "3linerifle_muz_scythe_compensator",
+        "name": "Scythe Compensator",
+        "visualType": "muzzle_brake",
+        "pros": [
+          "-13% Vertical Recoil",
+          "-9% Horizontal Recoil"
+        ],
+        "cons": [
+          "+5% ADS Time"
+        ],
+        "modifiers": {
+          "verticalRecoilPct": -13,
+          "horizontalRecoilPct": -9,
+          "adsTimePct": 5
+        }
+      },
+      {
+        "id": "3linerifle_muz_leopard_brake",
+        "name": "Leopard Brake",
+        "visualType": "muzzle_brake",
+        "pros": [
+          "-13% Vertical Recoil",
+          "-9% Horizontal Recoil"
+        ],
+        "cons": [
+          "+5% ADS Time"
+        ],
+        "modifiers": {
+          "verticalRecoilPct": -13,
+          "horizontalRecoilPct": -9,
+          "adsTimePct": 5
+        }
       }
     ],
     "barrel": [
@@ -116,6 +184,94 @@
           "adsTimePct": 12,
           "movementSpeedPct": -3
         }
+      },
+      {
+        "id": "3linerifle_bar_kovalevskaya_820mm_r1mn",
+        "name": "KOVALEVSKAYA 820MM R1MN",
+        "visualType": "barrel_long",
+        "pros": [
+          "+26% Damage Range",
+          "+22% Bullet Speed",
+          "-10% Vertical Recoil"
+        ],
+        "cons": [
+          "+11% ADS Time",
+          "-3% Movement Speed"
+        ],
+        "modifiers": {
+          "rangePct": 26,
+          "bulletSpeedPct": 22,
+          "verticalRecoilPct": -10,
+          "adsSpreadPct": -8,
+          "adsTimePct": 11,
+          "movementSpeedPct": -3
+        }
+      },
+      {
+        "id": "3linerifle_bar_kovalevskaya_700mm",
+        "name": "KOVALEVSKAYA 700MM",
+        "visualType": "barrel_long",
+        "pros": [
+          "+26% Damage Range",
+          "+22% Bullet Speed",
+          "-10% Vertical Recoil"
+        ],
+        "cons": [
+          "+11% ADS Time",
+          "-3% Movement Speed"
+        ],
+        "modifiers": {
+          "rangePct": 26,
+          "bulletSpeedPct": 22,
+          "verticalRecoilPct": -10,
+          "adsSpreadPct": -8,
+          "adsTimePct": 11,
+          "movementSpeedPct": -3
+        }
+      },
+      {
+        "id": "3linerifle_bar_500mm_mn_custom",
+        "name": "500MM MN CUSTOM",
+        "visualType": "barrel_long",
+        "pros": [
+          "+26% Damage Range",
+          "+22% Bullet Speed",
+          "-10% Vertical Recoil"
+        ],
+        "cons": [
+          "+11% ADS Time",
+          "-3% Movement Speed"
+        ],
+        "modifiers": {
+          "rangePct": 26,
+          "bulletSpeedPct": 22,
+          "verticalRecoilPct": -10,
+          "adsSpreadPct": -8,
+          "adsTimePct": 11,
+          "movementSpeedPct": -3
+        }
+      },
+      {
+        "id": "3linerifle_bar_270mm_voz_carbine",
+        "name": "270MM VOZ CARBINE",
+        "visualType": "barrel_long",
+        "pros": [
+          "+26% Damage Range",
+          "+22% Bullet Speed",
+          "-10% Vertical Recoil"
+        ],
+        "cons": [
+          "+11% ADS Time",
+          "-3% Movement Speed"
+        ],
+        "modifiers": {
+          "rangePct": 26,
+          "bulletSpeedPct": 22,
+          "verticalRecoilPct": -10,
+          "adsSpreadPct": -8,
+          "adsTimePct": 11,
+          "movementSpeedPct": -3
+        }
       }
     ],
     "optic": [
@@ -127,7 +283,132 @@
           "Crisp 8x Ballistic Scope"
         ],
         "cons": [],
-        "modifiers": {}
+        "modifiers": {},
+        "sightType": "sniper"
+      },
+      {
+        "id": "3linerifle_opt_red_dot_sight_1",
+        "name": "Red Dot Sight 1",
+        "visualType": "optic_reddot",
+        "pros": [
+          "Clean 1x Precision Sight"
+        ],
+        "cons": [
+          "+2% ADS Time"
+        ],
+        "modifiers": {
+          "adsTimePct": 2
+        },
+        "sightType": "reddot"
+      },
+      {
+        "id": "3linerifle_opt_red_dot_sight_2",
+        "name": "Red Dot Sight 2",
+        "visualType": "optic_reddot",
+        "pros": [
+          "Clean 1x Precision Sight"
+        ],
+        "cons": [
+          "+2% ADS Time"
+        ],
+        "modifiers": {
+          "adsTimePct": 2
+        },
+        "sightType": "reddot"
+      },
+      {
+        "id": "3linerifle_opt_red_dot_sight_3",
+        "name": "Red Dot Sight 3",
+        "visualType": "optic_reddot",
+        "pros": [
+          "Clean 1x Precision Sight"
+        ],
+        "cons": [
+          "+2% ADS Time"
+        ],
+        "modifiers": {
+          "adsTimePct": 2
+        },
+        "sightType": "reddot"
+      },
+      {
+        "id": "3linerifle_opt_red_dot_sight_4",
+        "name": "Red Dot Sight 4",
+        "visualType": "optic_reddot",
+        "pros": [
+          "Clean 1x Precision Sight"
+        ],
+        "cons": [
+          "+2% ADS Time"
+        ],
+        "modifiers": {
+          "adsTimePct": 2
+        },
+        "sightType": "reddot"
+      },
+      {
+        "id": "3linerifle_opt_red_dot_sight_5",
+        "name": "Red Dot Sight 5",
+        "visualType": "optic_reddot",
+        "pros": [
+          "Clean 1x Precision Sight"
+        ],
+        "cons": [
+          "+2% ADS Time"
+        ],
+        "modifiers": {
+          "adsTimePct": 2
+        },
+        "sightType": "reddot"
+      },
+      {
+        "id": "3linerifle_opt_red_dot_sight_6",
+        "name": "Red Dot Sight 6",
+        "visualType": "optic_reddot",
+        "pros": [
+          "Clean 1x Precision Sight"
+        ],
+        "cons": [
+          "+2% ADS Time"
+        ],
+        "modifiers": {
+          "adsTimePct": 2
+        },
+        "sightType": "reddot"
+      },
+      {
+        "id": "3linerifle_opt_classic_holographic_sight",
+        "name": "Classic Holographic Sight",
+        "visualType": "optic_holo",
+        "pros": [
+          "1.5x Holographic Sight",
+          "-4% ADS Spread"
+        ],
+        "cons": [
+          "+4% ADS Time"
+        ],
+        "modifiers": {
+          "adsTimePct": 4,
+          "adsSpreadPct": -4
+        },
+        "sightType": "holo"
+      },
+      {
+        "id": "3linerifle_opt_holographic_sight_1",
+        "name": "Holographic Sight 1",
+        "visualType": "optic_holo",
+        "pros": [
+          "1.5x Holographic Sight",
+          "-4% ADS Spread"
+        ],
+        "cons": [
+          "+4% ADS Time"
+        ],
+        "modifiers": {
+          "adsTimePct": 4,
+          "adsSpreadPct": -4
+        },
+        "sightType": "holo"
       }
     ],
     "stock": [
@@ -164,6 +445,60 @@
           "verticalRecoilPct": -16,
           "adsTimePct": 8
         }
+      },
+      {
+        "id": "3linerifle_sto_empress_marksman",
+        "name": "EMPRESS MARKSMAN",
+        "visualType": "stock_skeleton",
+        "pros": [
+          "-9% ADS Time",
+          "+12% ADS Strafe"
+        ],
+        "cons": [
+          "+8% Hit Flinch"
+        ],
+        "modifiers": {
+          "adsTimePct": -9,
+          "adsMovementSpeedPct": 12,
+          "sprintToFirePct": -8,
+          "hitFlinchPct": 8
+        }
+      },
+      {
+        "id": "3linerifle_sto_mn_custom",
+        "name": "MN CUSTOM",
+        "visualType": "stock_skeleton",
+        "pros": [
+          "-9% ADS Time",
+          "+12% ADS Strafe"
+        ],
+        "cons": [
+          "+8% Hit Flinch"
+        ],
+        "modifiers": {
+          "adsTimePct": -9,
+          "adsMovementSpeedPct": 12,
+          "sprintToFirePct": -8,
+          "hitFlinchPct": 8
+        }
+      },
+      {
+        "id": "3linerifle_sto_kovalevskaya_weighted",
+        "name": "KOVALEVSKAYA WEIGHTED",
+        "visualType": "stock_skeleton",
+        "pros": [
+          "-9% ADS Time",
+          "+12% ADS Strafe"
+        ],
+        "cons": [
+          "+8% Hit Flinch"
+        ],
+        "modifiers": {
+          "adsTimePct": -9,
+          "adsMovementSpeedPct": 12,
+          "sprintToFirePct": -8,
+          "hitFlinchPct": 8
+        }
       }
     ],
     "perk": [
@@ -178,6 +513,73 @@
         "cons": [],
         "modifiers": {
           "bulletSpeedPct": 8
+        }
+      },
+      {
+        "id": "3linerifle_per_fast_switch",
+        "name": "Fast Switch",
+        "visualType": "none",
+        "pros": [
+          "-8% Sprint-to-Fire"
+        ],
+        "cons": [],
+        "modifiers": {
+          "sprintToFirePct": -8,
+          "perkEffect": "tactical"
+        }
+      },
+      {
+        "id": "3linerifle_per_disable",
+        "name": "Disable",
+        "visualType": "none",
+        "pros": [
+          "Slows Hit Targets",
+          "-8% Hit Flinch"
+        ],
+        "cons": [],
+        "modifiers": {
+          "hitFlinchPct": -8,
+          "perkEffect": "disable"
+        }
+      },
+      {
+        "id": "3linerifle_per_wounding",
+        "name": "Wounding",
+        "visualType": "none",
+        "pros": [
+          "Tactical Combat Perk",
+          "-14% Hit Flinch"
+        ],
+        "cons": [],
+        "modifiers": {
+          "hitFlinchPct": -14,
+          "perkEffect": "wounding"
+        }
+      },
+      {
+        "id": "3linerifle_per_headshot_slow",
+        "name": "Headshot Slow",
+        "visualType": "none",
+        "pros": [
+          "-8% Sprint-to-Fire"
+        ],
+        "cons": [],
+        "modifiers": {
+          "sprintToFirePct": -8,
+          "perkEffect": "tactical"
+        }
+      },
+      {
+        "id": "3linerifle_per_bullet_return",
+        "name": "Bullet Return",
+        "visualType": "none",
+        "pros": [
+          "-8% Sprint-to-Fire"
+        ],
+        "cons": [],
+        "modifiers": {
+          "sprintToFirePct": -8,
+          "perkEffect": "tactical"
         }
       }
     ],
@@ -199,7 +601,87 @@
         }
       }
     ],
-    "underbarrel": [],
+    "underbarrel": [
+      {
+        "id": "3linerifle_und_carver_foregrip",
+        "name": "Carver Foregrip",
+        "visualType": "grip_vertical",
+        "pros": [
+          "-18% Hipfire Spread",
+          "-12% Vertical Recoil"
+        ],
+        "cons": [
+          "+6% ADS Time"
+        ],
+        "modifiers": {
+          "hipfireSpreadPct": -18,
+          "verticalRecoilPct": -12,
+          "adsTimePct": 6
+        }
+      },
+      {
+        "id": "3linerifle_und_m1930_strife_angled",
+        "name": "M1930 Strife Angled",
+        "visualType": "grip_angled",
+        "pros": [
+          "-12% ADS Spread",
+          "-10% Horizontal Recoil"
+        ],
+        "cons": [],
+        "modifiers": {
+          "adsSpreadPct": -12,
+          "horizontalRecoilPct": -10
+        }
+      },
+      {
+        "id": "3linerifle_und_smle_pistol_grip",
+        "name": "SMLE Pistol Grip",
+        "visualType": "grip_vertical",
+        "pros": [
+          "-14% Vertical Recoil",
+          "-8% ADS Spread"
+        ],
+        "cons": [
+          "+7% ADS Time"
+        ],
+        "modifiers": {
+          "verticalRecoilPct": -14,
+          "adsSpreadPct": -8,
+          "adsTimePct": 7
+        }
+      },
+      {
+        "id": "3linerifle_und_bipod",
+        "name": "Bipod",
+        "visualType": "grip_bipod",
+        "pros": [
+          "-18% Vertical Recoil",
+          "-15% Hit Flinch"
+        ],
+        "cons": [
+          "+5% ADS Time"
+        ],
+        "modifiers": {
+          "verticalRecoilPct": -18,
+          "hitFlinchPct": -15,
+          "adsTimePct": 5
+        }
+      },
+      {
+        "id": "3linerifle_und_m1941_handstop",
+        "name": "M1941 Handstop",
+        "visualType": "grip_angled",
+        "pros": [
+          "-12% ADS Spread",
+          "-10% Horizontal Recoil"
+        ],
+        "cons": [],
+        "modifiers": {
+          "adsSpreadPct": -12,
+          "horizontalRecoilPct": -10
+        }
+      }
+    ],
     "ammunition": [
       {
         "id": "3lr_mag_5fast",
@@ -235,6 +717,38 @@
           "adsTimePct": 8,
           "reloadTimePct": 10
         }
+      },
+      {
+        "id": "3linerifle_amm_7_62x54mmr_5_round_fast_mags",
+        "name": "7.62X54MMR 5 ROUND FAST MAGS",
+        "visualType": "mag_standard",
+        "pros": [
+          "5 Round Capacity",
+          "-18% Reload Time"
+        ],
+        "cons": [
+          "+4% ADS Time"
+        ],
+        "modifiers": {
+          "magSizeSet": 5,
+          "adsTimePct": 4,
+          "reloadTimePct": -18
+        }
+      },
+      {
+        "id": "3linerifle_amm_303_british_5_round_mags",
+        "name": ".303 BRITISH 5 ROUND MAGS",
+        "visualType": "mag_extended",
+        "pros": [
+          "5 Round Capacity"
+        ],
+        "cons": [
+          "+4% ADS Time"
+        ],
+        "modifiers": {
+          "magSizeSet": 5,
+          "adsTimePct": 4
+        }
       }
     ],
     "rear_grip": [
@@ -253,6 +767,40 @@
           "adsTimePct": -8,
           "sprintToFirePct": -14,
           "hitFlinchPct": 8
+        }
+      },
+      {
+        "id": "3linerifle_rea_stippled_grip",
+        "name": "Stippled Grip",
+        "visualType": "grip_tape",
+        "pros": [
+          "-8% ADS Time",
+          "-14% Sprint-to-Fire"
+        ],
+        "cons": [
+          "+8% ADS Spread"
+        ],
+        "modifiers": {
+          "adsTimePct": -8,
+          "sprintToFirePct": -14,
+          "adsSpreadPct": 8
+        }
+      },
+      {
+        "id": "3linerifle_rea_polymer_grip",
+        "name": "Polymer Grip",
+        "visualType": "grip_tape",
+        "pros": [
+          "-14% Hit Flinch",
+          "-10% ADS Spread"
+        ],
+        "cons": [
+          "-3% ADS Strafe"
+        ],
+        "modifiers": {
+          "hitFlinchPct": -14,
+          "adsSpreadPct": -10,
+          "adsMovementSpeedPct": -3
         }
       }
     ]

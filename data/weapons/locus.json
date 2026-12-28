@@ -56,6 +56,93 @@
           "bulletSpeedPct": -8,
           "silenced": true
         }
+      },
+      {
+        "id": "locus_muz_tactical_suppressor",
+        "name": "Tactical Suppressor",
+        "visualType": "suppressor_long",
+        "pros": [
+          "Silenced"
+        ],
+        "cons": [
+          "+ ADS Time",
+          "10.0% Bullet Speed (LW3-Tundra)"
+        ],
+        "modifiers": {
+          "silenced": true,
+          "bulletSpeedPct": 10.0
+        }
+      },
+      {
+        "id": "locus_muz_rtc_light_muzzle_brake",
+        "name": "RTC Light Muzzle Brake",
+        "visualType": "muzzle_brake",
+        "pros": [
+          "-13% Vertical Recoil",
+          "-9% Horizontal Recoil"
+        ],
+        "cons": [
+          "+5% ADS Time"
+        ],
+        "modifiers": {
+          "verticalRecoilPct": -13,
+          "horizontalRecoilPct": -9,
+          "adsTimePct": 5
+        }
+      },
+      {
+        "id": "locus_muz_monolithic_suppressor",
+        "name": "Monolithic Suppressor",
+        "visualType": "suppressor_long",
+        "pros": [
+          "Silenced",
+          "+ Damage Range"
+        ],
+        "cons": [
+          "+ 7.0% ADS Bullet Spread (except Oden, SR, MR)",
+          "+ ADS Time",
+          "+ 20.0% Aiming Crosshair Drift (SR, MR)",
+          "35.0% Lung Refresher (SR, MR)"
+        ],
+        "modifiers": {
+          "silenced": true,
+          "adsSpreadPct": 7.0,
+          "adsMovementSpeedPct": 5.0
+        }
+      },
+      {
+        "id": "locus_muz_mip_light_flash_guard",
+        "name": "MIP Light Flash Guard",
+        "visualType": "flash_hider",
+        "pros": [
+          "-12% ADS Spread",
+          "-12% Hipfire Spread"
+        ],
+        "cons": [
+          "+4% ADS Time"
+        ],
+        "modifiers": {
+          "adsSpreadPct": -12,
+          "hipfireSpreadPct": -12,
+          "adsTimePct": 4
+        }
+      },
+      {
+        "id": "locus_muz_rtc_compensator",
+        "name": "RTC Compensator",
+        "visualType": "muzzle_brake",
+        "pros": [
+          "-13% Vertical Recoil",
+          "-9% Horizontal Recoil"
+        ],
+        "cons": [
+          "+5% ADS Time"
+        ],
+        "modifiers": {
+          "verticalRecoilPct": -13,
+          "horizontalRecoilPct": -9,
+          "adsTimePct": 5
+        }
       }
     ],
     "barrel": [
@@ -75,6 +162,45 @@
           "movementSpeedPct": 4,
           "hitFlinchPct": 12
         }
+      },
+      {
+        "id": "locus_bar_ykm_lightweight_long",
+        "name": "YKM Lightweight Long",
+        "visualType": "barrel_short",
+        "pros": [
+          "-12% ADS Time",
+          "+3% Movement Speed"
+        ],
+        "cons": [
+          "-12% Damage Range",
+          "+8% Vertical Recoil"
+        ],
+        "modifiers": {
+          "adsTimePct": -12,
+          "movementSpeedPct": 3,
+          "rangePct": -12,
+          "verticalRecoilPct": 8
+        }
+      },
+      {
+        "id": "locus_bar_ykm_standard",
+        "name": "YKM Standard",
+        "visualType": "barrel_long",
+        "pros": [
+          "\u2212 7.8% ADS Bullet Spread",
+          "+ 35.0% Damage Range",
+          "\u2212 10.5% Vertical Recoil"
+        ],
+        "cons": [
+          "\u2212 6.0% Movement Speed",
+          "Category:Call of Duty: Mobile Attachments"
+        ],
+        "modifiers": {
+          "adsSpreadPct": -7.8,
+          "rangePct": 35.0,
+          "verticalRecoilPct": -10.5,
+          "movementSpeedPct": -6.0
+        }
       }
     ],
     "optic": [
@@ -86,7 +212,127 @@
           "Crisp 8x Sniper Scope"
         ],
         "cons": [],
-        "modifiers": {}
+        "modifiers": {},
+        "sightType": "sniper"
+      },
+      {
+        "id": "locus_opt_3x_tactical_scope_a",
+        "name": "3X Tactical Scope A",
+        "visualType": "optic_scope_mid",
+        "pros": [
+          "Long-Range Optical Zoom",
+          "-8% Hit Flinch"
+        ],
+        "cons": [
+          "+6% ADS Time"
+        ],
+        "modifiers": {
+          "adsTimePct": 6,
+          "hitFlinchPct": -8
+        },
+        "sightType": "sniper"
+      },
+      {
+        "id": "locus_opt_3x_tactical_scope_b",
+        "name": "3X Tactical Scope B",
+        "visualType": "optic_scope_mid",
+        "pros": [
+          "Long-Range Optical Zoom",
+          "-8% Hit Flinch"
+        ],
+        "cons": [
+          "+6% ADS Time"
+        ],
+        "modifiers": {
+          "adsTimePct": 6,
+          "hitFlinchPct": -8
+        },
+        "sightType": "sniper"
+      },
+      {
+        "id": "locus_opt_tactical_scope",
+        "name": "Tactical Scope",
+        "visualType": "optic_scope_mid",
+        "pros": [
+          "Long-Range Optical Zoom",
+          "-8% Hit Flinch"
+        ],
+        "cons": [
+          "+6% ADS Time"
+        ],
+        "modifiers": {
+          "adsTimePct": 6,
+          "hitFlinchPct": -8
+        },
+        "sightType": "sniper"
+      },
+      {
+        "id": "locus_opt_6x_tactical_scope_b",
+        "name": "6X Tactical Scope B",
+        "visualType": "optic_sniper",
+        "pros": [
+          "Long-Range Optical Zoom",
+          "-8% Hit Flinch"
+        ],
+        "cons": [
+          "+6% ADS Time"
+        ],
+        "modifiers": {
+          "adsTimePct": 6,
+          "hitFlinchPct": -8
+        },
+        "sightType": "sniper"
+      },
+      {
+        "id": "locus_opt_3x_tactical_scope_c",
+        "name": "3X Tactical Scope C",
+        "visualType": "optic_scope_mid",
+        "pros": [
+          "Long-Range Optical Zoom",
+          "-8% Hit Flinch"
+        ],
+        "cons": [
+          "+6% ADS Time"
+        ],
+        "modifiers": {
+          "adsTimePct": 6,
+          "hitFlinchPct": -8
+        },
+        "sightType": "sniper"
+      },
+      {
+        "id": "locus_opt_6x_tactical_scope_c",
+        "name": "6X Tactical Scope C",
+        "visualType": "optic_sniper",
+        "pros": [
+          "Long-Range Optical Zoom",
+          "-8% Hit Flinch"
+        ],
+        "cons": [
+          "+6% ADS Time"
+        ],
+        "modifiers": {
+          "adsTimePct": 6,
+          "hitFlinchPct": -8
+        },
+        "sightType": "sniper"
+      },
+      {
+        "id": "locus_opt_4x_tactical_scope",
+        "name": "4X Tactical Scope",
+        "visualType": "optic_scope_mid",
+        "pros": [
+          "Long-Range Optical Zoom",
+          "-8% Hit Flinch"
+        ],
+        "cons": [
+          "+6% ADS Time"
+        ],
+        "modifiers": {
+          "adsTimePct": 6,
+          "hitFlinchPct": -8
+        },
+        "sightType": "sniper"
       }
     ],
     "stock": [
@@ -106,6 +352,42 @@
           "adsMovementSpeedPct": 10,
           "hitFlinchPct": 12
         }
+      },
+      {
+        "id": "locus_sto_ykm_light_stock",
+        "name": "YKM Light Stock",
+        "visualType": "stock_skeleton",
+        "pros": [
+          "-9% ADS Time",
+          "+12% ADS Strafe"
+        ],
+        "cons": [
+          "+8% Hit Flinch"
+        ],
+        "modifiers": {
+          "adsTimePct": -9,
+          "adsMovementSpeedPct": 12,
+          "sprintToFirePct": -8,
+          "hitFlinchPct": 8
+        }
+      },
+      {
+        "id": "locus_sto_rtc_steady_stock",
+        "name": "RTC Steady Stock",
+        "visualType": "stock_heavy",
+        "pros": [
+          "-13% Vertical Recoil",
+          "-18% Hit Flinch"
+        ],
+        "cons": [
+          "+7% ADS Time"
+        ],
+        "modifiers": {
+          "verticalRecoilPct": -13,
+          "horizontalRecoilPct": -10,
+          "hitFlinchPct": -18,
+          "adsTimePct": 7
+        }
       }
     ],
     "perk": [
@@ -120,6 +402,99 @@
         "cons": [],
         "modifiers": {
           "bulletSpeedPct": 8
+        }
+      },
+      {
+        "id": "locus_per_full_ammo",
+        "name": "Full Ammo",
+        "visualType": "none",
+        "pros": [
+          "Tactical Combat Perk",
+          "-14% Hit Flinch"
+        ],
+        "cons": [],
+        "modifiers": {
+          "hitFlinchPct": -14,
+          "perkEffect": "full_ammo"
+        }
+      },
+      {
+        "id": "locus_per_bullet_return",
+        "name": "Bullet Return",
+        "visualType": "none",
+        "pros": [
+          "-8% Sprint-to-Fire"
+        ],
+        "cons": [],
+        "modifiers": {
+          "sprintToFirePct": -8,
+          "perkEffect": "tactical"
+        }
+      },
+      {
+        "id": "locus_per_headshot_slow",
+        "name": "Headshot Slow",
+        "visualType": "none",
+        "pros": [
+          "-8% Sprint-to-Fire"
+        ],
+        "cons": [],
+        "modifiers": {
+          "sprintToFirePct": -8,
+          "perkEffect": "tactical"
+        }
+      },
+      {
+        "id": "locus_per_sleight_of_hand",
+        "name": "Sleight of Hand",
+        "visualType": "none",
+        "pros": [
+          "-18% Reload Time"
+        ],
+        "cons": [],
+        "modifiers": {
+          "reloadTimePct": -18
+        }
+      },
+      {
+        "id": "locus_per_fast_switch",
+        "name": "Fast Switch",
+        "visualType": "none",
+        "pros": [
+          "-8% Sprint-to-Fire"
+        ],
+        "cons": [],
+        "modifiers": {
+          "sprintToFirePct": -8,
+          "perkEffect": "tactical"
+        }
+      },
+      {
+        "id": "locus_per_disable",
+        "name": "Disable",
+        "visualType": "none",
+        "pros": [
+          "Slows Hit Targets",
+          "-8% Hit Flinch"
+        ],
+        "cons": [],
+        "modifiers": {
+          "hitFlinchPct": -8,
+          "perkEffect": "disable"
+        }
+      },
+      {
+        "id": "locus_per_wounding",
+        "name": "Wounding",
+        "visualType": "none",
+        "pros": [
+          "Tactical Combat Perk",
+          "-14% Hit Flinch"
+        ],
+        "cons": [],
+        "modifiers": {
+          "hitFlinchPct": -14,
+          "perkEffect": "wounding"
         }
       }
     ],
@@ -138,6 +513,22 @@
         "modifiers": {
           "adsTimePct": -9,
           "adsSpreadPct": -10
+        }
+      },
+      {
+        "id": "locus_las_mip_laser_5mw",
+        "name": "MIP Laser 5mW",
+        "visualType": "laser_red",
+        "pros": [
+          "-22% Hipfire Spread",
+          "-18% Sprint-to-Fire"
+        ],
+        "cons": [
+          "Visible Hipfire Laser"
+        ],
+        "modifiers": {
+          "hipfireSpreadPct": -22,
+          "sprintToFirePct": -18
         }
       }
     ],
@@ -161,6 +552,36 @@
           "adsTimePct": 10,
           "verticalRecoilPct": 10
         }
+      },
+      {
+        "id": "locus_amm_10_round_reload",
+        "name": "10 Round Reload",
+        "visualType": "mag_extended",
+        "pros": [
+          "10 Round Capacity"
+        ],
+        "cons": [
+          "+4% ADS Time"
+        ],
+        "modifiers": {
+          "magSizeSet": 10,
+          "adsTimePct": 4
+        }
+      },
+      {
+        "id": "locus_amm_12_round_reload",
+        "name": "12 Round Reload",
+        "visualType": "mag_extended",
+        "pros": [
+          "12 Round Capacity"
+        ],
+        "cons": [
+          "+4% ADS Time"
+        ],
+        "modifiers": {
+          "magSizeSet": 12,
+          "adsTimePct": 4
+        }
       }
     ],
     "rear_grip": [
@@ -179,6 +600,38 @@
           "adsTimePct": -7,
           "sprintToFirePct": -14,
           "hitFlinchPct": 10
+        }
+      },
+      {
+        "id": "locus_rea_rubberized_grip_tape",
+        "name": "Rubberized Grip Tape",
+        "visualType": "grip_tape",
+        "pros": [
+          "-13% Vertical Recoil"
+        ],
+        "cons": [
+          "+6% ADS Spread"
+        ],
+        "modifiers": {
+          "verticalRecoilPct": -13,
+          "adsSpreadPct": 6
+        }
+      },
+      {
+        "id": "locus_rea_granulated_grip_tape",
+        "name": "Granulated Grip Tape",
+        "visualType": "grip_tape",
+        "pros": [
+          "-13% ADS Spread",
+          "-12% Hit Flinch"
+        ],
+        "cons": [
+          "-3% ADS Strafe"
+        ],
+        "modifiers": {
+          "adsSpreadPct": -13,
+          "hitFlinchPct": -12,
+          "adsMovementSpeedPct": -3
         }
       }
     ]

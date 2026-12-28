@@ -82,6 +82,74 @@
           "bulletSpeedPct": -8,
           "silenced": true
         }
+      },
+      {
+        "id": "type63_muz_muzzle_brake_7_62",
+        "name": "Muzzle Brake 7.62",
+        "visualType": "muzzle_brake",
+        "pros": [
+          "-13% Vertical Recoil",
+          "-9% Horizontal Recoil"
+        ],
+        "cons": [
+          "+5% ADS Time"
+        ],
+        "modifiers": {
+          "verticalRecoilPct": -13,
+          "horizontalRecoilPct": -9,
+          "adsTimePct": 5
+        }
+      },
+      {
+        "id": "type63_muz_flashguard_7_62",
+        "name": "Flashguard 7.62",
+        "visualType": "flash_hider",
+        "pros": [
+          "-12% ADS Spread",
+          "-12% Hipfire Spread"
+        ],
+        "cons": [
+          "+4% ADS Time"
+        ],
+        "modifiers": {
+          "adsSpreadPct": -12,
+          "hipfireSpreadPct": -12,
+          "adsTimePct": 4
+        }
+      },
+      {
+        "id": "type63_muz_spetsnaz_compensator",
+        "name": "Spetsnaz Compensator",
+        "visualType": "muzzle_brake",
+        "pros": [
+          "-13% Vertical Recoil",
+          "-9% Horizontal Recoil"
+        ],
+        "cons": [
+          "+5% ADS Time"
+        ],
+        "modifiers": {
+          "verticalRecoilPct": -13,
+          "horizontalRecoilPct": -9,
+          "adsTimePct": 5
+        }
+      },
+      {
+        "id": "type63_muz_kgb_eliminator",
+        "name": "KGB Eliminator",
+        "visualType": "muzzle_brake",
+        "pros": [
+          "-13% Vertical Recoil",
+          "-9% Horizontal Recoil"
+        ],
+        "cons": [
+          "+5% ADS Time"
+        ],
+        "modifiers": {
+          "verticalRecoilPct": -13,
+          "horizontalRecoilPct": -9,
+          "adsTimePct": 5
+        }
       }
     ],
     "barrel": [
@@ -141,6 +209,67 @@
           "verticalRecoilPct": 12,
           "adsTimePct": 8
         }
+      },
+      {
+        "id": "type63_bar_18_3_cavalry_lancer",
+        "name": "18.3\" Cavalry Lancer",
+        "visualType": "barrel_long",
+        "pros": [
+          "+26% Damage Range",
+          "+22% Bullet Speed",
+          "-10% Vertical Recoil"
+        ],
+        "cons": [
+          "+11% ADS Time",
+          "-3% Movement Speed"
+        ],
+        "modifiers": {
+          "rangePct": 26,
+          "bulletSpeedPct": 22,
+          "verticalRecoilPct": -10,
+          "adsSpreadPct": -8,
+          "adsTimePct": 11,
+          "movementSpeedPct": -3
+        }
+      },
+      {
+        "id": "type63_bar_16_4_rapid_fire",
+        "name": "16.4\" Rapid Fire",
+        "visualType": "barrel_long",
+        "pros": [
+          "+10% Fire Rate",
+          "+16% Bullet Speed"
+        ],
+        "cons": [
+          "+8% Vertical Recoil"
+        ],
+        "modifiers": {
+          "rpmPct": 10,
+          "bulletSpeedPct": 16,
+          "verticalRecoilPct": 8
+        }
+      },
+      {
+        "id": "type63_bar_21_5_match_grade",
+        "name": "21.5\" Match Grade",
+        "visualType": "barrel_long",
+        "pros": [
+          "+26% Damage Range",
+          "+22% Bullet Speed",
+          "-10% Vertical Recoil"
+        ],
+        "cons": [
+          "+11% ADS Time",
+          "-3% Movement Speed"
+        ],
+        "modifiers": {
+          "rangePct": 26,
+          "bulletSpeedPct": 22,
+          "verticalRecoilPct": -10,
+          "adsSpreadPct": -8,
+          "adsTimePct": 11,
+          "movementSpeedPct": -3
+        }
       }
     ],
     "optic": [
@@ -156,7 +285,127 @@
         ],
         "modifiers": {
           "adsTimePct": 2
-        }
+        },
+        "sightType": "reddot"
+      },
+      {
+        "id": "type63_opt_tactical_scope",
+        "name": "Tactical Scope",
+        "visualType": "optic_scope_mid",
+        "pros": [
+          "Long-Range Optical Zoom",
+          "-8% Hit Flinch"
+        ],
+        "cons": [
+          "+6% ADS Time"
+        ],
+        "modifiers": {
+          "adsTimePct": 6,
+          "hitFlinchPct": -8
+        },
+        "sightType": "sniper"
+      },
+      {
+        "id": "type63_opt_6x_tactical_scope_2",
+        "name": "6X Tactical Scope 2",
+        "visualType": "optic_sniper",
+        "pros": [
+          "Long-Range Optical Zoom",
+          "-8% Hit Flinch"
+        ],
+        "cons": [
+          "+6% ADS Time"
+        ],
+        "modifiers": {
+          "adsTimePct": 6,
+          "hitFlinchPct": -8
+        },
+        "sightType": "sniper"
+      },
+      {
+        "id": "type63_opt_4x_tactical_scope",
+        "name": "4X Tactical Scope",
+        "visualType": "optic_scope_mid",
+        "pros": [
+          "Long-Range Optical Zoom",
+          "-8% Hit Flinch"
+        ],
+        "cons": [
+          "+6% ADS Time"
+        ],
+        "modifiers": {
+          "adsTimePct": 6,
+          "hitFlinchPct": -8
+        },
+        "sightType": "sniper"
+      },
+      {
+        "id": "type63_opt_3x_tactical_scope_1",
+        "name": "3X Tactical Scope 1",
+        "visualType": "optic_scope_mid",
+        "pros": [
+          "Long-Range Optical Zoom",
+          "-8% Hit Flinch"
+        ],
+        "cons": [
+          "+6% ADS Time"
+        ],
+        "modifiers": {
+          "adsTimePct": 6,
+          "hitFlinchPct": -8
+        },
+        "sightType": "sniper"
+      },
+      {
+        "id": "type63_opt_6x_tactical_scope_3",
+        "name": "6X Tactical Scope 3",
+        "visualType": "optic_sniper",
+        "pros": [
+          "Long-Range Optical Zoom",
+          "-8% Hit Flinch"
+        ],
+        "cons": [
+          "+6% ADS Time"
+        ],
+        "modifiers": {
+          "adsTimePct": 6,
+          "hitFlinchPct": -8
+        },
+        "sightType": "sniper"
+      },
+      {
+        "id": "type63_opt_3x_tactical_scope_2",
+        "name": "3X Tactical Scope 2",
+        "visualType": "optic_scope_mid",
+        "pros": [
+          "Long-Range Optical Zoom",
+          "-8% Hit Flinch"
+        ],
+        "cons": [
+          "+6% ADS Time"
+        ],
+        "modifiers": {
+          "adsTimePct": 6,
+          "hitFlinchPct": -8
+        },
+        "sightType": "sniper"
+      },
+      {
+        "id": "type63_opt_3x_tactical_scope_3",
+        "name": "3X Tactical Scope 3",
+        "visualType": "optic_scope_mid",
+        "pros": [
+          "Long-Range Optical Zoom",
+          "-8% Hit Flinch"
+        ],
+        "cons": [
+          "+6% ADS Time"
+        ],
+        "modifiers": {
+          "adsTimePct": 6,
+          "hitFlinchPct": -8
+        },
+        "sightType": "sniper"
       }
     ],
     "stock": [
@@ -212,6 +461,63 @@
           "adsTimePct": -8,
           "hitFlinchPct": 8
         }
+      },
+      {
+        "id": "type63_sto_tactical_stock",
+        "name": "Tactical Stock",
+        "visualType": "stock_skeleton",
+        "pros": [
+          "-9% ADS Time",
+          "+12% ADS Strafe"
+        ],
+        "cons": [
+          "+8% Hit Flinch"
+        ],
+        "modifiers": {
+          "adsTimePct": -9,
+          "adsMovementSpeedPct": 12,
+          "sprintToFirePct": -8,
+          "hitFlinchPct": 8
+        }
+      },
+      {
+        "id": "type63_sto_wire_stock",
+        "name": "Wire Stock",
+        "visualType": "stock_skeleton",
+        "pros": [
+          "-9% ADS Time",
+          "+12% ADS Strafe"
+        ],
+        "cons": [
+          "+8% Hit Flinch"
+        ],
+        "modifiers": {
+          "adsTimePct": -9,
+          "adsMovementSpeedPct": 12,
+          "sprintToFirePct": -8,
+          "hitFlinchPct": 8
+        }
+      },
+      {
+        "id": "type63_sto_no_stock",
+        "name": "No Stock",
+        "visualType": "stock_none",
+        "pros": [
+          "-14% ADS Time",
+          "+5% Movement Speed",
+          "+12% ADS Strafe"
+        ],
+        "cons": [
+          "+14% Vertical Recoil",
+          "+12% Hit Flinch"
+        ],
+        "modifiers": {
+          "adsTimePct": -14,
+          "movementSpeedPct": 5,
+          "adsMovementSpeedPct": 12,
+          "verticalRecoilPct": 14,
+          "hitFlinchPct": 12
+        }
       }
     ],
     "perk": [
@@ -235,7 +541,77 @@
           "Slows Hit Targets"
         ],
         "cons": [],
-        "modifiers": {}
+        "modifiers": {
+          "hitFlinchPct": -8,
+          "perkEffect": "disable"
+        }
+      },
+      {
+        "id": "type63_per_fast_switch",
+        "name": "Fast Switch",
+        "visualType": "none",
+        "pros": [
+          "-8% Sprint-to-Fire"
+        ],
+        "cons": [],
+        "modifiers": {
+          "sprintToFirePct": -8,
+          "perkEffect": "tactical"
+        }
+      },
+      {
+        "id": "type63_per_bullet_return",
+        "name": "Bullet Return",
+        "visualType": "none",
+        "pros": [
+          "-8% Sprint-to-Fire"
+        ],
+        "cons": [],
+        "modifiers": {
+          "sprintToFirePct": -8,
+          "perkEffect": "tactical"
+        }
+      },
+      {
+        "id": "type63_per_wounding",
+        "name": "Wounding",
+        "visualType": "none",
+        "pros": [
+          "Tactical Combat Perk",
+          "-14% Hit Flinch"
+        ],
+        "cons": [],
+        "modifiers": {
+          "hitFlinchPct": -14,
+          "perkEffect": "wounding"
+        }
+      },
+      {
+        "id": "type63_per_fmj",
+        "name": "FMJ",
+        "visualType": "none",
+        "pros": [
+          "Wallbang Penetration",
+          "+8% Bullet Speed"
+        ],
+        "cons": [],
+        "modifiers": {
+          "bulletSpeedPct": 8,
+          "perkEffect": "fmj"
+        }
+      },
+      {
+        "id": "type63_per_headshot_slow",
+        "name": "Headshot Slow",
+        "visualType": "none",
+        "pros": [
+          "-8% Sprint-to-Fire"
+        ],
+        "cons": [],
+        "modifiers": {
+          "sprintToFirePct": -8,
+          "perkEffect": "tactical"
+        }
       }
     ],
     "laser": [
@@ -251,6 +627,38 @@
         ],
         "modifiers": {
           "adsSpreadPct": -12
+        }
+      },
+      {
+        "id": "type63_las_1mw_steady_aim_laser",
+        "name": "1mW Steady Aim Laser",
+        "visualType": "laser_cyan",
+        "pros": [
+          "-8% ADS Time",
+          "-12% ADS Spread"
+        ],
+        "cons": [
+          "Visible ADS Laser"
+        ],
+        "modifiers": {
+          "adsTimePct": -8,
+          "adsSpreadPct": -12
+        }
+      },
+      {
+        "id": "type63_las_5mw_combat_laser",
+        "name": "5mW Combat Laser",
+        "visualType": "laser_red",
+        "pros": [
+          "-22% Hipfire Spread",
+          "-18% Sprint-to-Fire"
+        ],
+        "cons": [
+          "Visible Hipfire Laser"
+        ],
+        "modifiers": {
+          "hipfireSpreadPct": -22,
+          "sprintToFirePct": -18
         }
       }
     ],
@@ -287,6 +695,74 @@
           "movementSpeedPct": 4,
           "hipfireSpreadPct": -16,
           "verticalRecoilPct": 4
+        }
+      },
+      {
+        "id": "type63_und_front_grip",
+        "name": "Front Grip",
+        "visualType": "grip_vertical",
+        "pros": [
+          "-14% Vertical Recoil",
+          "-8% ADS Spread"
+        ],
+        "cons": [
+          "+7% ADS Time"
+        ],
+        "modifiers": {
+          "verticalRecoilPct": -14,
+          "adsSpreadPct": -8,
+          "adsTimePct": 7
+        }
+      },
+      {
+        "id": "type63_und_infiltrator_grip",
+        "name": "Infiltrator Grip",
+        "visualType": "grip_vertical",
+        "pros": [
+          "-14% Vertical Recoil",
+          "-8% ADS Spread"
+        ],
+        "cons": [
+          "+7% ADS Time"
+        ],
+        "modifiers": {
+          "verticalRecoilPct": -14,
+          "adsSpreadPct": -8,
+          "adsTimePct": 7
+        }
+      },
+      {
+        "id": "type63_und_patrol_grip",
+        "name": "Patrol Grip",
+        "visualType": "grip_vertical",
+        "pros": [
+          "-14% Vertical Recoil",
+          "-8% ADS Spread"
+        ],
+        "cons": [
+          "+7% ADS Time"
+        ],
+        "modifiers": {
+          "verticalRecoilPct": -14,
+          "adsSpreadPct": -8,
+          "adsTimePct": 7
+        }
+      },
+      {
+        "id": "type63_und_vdv_speedgrip",
+        "name": "VDV Speedgrip",
+        "visualType": "grip_vertical",
+        "pros": [
+          "-14% Vertical Recoil",
+          "-8% ADS Spread"
+        ],
+        "cons": [
+          "+7% ADS Time"
+        ],
+        "modifiers": {
+          "verticalRecoilPct": -14,
+          "adsSpreadPct": -8,
+          "adsTimePct": 7
         }
       }
     ],
@@ -335,6 +811,51 @@
           "magSizeSet": 35,
           "reloadTimePct": -16,
           "adsTimePct": 8
+        }
+      },
+      {
+        "id": "type63_amm_taped_mags",
+        "name": "Taped Mags",
+        "visualType": "mag_extended",
+        "pros": [
+          "+8 Magazine Capacity"
+        ],
+        "cons": [
+          "+3% ADS Time"
+        ],
+        "modifiers": {
+          "magSizeDelta": 8,
+          "adsTimePct": 3
+        }
+      },
+      {
+        "id": "type63_amm_30_round_speed_mags",
+        "name": "30 Round Speed Mags",
+        "visualType": "mag_extended",
+        "pros": [
+          "30 Round Capacity"
+        ],
+        "cons": [
+          "+4% ADS Time"
+        ],
+        "modifiers": {
+          "magSizeSet": 30,
+          "adsTimePct": 4
+        }
+      },
+      {
+        "id": "type63_amm_bakelite_35_rnd",
+        "name": "Bakelite 35 Rnd",
+        "visualType": "mag_extended",
+        "pros": [
+          "35 Round Capacity"
+        ],
+        "cons": [
+          "+4% ADS Time"
+        ],
+        "modifiers": {
+          "magSizeSet": 35,
+          "adsTimePct": 4
         }
       }
     ],
@@ -386,6 +907,57 @@
           "adsTimePct": -10,
           "hitFlinchPct": -18,
           "sprintToFirePct": 4
+        }
+      },
+      {
+        "id": "type63_rea_rustle_grip_tape",
+        "name": "Rustle Grip Tape",
+        "visualType": "grip_tape",
+        "pros": [
+          "-13% ADS Spread",
+          "-12% Hit Flinch"
+        ],
+        "cons": [
+          "-3% ADS Strafe"
+        ],
+        "modifiers": {
+          "adsSpreadPct": -13,
+          "hitFlinchPct": -12,
+          "adsMovementSpeedPct": -3
+        }
+      },
+      {
+        "id": "type63_rea_sturdy_grip_tape",
+        "name": "Sturdy Grip Tape",
+        "visualType": "grip_tape",
+        "pros": [
+          "-13% ADS Spread",
+          "-12% Hit Flinch"
+        ],
+        "cons": [
+          "-3% ADS Strafe"
+        ],
+        "modifiers": {
+          "adsSpreadPct": -13,
+          "hitFlinchPct": -12,
+          "adsMovementSpeedPct": -3
+        }
+      },
+      {
+        "id": "type63_rea_serpent_wrap",
+        "name": "Serpent Wrap",
+        "visualType": "grip_tape",
+        "pros": [
+          "-8% ADS Time",
+          "-14% Sprint-to-Fire"
+        ],
+        "cons": [
+          "+6% ADS Spread"
+        ],
+        "modifiers": {
+          "adsTimePct": -8,
+          "sprintToFirePct": -14,
+          "adsSpreadPct": 6
         }
       }
     ]

@@ -1244,11 +1244,18 @@ function renderAll() {
   const activeEq = usePerfect ? verdict.refBuild.equipped : state.equipped;
   const activeStatsRes = usePerfect ? computeWeaponStats(weapon, activeEq) : statsResult;
   const opticAtt = weapon.attachments?.optic?.find((a) => a.id === activeEq.optic);
+  const resolvedOpticVisual = opticAtt?.sightType
+    ? opticAtt.sightType === 'holo'
+      ? 'optic_holo'
+      : opticAtt.sightType === 'sniper'
+      ? 'optic_sniper'
+      : 'optic_reddot'
+    : opticAtt?.visualType || null;
   liveRange?.setConfig({
     weapon,
     stats: activeStatsRes.built,
     mode,
-    opticVisual: opticAtt?.visualType || null,
+    opticVisual: resolvedOpticVisual,
     silenced: activeStatsRes.silenced,
     subMode: state.rangeSubMode === 'drill' ? 'drill' : 'free',
     behavior: state.rangeBehavior,

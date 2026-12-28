@@ -88,6 +88,25 @@
           "adsTimePct": 7,
           "silenced": true
         }
+      },
+      {
+        "id": "isohemlock_muz_silentfire_xg6",
+        "name": "Silentfire XG6",
+        "visualType": "suppressor_long",
+        "pros": [
+          "Silenced",
+          "+20% Damage Range",
+          "+15% Bullet Speed"
+        ],
+        "cons": [
+          "+8% ADS Time"
+        ],
+        "modifiers": {
+          "rangePct": 20,
+          "bulletSpeedPct": 15,
+          "adsTimePct": 8,
+          "silenced": true
+        }
       }
     ],
     "barrel": [
@@ -168,7 +187,40 @@
         ],
         "modifiers": {
           "adsTimePct": 2
-        }
+        },
+        "sightType": "reddot"
+      },
+      {
+        "id": "isohemlock_opt_cronen_mini_pro",
+        "name": "Cronen Mini Pro",
+        "visualType": "optic_reddot",
+        "pros": [
+          "Clean 1x Reflex Sight"
+        ],
+        "cons": [
+          "+2% ADS Time"
+        ],
+        "modifiers": {
+          "adsTimePct": 2
+        },
+        "sightType": "reddot"
+      },
+      {
+        "id": "isohemlock_opt_sz_holotherm",
+        "name": "SZ Holotherm",
+        "visualType": "optic_holo",
+        "pros": [
+          "1.5x Sight",
+          "-5% ADS Spread"
+        ],
+        "cons": [
+          "+5% ADS Time"
+        ],
+        "modifiers": {
+          "adsSpreadPct": -5,
+          "adsTimePct": 5
+        },
+        "sightType": "holo"
       }
     ],
     "stock": [
@@ -192,6 +244,46 @@
           "verticalRecoilPct": 12,
           "hitFlinchPct": 12
         }
+      },
+      {
+        "id": "isohemlock_sto_demo_quicksilver_collapsed",
+        "name": "Demo Quicksilver Collapsed",
+        "visualType": "stock_none",
+        "pros": [
+          "-14% ADS Time",
+          "+5% Movement Speed",
+          "+12% ADS Strafe"
+        ],
+        "cons": [
+          "+14% Vertical Recoil",
+          "+12% Hit Flinch"
+        ],
+        "modifiers": {
+          "adsTimePct": -14,
+          "movementSpeedPct": 5,
+          "adsMovementSpeedPct": 12,
+          "verticalRecoilPct": 14,
+          "hitFlinchPct": 12
+        }
+      },
+      {
+        "id": "isohemlock_sto_torrent_span_9",
+        "name": "Torrent Span-9",
+        "visualType": "stock_skeleton",
+        "pros": [
+          "-8% ADS Time",
+          "+10% ADS Strafe",
+          "-8% Sprint-to-Fire"
+        ],
+        "cons": [
+          "+8% Vertical Recoil"
+        ],
+        "modifiers": {
+          "adsTimePct": -8,
+          "adsMovementSpeedPct": 10,
+          "sprintToFirePct": -8,
+          "verticalRecoilPct": 8
+        }
       }
     ],
     "perk": [
@@ -205,6 +297,19 @@
         "cons": [],
         "modifiers": {
           "reloadTimePct": -18
+        }
+      },
+      {
+        "id": "isohemlock_per_fmj",
+        "name": "FMJ",
+        "visualType": "none",
+        "pros": [
+          "Wallbang Penetration",
+          "+6% Bullet Speed"
+        ],
+        "cons": [],
+        "modifiers": {
+          "bulletSpeedPct": 6
         }
       }
     ],
@@ -224,6 +329,38 @@
           "adsTimePct": -10,
           "adsSpreadPct": -14
         }
+      },
+      {
+        "id": "isohemlock_las_sz_1mw_peq",
+        "name": "SZ 1MW PEQ",
+        "visualType": "laser_green",
+        "pros": [
+          "-10% ADS Time",
+          "-12% ADS Spread"
+        ],
+        "cons": [
+          "Visible ADS Laser"
+        ],
+        "modifiers": {
+          "adsTimePct": -10,
+          "adsSpreadPct": -12
+        }
+      },
+      {
+        "id": "isohemlock_las_vlk_lzr_7mw",
+        "name": "VLK LZR 7mW",
+        "visualType": "laser_red",
+        "pros": [
+          "-14% Sprint-to-Fire",
+          "-18% Hipfire Spread"
+        ],
+        "cons": [
+          "Visible Laser"
+        ],
+        "modifiers": {
+          "sprintToFirePct": -14,
+          "hipfireSpreadPct": -18
+        }
       }
     ],
     "underbarrel": [
@@ -239,6 +376,23 @@
         "modifiers": {
           "adsSpreadPct": -14,
           "hitFlinchPct": -12
+        }
+      },
+      {
+        "id": "isohemlock_und_edge_47_grip",
+        "name": "Edge-47 Grip",
+        "visualType": "grip_vertical",
+        "pros": [
+          "-14% Vertical Recoil",
+          "-12% Horizontal Recoil"
+        ],
+        "cons": [
+          "+7% ADS Time"
+        ],
+        "modifiers": {
+          "verticalRecoilPct": -14,
+          "horizontalRecoilPct": -12,
+          "adsTimePct": 7
         }
       }
     ],
@@ -259,6 +413,23 @@
           "adsTimePct": 5,
           "reloadTimePct": 8
         }
+      },
+      {
+        "id": "isohemlock_amm_extended_mag",
+        "name": "Extended Mag",
+        "visualType": "mag_extended",
+        "pros": [
+          "+15 Magazine Capacity"
+        ],
+        "cons": [
+          "+5% ADS Time",
+          "+7% Reload Time"
+        ],
+        "modifiers": {
+          "magSizeDelta": 15,
+          "adsTimePct": 5,
+          "reloadTimePct": 7
+        }
       }
     ],
     "rear_grip": [
@@ -277,6 +448,23 @@
           "adsSpreadPct": -12,
           "verticalRecoilPct": -8,
           "adsMovementSpeedPct": -3
+        }
+      },
+      {
+        "id": "isohemlock_rea_xten_grip",
+        "name": "XTEN Grip",
+        "visualType": "grip_tape",
+        "pros": [
+          "-8% ADS Time",
+          "-12% Sprint-to-Fire"
+        ],
+        "cons": [
+          "+6% Vertical Recoil"
+        ],
+        "modifiers": {
+          "adsTimePct": -8,
+          "sprintToFirePct": -12,
+          "verticalRecoilPct": 6
         }
       }
     ]

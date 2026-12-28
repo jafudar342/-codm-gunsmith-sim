@@ -67,6 +67,38 @@
           "adsSpreadPct": 8,
           "silenced": true
         }
+      },
+      {
+        "id": "hvk30_muz_tactical_suppressor",
+        "name": "Tactical Suppressor",
+        "visualType": "suppressor_short",
+        "pros": [
+          "Silenced"
+        ],
+        "cons": [
+          "+5% ADS Time"
+        ],
+        "modifiers": {
+          "adsTimePct": 5,
+          "silenced": true
+        }
+      },
+      {
+        "id": "hvk30_muz_owc_light_compensator",
+        "name": "OWC Light Compensator",
+        "visualType": "muzzle_brake",
+        "pros": [
+          "-12% Vertical Recoil",
+          "-8% Horizontal Recoil"
+        ],
+        "cons": [
+          "+6% ADS Time"
+        ],
+        "modifiers": {
+          "verticalRecoilPct": -12,
+          "horizontalRecoilPct": -8,
+          "adsTimePct": 6
+        }
       }
     ],
     "barrel": [
@@ -92,6 +124,48 @@
           "adsTimePct": 14,
           "movementSpeedPct": -4
         }
+      },
+      {
+        "id": "hvk30_bar_owc_ranger",
+        "name": "OWC Ranger",
+        "visualType": "barrel_long",
+        "pros": [
+          "+22% Damage Range",
+          "+18% Bullet Speed",
+          "-10% ADS Spread",
+          "-8% Vertical Recoil"
+        ],
+        "cons": [
+          "+12% ADS Time",
+          "-3% Movement Speed"
+        ],
+        "modifiers": {
+          "rangePct": 22,
+          "bulletSpeedPct": 18,
+          "adsSpreadPct": -10,
+          "verticalRecoilPct": -8,
+          "adsTimePct": 12,
+          "movementSpeedPct": -3
+        }
+      },
+      {
+        "id": "hvk30_bar_mip_light_barrel_short",
+        "name": "MIP Light Barrel (Short)",
+        "visualType": "barrel_short",
+        "pros": [
+          "-12% ADS Time",
+          "+3% Movement Speed"
+        ],
+        "cons": [
+          "-12% Damage Range",
+          "+10% ADS Spread"
+        ],
+        "modifiers": {
+          "adsTimePct": -12,
+          "movementSpeedPct": 3,
+          "rangePct": -12,
+          "adsSpreadPct": 10
+        }
       }
     ],
     "optic": [
@@ -107,6 +181,41 @@
         ],
         "modifiers": {
           "adsTimePct": 3
+        },
+        "sightType": "reddot"
+      },
+      {
+        "id": "hvk30_opt_holographic_sight_2",
+        "name": "Holographic Sight 2",
+        "visualType": "optic_holo",
+        "pros": [
+          "1.5x Sight",
+          "-4% ADS Spread"
+        ],
+        "cons": [
+          "+5% ADS Time"
+        ],
+        "modifiers": {
+          "adsSpreadPct": -4,
+          "adsTimePct": 5
+        },
+        "sightType": "holo"
+      },
+      {
+        "id": "hvk30_opt_3x_tactical_scope_1",
+        "name": "3X Tactical Scope 1",
+        "visualType": "optic_scope_mid",
+        "sightType": "sniper",
+        "pros": [
+          "3x Precision Zoom",
+          "-6% Hit Flinch"
+        ],
+        "cons": [
+          "+6% ADS Time"
+        ],
+        "modifiers": {
+          "hitFlinchPct": -6,
+          "adsTimePct": 6
         }
       }
     ],
@@ -127,6 +236,50 @@
           "adsTimePct": -6,
           "hitFlinchPct": 8
         }
+      },
+      {
+        "id": "hvk30_sto_no_stock",
+        "name": "No Stock",
+        "visualType": "stock_none",
+        "pros": [
+          "-14% ADS Time",
+          "+5% Movement Speed",
+          "+12% ADS Strafe"
+        ],
+        "cons": [
+          "+14% Vertical Recoil",
+          "+12% ADS Spread",
+          "+15% Hit Flinch"
+        ],
+        "modifiers": {
+          "adsTimePct": -14,
+          "movementSpeedPct": 5,
+          "adsMovementSpeedPct": 12,
+          "verticalRecoilPct": 14,
+          "adsSpreadPct": 12,
+          "hitFlinchPct": 15
+        }
+      },
+      {
+        "id": "hvk30_sto_rtc_steady_stock",
+        "name": "RTC Steady Stock",
+        "visualType": "stock_heavy",
+        "pros": [
+          "-12% Vertical Recoil",
+          "-10% Horizontal Recoil",
+          "-18% Hit Flinch"
+        ],
+        "cons": [
+          "+8% ADS Time",
+          "-10% ADS Strafe"
+        ],
+        "modifiers": {
+          "verticalRecoilPct": -12,
+          "horizontalRecoilPct": -10,
+          "hitFlinchPct": -18,
+          "adsTimePct": 8,
+          "adsMovementSpeedPct": -10
+        }
       }
     ],
     "perk": [
@@ -140,6 +293,19 @@
         "cons": [],
         "modifiers": {
           "reloadTimePct": -18
+        }
+      },
+      {
+        "id": "hvk30_per_fmj",
+        "name": "FMJ",
+        "visualType": "none",
+        "pros": [
+          "Wallbang Penetration",
+          "+6% Bullet Speed"
+        ],
+        "cons": [],
+        "modifiers": {
+          "bulletSpeedPct": 6
         }
       }
     ],
@@ -159,6 +325,22 @@
           "adsTimePct": -8,
           "adsSpreadPct": -12
         }
+      },
+      {
+        "id": "hvk30_las_mip_laser_5mw",
+        "name": "MIP Laser 5mW",
+        "visualType": "laser_red",
+        "pros": [
+          "-22% Hipfire Spread",
+          "-18% Sprint-to-Fire"
+        ],
+        "cons": [
+          "Visible Hipfire Laser"
+        ],
+        "modifiers": {
+          "hipfireSpreadPct": -22,
+          "sprintToFirePct": -18
+        }
       }
     ],
     "underbarrel": [
@@ -177,6 +359,21 @@
           "verticalRecoilPct": -15,
           "adsSpreadPct": -10,
           "adsTimePct": 8
+        }
+      },
+      {
+        "id": "hvk30_und_operator_foregrip",
+        "name": "Operator Foregrip",
+        "visualType": "grip_stubby",
+        "pros": [
+          "-14% Vertical Recoil"
+        ],
+        "cons": [
+          "+6% ADS Time"
+        ],
+        "modifiers": {
+          "verticalRecoilPct": -14,
+          "adsTimePct": 6
         }
       }
     ],
@@ -200,6 +397,40 @@
           "verticalRecoilPct": 10,
           "reloadTimePct": 5
         }
+      },
+      {
+        "id": "hvk30_amm_extended_mag_a",
+        "name": "Extended Mag A",
+        "visualType": "mag_extended",
+        "pros": [
+          "+10 Magazine Capacity"
+        ],
+        "cons": [
+          "+4% ADS Time",
+          "+6% Reload Time"
+        ],
+        "modifiers": {
+          "magSizeDelta": 10,
+          "adsTimePct": 4,
+          "reloadTimePct": 6
+        }
+      },
+      {
+        "id": "hvk30_amm_large_extended_mag_b",
+        "name": "Large Extended Mag B",
+        "visualType": "mag_drum",
+        "pros": [
+          "+20 Magazine Capacity"
+        ],
+        "cons": [
+          "+8% ADS Time",
+          "+14% Reload Time"
+        ],
+        "modifiers": {
+          "magSizeDelta": 20,
+          "adsTimePct": 8,
+          "reloadTimePct": 14
+        }
       }
     ],
     "rear_grip": [
@@ -216,6 +447,23 @@
         "modifiers": {
           "adsSpreadPct": -14,
           "adsMovementSpeedPct": -4
+        }
+      },
+      {
+        "id": "hvk30_rea_stippled_grip_tape",
+        "name": "Stippled Grip Tape",
+        "visualType": "grip_tape",
+        "pros": [
+          "-6% ADS Time",
+          "-16% Sprint-to-Fire"
+        ],
+        "cons": [
+          "+10% ADS Spread"
+        ],
+        "modifiers": {
+          "adsTimePct": -6,
+          "sprintToFirePct": -16,
+          "adsSpreadPct": 10
         }
       }
     ]

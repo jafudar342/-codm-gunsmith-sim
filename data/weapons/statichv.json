@@ -67,6 +67,42 @@
           "adsTimePct": 8,
           "silenced": true
         }
+      },
+      {
+        "id": "statichv_muz_silentfire_xg6",
+        "name": "Silentfire XG6",
+        "visualType": "suppressor_long",
+        "pros": [
+          "Silenced",
+          "+20% Damage Range",
+          "+15% Bullet Speed"
+        ],
+        "cons": [
+          "+8% ADS Time"
+        ],
+        "modifiers": {
+          "rangePct": 20,
+          "bulletSpeedPct": 15,
+          "adsTimePct": 8,
+          "silenced": true
+        }
+      },
+      {
+        "id": "statichv_muz_xten_ported_290",
+        "name": "XTEN Ported 290",
+        "visualType": "muzzle_brake",
+        "pros": [
+          "-16% Vertical Recoil",
+          "-8% Horizontal Recoil"
+        ],
+        "cons": [
+          "+6% ADS Time"
+        ],
+        "modifiers": {
+          "verticalRecoilPct": -16,
+          "horizontalRecoilPct": -8,
+          "adsTimePct": 6
+        }
       }
     ],
     "barrel": [
@@ -149,7 +185,40 @@
         ],
         "modifiers": {
           "adsTimePct": 2
-        }
+        },
+        "sightType": "reddot"
+      },
+      {
+        "id": "statichv_opt_cronen_mini_pro",
+        "name": "Cronen Mini Pro",
+        "visualType": "optic_reddot",
+        "pros": [
+          "Clean 1x Reflex Sight"
+        ],
+        "cons": [
+          "+2% ADS Time"
+        ],
+        "modifiers": {
+          "adsTimePct": 2
+        },
+        "sightType": "reddot"
+      },
+      {
+        "id": "statichv_opt_sz_holotherm",
+        "name": "SZ Holotherm",
+        "visualType": "optic_holo",
+        "pros": [
+          "1.5x Sight",
+          "-5% ADS Spread"
+        ],
+        "cons": [
+          "+5% ADS Time"
+        ],
+        "modifiers": {
+          "adsSpreadPct": -5,
+          "adsTimePct": 5
+        },
+        "sightType": "holo"
       }
     ],
     "stock": [
@@ -191,6 +260,27 @@
           "horizontalRecoilPct": -12,
           "hitFlinchPct": -16,
           "adsTimePct": 6
+        }
+      },
+      {
+        "id": "statichv_sto_demo_quicksilver_collapsed",
+        "name": "Demo Quicksilver Collapsed",
+        "visualType": "stock_none",
+        "pros": [
+          "-14% ADS Time",
+          "+5% Movement Speed",
+          "+12% ADS Strafe"
+        ],
+        "cons": [
+          "+14% Vertical Recoil",
+          "+12% Hit Flinch"
+        ],
+        "modifiers": {
+          "adsTimePct": -14,
+          "movementSpeedPct": 5,
+          "adsMovementSpeedPct": 12,
+          "verticalRecoilPct": 14,
+          "hitFlinchPct": 12
         }
       }
     ],
@@ -240,6 +330,38 @@
           "adsTimePct": -10,
           "adsSpreadPct": -14,
           "sprintToFirePct": -14
+        }
+      },
+      {
+        "id": "statichv_las_sz_1mw_peq",
+        "name": "SZ 1MW PEQ",
+        "visualType": "laser_green",
+        "pros": [
+          "-10% ADS Time",
+          "-12% ADS Spread"
+        ],
+        "cons": [
+          "Visible ADS Laser"
+        ],
+        "modifiers": {
+          "adsTimePct": -10,
+          "adsSpreadPct": -12
+        }
+      },
+      {
+        "id": "statichv_las_vlk_lzr_7mw",
+        "name": "VLK LZR 7mW",
+        "visualType": "laser_red",
+        "pros": [
+          "-14% Sprint-to-Fire",
+          "-18% Hipfire Spread"
+        ],
+        "cons": [
+          "Visible Laser"
+        ],
+        "modifiers": {
+          "sprintToFirePct": -14,
+          "hipfireSpreadPct": -18
         }
       }
     ],
@@ -309,6 +431,23 @@
         "modifiers": {
           "magSizeSet": 50,
           "reloadTimePct": -15
+        }
+      },
+      {
+        "id": "statichv_amm_extended_mag",
+        "name": "Extended Mag",
+        "visualType": "mag_extended",
+        "pros": [
+          "+15 Magazine Capacity"
+        ],
+        "cons": [
+          "+5% ADS Time",
+          "+7% Reload Time"
+        ],
+        "modifiers": {
+          "magSizeDelta": 15,
+          "adsTimePct": 5,
+          "reloadTimePct": 7
         }
       }
     ],

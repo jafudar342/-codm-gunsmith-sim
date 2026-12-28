@@ -135,7 +135,8 @@
             ],
             "modifiers": {
               "adsTimePct": 3
-            }
+            },
+            "sightType": "reddot"
           },
           {
             "id": "cl_opt_holo",
@@ -151,6 +152,24 @@
             "modifiers": {
               "adsSpreadPct": -4,
               "adsTimePct": 5
+            },
+            "sightType": "holo"
+          },
+          {
+            "id": "classic_codm_opt_3x",
+            "name": "3X Tactical Scope 1",
+            "visualType": "optic_scope_mid",
+            "sightType": "sniper",
+            "pros": [
+              "3x Precision Zoom",
+              "-6% Hit Flinch"
+            ],
+            "cons": [
+              "+6% ADS Time"
+            ],
+            "modifiers": {
+              "hitFlinchPct": -6,
+              "adsTimePct": 6
             }
           }
         ],
@@ -519,7 +538,8 @@
             ],
             "modifiers": {
               "adsTimePct": 3
-            }
+            },
+            "sightType": "reddot"
           },
           {
             "id": "cl_opt_holo",
@@ -535,6 +555,24 @@
             "modifiers": {
               "adsSpreadPct": -4,
               "adsTimePct": 5
+            },
+            "sightType": "holo"
+          },
+          {
+            "id": "classic_codm_opt_3x",
+            "name": "3X Tactical Scope 1",
+            "visualType": "optic_scope_mid",
+            "sightType": "sniper",
+            "pros": [
+              "3x Precision Zoom",
+              "-6% Hit Flinch"
+            ],
+            "cons": [
+              "+6% ADS Time"
+            ],
+            "modifiers": {
+              "hitFlinchPct": -6,
+              "adsTimePct": 6
             }
           }
         ],
@@ -903,7 +941,8 @@
             ],
             "modifiers": {
               "adsTimePct": 3
-            }
+            },
+            "sightType": "reddot"
           },
           {
             "id": "cl_opt_holo",
@@ -919,6 +958,24 @@
             "modifiers": {
               "adsSpreadPct": -4,
               "adsTimePct": 5
+            },
+            "sightType": "holo"
+          },
+          {
+            "id": "classic_codm_opt_3x",
+            "name": "3X Tactical Scope 1",
+            "visualType": "optic_scope_mid",
+            "sightType": "sniper",
+            "pros": [
+              "3x Precision Zoom",
+              "-6% Hit Flinch"
+            ],
+            "cons": [
+              "+6% ADS Time"
+            ],
+            "modifiers": {
+              "hitFlinchPct": -6,
+              "adsTimePct": 6
             }
           }
         ],
@@ -1287,7 +1344,8 @@
             ],
             "modifiers": {
               "adsTimePct": 3
-            }
+            },
+            "sightType": "reddot"
           },
           {
             "id": "cl_opt_holo",
@@ -1303,6 +1361,24 @@
             "modifiers": {
               "adsSpreadPct": -4,
               "adsTimePct": 5
+            },
+            "sightType": "holo"
+          },
+          {
+            "id": "classic_codm_opt_3x",
+            "name": "3X Tactical Scope 1",
+            "visualType": "optic_scope_mid",
+            "sightType": "sniper",
+            "pros": [
+              "3x Precision Zoom",
+              "-6% Hit Flinch"
+            ],
+            "cons": [
+              "+6% ADS Time"
+            ],
+            "modifiers": {
+              "hitFlinchPct": -6,
+              "adsTimePct": 6
             }
           }
         ],
@@ -1671,7 +1747,8 @@
             ],
             "modifiers": {
               "adsTimePct": 3
-            }
+            },
+            "sightType": "reddot"
           },
           {
             "id": "cl_opt_holo",
@@ -1687,6 +1764,24 @@
             "modifiers": {
               "adsSpreadPct": -4,
               "adsTimePct": 5
+            },
+            "sightType": "holo"
+          },
+          {
+            "id": "classic_codm_opt_3x",
+            "name": "3X Tactical Scope 1",
+            "visualType": "optic_scope_mid",
+            "sightType": "sniper",
+            "pros": [
+              "3x Precision Zoom",
+              "-6% Hit Flinch"
+            ],
+            "cons": [
+              "+6% ADS Time"
+            ],
+            "modifiers": {
+              "hitFlinchPct": -6,
+              "adsTimePct": 6
             }
           }
         ],
@@ -2055,7 +2150,8 @@
             ],
             "modifiers": {
               "adsTimePct": 3
-            }
+            },
+            "sightType": "reddot"
           },
           {
             "id": "cl_opt_holo",
@@ -2071,6 +2167,24 @@
             "modifiers": {
               "adsSpreadPct": -4,
               "adsTimePct": 5
+            },
+            "sightType": "holo"
+          },
+          {
+            "id": "classic_codm_opt_3x",
+            "name": "3X Tactical Scope 1",
+            "visualType": "optic_scope_mid",
+            "sightType": "sniper",
+            "pros": [
+              "3x Precision Zoom",
+              "-6% Hit Flinch"
+            ],
+            "cons": [
+              "+6% ADS Time"
+            ],
+            "modifiers": {
+              "hitFlinchPct": -6,
+              "adsTimePct": 6
             }
           }
         ],
@@ -2439,7 +2553,8 @@
             ],
             "modifiers": {
               "adsTimePct": 3
-            }
+            },
+            "sightType": "reddot"
           },
           {
             "id": "cl_opt_holo",
@@ -2455,6 +2570,24 @@
             "modifiers": {
               "adsSpreadPct": -4,
               "adsTimePct": 5
+            },
+            "sightType": "holo"
+          },
+          {
+            "id": "classic_codm_opt_3x",
+            "name": "3X Tactical Scope 1",
+            "visualType": "optic_scope_mid",
+            "sightType": "sniper",
+            "pros": [
+              "3x Precision Zoom",
+              "-6% Hit Flinch"
+            ],
+            "cons": [
+              "+6% ADS Time"
+            ],
+            "modifiers": {
+              "hitFlinchPct": -6,
+              "adsTimePct": 6
             }
           }
         ],
@@ -2726,7 +2859,8 @@
             ],
             "modifiers": {
               "adsTimePct": 3
-            }
+            },
+            "sightType": "reddot"
           },
           {
             "id": "cl_opt_holo",
@@ -2742,6 +2876,24 @@
             "modifiers": {
               "adsSpreadPct": -4,
               "adsTimePct": 5
+            },
+            "sightType": "holo"
+          },
+          {
+            "id": "mw19_opt_3x",
+            "name": "3X Tactical Scope 1",
+            "visualType": "optic_scope_mid",
+            "sightType": "sniper",
+            "pros": [
+              "3x Precision Zoom",
+              "-6% Hit Flinch"
+            ],
+            "cons": [
+              "+6% ADS Time"
+            ],
+            "modifiers": {
+              "hitFlinchPct": -6,
+              "adsTimePct": 6
             }
           }
         ],
@@ -3110,7 +3262,8 @@
             ],
             "modifiers": {
               "adsTimePct": 3
-            }
+            },
+            "sightType": "reddot"
           },
           {
             "id": "cl_opt_holo",
@@ -3126,6 +3279,24 @@
             "modifiers": {
               "adsSpreadPct": -4,
               "adsTimePct": 5
+            },
+            "sightType": "holo"
+          },
+          {
+            "id": "mw19_opt_3x",
+            "name": "3X Tactical Scope 1",
+            "visualType": "optic_scope_mid",
+            "sightType": "sniper",
+            "pros": [
+              "3x Precision Zoom",
+              "-6% Hit Flinch"
+            ],
+            "cons": [
+              "+6% ADS Time"
+            ],
+            "modifiers": {
+              "hitFlinchPct": -6,
+              "adsTimePct": 6
             }
           }
         ],
@@ -3494,7 +3665,8 @@
             ],
             "modifiers": {
               "adsTimePct": 3
-            }
+            },
+            "sightType": "reddot"
           },
           {
             "id": "cl_opt_holo",
@@ -3510,6 +3682,24 @@
             "modifiers": {
               "adsSpreadPct": -4,
               "adsTimePct": 5
+            },
+            "sightType": "holo"
+          },
+          {
+            "id": "mw19_opt_3x",
+            "name": "3X Tactical Scope 1",
+            "visualType": "optic_scope_mid",
+            "sightType": "sniper",
+            "pros": [
+              "3x Precision Zoom",
+              "-6% Hit Flinch"
+            ],
+            "cons": [
+              "+6% ADS Time"
+            ],
+            "modifiers": {
+              "hitFlinchPct": -6,
+              "adsTimePct": 6
             }
           }
         ],
@@ -3878,7 +4068,8 @@
             ],
             "modifiers": {
               "adsTimePct": 3
-            }
+            },
+            "sightType": "reddot"
           },
           {
             "id": "cl_opt_holo",
@@ -3894,6 +4085,24 @@
             "modifiers": {
               "adsSpreadPct": -4,
               "adsTimePct": 5
+            },
+            "sightType": "holo"
+          },
+          {
+            "id": "mw19_opt_3x",
+            "name": "3X Tactical Scope 1",
+            "visualType": "optic_scope_mid",
+            "sightType": "sniper",
+            "pros": [
+              "3x Precision Zoom",
+              "-6% Hit Flinch"
+            ],
+            "cons": [
+              "+6% ADS Time"
+            ],
+            "modifiers": {
+              "hitFlinchPct": -6,
+              "adsTimePct": 6
             }
           }
         ],
@@ -4262,7 +4471,8 @@
             ],
             "modifiers": {
               "adsTimePct": 3
-            }
+            },
+            "sightType": "reddot"
           },
           {
             "id": "cl_opt_holo",
@@ -4278,6 +4488,24 @@
             "modifiers": {
               "adsSpreadPct": -4,
               "adsTimePct": 5
+            },
+            "sightType": "holo"
+          },
+          {
+            "id": "mw19_opt_3x",
+            "name": "3X Tactical Scope 1",
+            "visualType": "optic_scope_mid",
+            "sightType": "sniper",
+            "pros": [
+              "3x Precision Zoom",
+              "-6% Hit Flinch"
+            ],
+            "cons": [
+              "+6% ADS Time"
+            ],
+            "modifiers": {
+              "hitFlinchPct": -6,
+              "adsTimePct": 6
             }
           }
         ],
@@ -4646,7 +4874,8 @@
             ],
             "modifiers": {
               "adsTimePct": 3
-            }
+            },
+            "sightType": "reddot"
           },
           {
             "id": "cl_opt_holo",
@@ -4662,6 +4891,24 @@
             "modifiers": {
               "adsSpreadPct": -4,
               "adsTimePct": 5
+            },
+            "sightType": "holo"
+          },
+          {
+            "id": "mw19_opt_3x",
+            "name": "3X Tactical Scope 1",
+            "visualType": "optic_scope_mid",
+            "sightType": "sniper",
+            "pros": [
+              "3x Precision Zoom",
+              "-6% Hit Flinch"
+            ],
+            "cons": [
+              "+6% ADS Time"
+            ],
+            "modifiers": {
+              "hitFlinchPct": -6,
+              "adsTimePct": 6
             }
           }
         ],
@@ -5030,7 +5277,8 @@
             ],
             "modifiers": {
               "adsTimePct": 3
-            }
+            },
+            "sightType": "reddot"
           },
           {
             "id": "cl_opt_holo",
@@ -5046,6 +5294,24 @@
             "modifiers": {
               "adsSpreadPct": -4,
               "adsTimePct": 5
+            },
+            "sightType": "holo"
+          },
+          {
+            "id": "mw19_opt_3x",
+            "name": "3X Tactical Scope 1",
+            "visualType": "optic_scope_mid",
+            "sightType": "sniper",
+            "pros": [
+              "3x Precision Zoom",
+              "-6% Hit Flinch"
+            ],
+            "cons": [
+              "+6% ADS Time"
+            ],
+            "modifiers": {
+              "hitFlinchPct": -6,
+              "adsTimePct": 6
             }
           }
         ],
@@ -5307,7 +5573,8 @@
             ],
             "modifiers": {
               "adsTimePct": 2
-            }
+            },
+            "sightType": "reddot"
           },
           {
             "id": "cw_opt_millstop",
@@ -5323,7 +5590,8 @@
             "modifiers": {
               "adsSpreadPct": -4,
               "adsTimePct": 4
-            }
+            },
+            "sightType": "reddot"
           }
         ],
         "stock": [
@@ -5671,7 +5939,8 @@
             ],
             "modifiers": {
               "adsTimePct": 2
-            }
+            },
+            "sightType": "reddot"
           },
           {
             "id": "cw_opt_millstop",
@@ -5687,7 +5956,8 @@
             "modifiers": {
               "adsSpreadPct": -4,
               "adsTimePct": 4
-            }
+            },
+            "sightType": "reddot"
           }
         ],
         "stock": [
@@ -6035,7 +6305,8 @@
             ],
             "modifiers": {
               "adsTimePct": 2
-            }
+            },
+            "sightType": "reddot"
           },
           {
             "id": "cw_opt_millstop",
@@ -6051,7 +6322,8 @@
             "modifiers": {
               "adsSpreadPct": -4,
               "adsTimePct": 4
-            }
+            },
+            "sightType": "reddot"
           }
         ],
         "stock": [
@@ -6399,7 +6671,8 @@
             ],
             "modifiers": {
               "adsTimePct": 2
-            }
+            },
+            "sightType": "reddot"
           },
           {
             "id": "cw_opt_millstop",
@@ -6415,7 +6688,8 @@
             "modifiers": {
               "adsSpreadPct": -4,
               "adsTimePct": 4
-            }
+            },
+            "sightType": "reddot"
           }
         ],
         "stock": [
@@ -6763,7 +7037,8 @@
             ],
             "modifiers": {
               "adsTimePct": 2
-            }
+            },
+            "sightType": "reddot"
           },
           {
             "id": "cw_opt_millstop",
@@ -6779,7 +7054,8 @@
             "modifiers": {
               "adsSpreadPct": -4,
               "adsTimePct": 4
-            }
+            },
+            "sightType": "reddot"
           }
         ],
         "stock": [
@@ -7127,7 +7403,8 @@
             ],
             "modifiers": {
               "adsTimePct": 2
-            }
+            },
+            "sightType": "reddot"
           },
           {
             "id": "cw_opt_millstop",
@@ -7143,7 +7420,8 @@
             "modifiers": {
               "adsSpreadPct": -4,
               "adsTimePct": 4
-            }
+            },
+            "sightType": "reddot"
           }
         ],
         "stock": [
@@ -7491,7 +7769,8 @@
             ],
             "modifiers": {
               "adsTimePct": 2
-            }
+            },
+            "sightType": "reddot"
           },
           {
             "id": "cw_opt_millstop",
@@ -7507,7 +7786,8 @@
             "modifiers": {
               "adsSpreadPct": -4,
               "adsTimePct": 4
-            }
+            },
+            "sightType": "reddot"
           }
         ],
         "perk": [
@@ -7753,7 +8033,8 @@
             ],
             "modifiers": {
               "adsTimePct": 2
-            }
+            },
+            "sightType": "reddot"
           },
           {
             "id": "vg_opt_nydar",
@@ -7769,7 +8050,8 @@
             "modifiers": {
               "adsSpreadPct": -4,
               "adsTimePct": 4
-            }
+            },
+            "sightType": "reddot"
           }
         ],
         "stock": [
@@ -8076,7 +8358,8 @@
             ],
             "modifiers": {
               "adsTimePct": 2
-            }
+            },
+            "sightType": "reddot"
           },
           {
             "id": "vg_opt_nydar",
@@ -8092,7 +8375,8 @@
             "modifiers": {
               "adsSpreadPct": -4,
               "adsTimePct": 4
-            }
+            },
+            "sightType": "reddot"
           }
         ],
         "stock": [
@@ -8399,7 +8683,8 @@
             ],
             "modifiers": {
               "adsTimePct": 2
-            }
+            },
+            "sightType": "reddot"
           },
           {
             "id": "vg_opt_nydar",
@@ -8415,7 +8700,8 @@
             "modifiers": {
               "adsSpreadPct": -4,
               "adsTimePct": 4
-            }
+            },
+            "sightType": "reddot"
           }
         ],
         "stock": [
@@ -8722,7 +9008,8 @@
             ],
             "modifiers": {
               "adsTimePct": 2
-            }
+            },
+            "sightType": "reddot"
           },
           {
             "id": "vg_opt_nydar",
@@ -8738,7 +9025,8 @@
             "modifiers": {
               "adsSpreadPct": -4,
               "adsTimePct": 4
-            }
+            },
+            "sightType": "reddot"
           }
         ],
         "stock": [
@@ -9045,7 +9333,8 @@
             ],
             "modifiers": {
               "adsTimePct": 2
-            }
+            },
+            "sightType": "reddot"
           },
           {
             "id": "vg_opt_nydar",
@@ -9061,7 +9350,8 @@
             "modifiers": {
               "adsSpreadPct": -4,
               "adsTimePct": 4
-            }
+            },
+            "sightType": "reddot"
           }
         ],
         "stock": [
@@ -9368,7 +9658,8 @@
             ],
             "modifiers": {
               "adsTimePct": 2
-            }
+            },
+            "sightType": "reddot"
           },
           {
             "id": "vg_opt_nydar",
@@ -9384,7 +9675,8 @@
             "modifiers": {
               "adsSpreadPct": -4,
               "adsTimePct": 4
-            }
+            },
+            "sightType": "reddot"
           }
         ],
         "stock": [
@@ -9691,7 +9983,8 @@
             ],
             "modifiers": {
               "adsTimePct": 2
-            }
+            },
+            "sightType": "reddot"
           },
           {
             "id": "vg_opt_nydar",
@@ -9707,7 +10000,8 @@
             "modifiers": {
               "adsSpreadPct": -4,
               "adsTimePct": 4
-            }
+            },
+            "sightType": "reddot"
           }
         ],
         "perk": [
@@ -9924,7 +10218,8 @@
             ],
             "modifiers": {
               "adsTimePct": 2
-            }
+            },
+            "sightType": "reddot"
           },
           {
             "id": "mw2_opt_sz",
@@ -9940,6 +10235,22 @@
             "modifiers": {
               "adsSpreadPct": -5,
               "adsTimePct": 5
+            },
+            "sightType": "holo"
+          },
+          {
+            "id": "mw2_opt_sigma",
+            "name": "SZ Sigma-IV Optic",
+            "visualType": "optic_reddot",
+            "sightType": "reddot",
+            "pros": [
+              "Clean 1x Sight"
+            ],
+            "cons": [
+              "+2% ADS Time"
+            ],
+            "modifiers": {
+              "adsTimePct": 2
             }
           }
         ],
@@ -10095,6 +10406,18 @@
               "magSizeDelta": 15,
               "adsTimePct": 5,
               "reloadTimePct": 7
+            }
+          },
+          {
+            "id": "mw2_mag_fast",
+            "name": "Fast Mag",
+            "visualType": "mag_standard",
+            "pros": [
+              "-16% Reload Time"
+            ],
+            "cons": [],
+            "modifiers": {
+              "reloadTimePct": -16
             }
           }
         ],
@@ -10229,7 +10552,8 @@
             ],
             "modifiers": {
               "adsTimePct": 2
-            }
+            },
+            "sightType": "reddot"
           },
           {
             "id": "mw2_opt_sz",
@@ -10245,6 +10569,22 @@
             "modifiers": {
               "adsSpreadPct": -5,
               "adsTimePct": 5
+            },
+            "sightType": "holo"
+          },
+          {
+            "id": "mw2_opt_sigma",
+            "name": "SZ Sigma-IV Optic",
+            "visualType": "optic_reddot",
+            "sightType": "reddot",
+            "pros": [
+              "Clean 1x Sight"
+            ],
+            "cons": [
+              "+2% ADS Time"
+            ],
+            "modifiers": {
+              "adsTimePct": 2
             }
           }
         ],
@@ -10400,6 +10740,18 @@
               "magSizeDelta": 15,
               "adsTimePct": 5,
               "reloadTimePct": 7
+            }
+          },
+          {
+            "id": "mw2_mag_fast",
+            "name": "Fast Mag",
+            "visualType": "mag_standard",
+            "pros": [
+              "-16% Reload Time"
+            ],
+            "cons": [],
+            "modifiers": {
+              "reloadTimePct": -16
             }
           }
         ],
@@ -10534,7 +10886,8 @@
             ],
             "modifiers": {
               "adsTimePct": 2
-            }
+            },
+            "sightType": "reddot"
           },
           {
             "id": "mw2_opt_sz",
@@ -10550,6 +10903,22 @@
             "modifiers": {
               "adsSpreadPct": -5,
               "adsTimePct": 5
+            },
+            "sightType": "holo"
+          },
+          {
+            "id": "mw2_opt_sigma",
+            "name": "SZ Sigma-IV Optic",
+            "visualType": "optic_reddot",
+            "sightType": "reddot",
+            "pros": [
+              "Clean 1x Sight"
+            ],
+            "cons": [
+              "+2% ADS Time"
+            ],
+            "modifiers": {
+              "adsTimePct": 2
             }
           }
         ],
@@ -10705,6 +11074,18 @@
               "magSizeDelta": 15,
               "adsTimePct": 5,
               "reloadTimePct": 7
+            }
+          },
+          {
+            "id": "mw2_mag_fast",
+            "name": "Fast Mag",
+            "visualType": "mag_standard",
+            "pros": [
+              "-16% Reload Time"
+            ],
+            "cons": [],
+            "modifiers": {
+              "reloadTimePct": -16
             }
           }
         ],
@@ -10839,7 +11220,8 @@
             ],
             "modifiers": {
               "adsTimePct": 2
-            }
+            },
+            "sightType": "reddot"
           },
           {
             "id": "mw2_opt_sz",
@@ -10855,6 +11237,22 @@
             "modifiers": {
               "adsSpreadPct": -5,
               "adsTimePct": 5
+            },
+            "sightType": "holo"
+          },
+          {
+            "id": "mw2_opt_sigma",
+            "name": "SZ Sigma-IV Optic",
+            "visualType": "optic_reddot",
+            "sightType": "reddot",
+            "pros": [
+              "Clean 1x Sight"
+            ],
+            "cons": [
+              "+2% ADS Time"
+            ],
+            "modifiers": {
+              "adsTimePct": 2
             }
           }
         ],
@@ -11010,6 +11408,18 @@
               "magSizeDelta": 15,
               "adsTimePct": 5,
               "reloadTimePct": 7
+            }
+          },
+          {
+            "id": "mw2_mag_fast",
+            "name": "Fast Mag",
+            "visualType": "mag_standard",
+            "pros": [
+              "-16% Reload Time"
+            ],
+            "cons": [],
+            "modifiers": {
+              "reloadTimePct": -16
             }
           }
         ],
@@ -11144,7 +11554,8 @@
             ],
             "modifiers": {
               "adsTimePct": 2
-            }
+            },
+            "sightType": "reddot"
           },
           {
             "id": "mw2_opt_sz",
@@ -11160,6 +11571,22 @@
             "modifiers": {
               "adsSpreadPct": -5,
               "adsTimePct": 5
+            },
+            "sightType": "holo"
+          },
+          {
+            "id": "mw2_opt_sigma",
+            "name": "SZ Sigma-IV Optic",
+            "visualType": "optic_reddot",
+            "sightType": "reddot",
+            "pros": [
+              "Clean 1x Sight"
+            ],
+            "cons": [
+              "+2% ADS Time"
+            ],
+            "modifiers": {
+              "adsTimePct": 2
             }
           }
         ],
@@ -11315,6 +11742,18 @@
               "magSizeDelta": 15,
               "adsTimePct": 5,
               "reloadTimePct": 7
+            }
+          },
+          {
+            "id": "mw2_mag_fast",
+            "name": "Fast Mag",
+            "visualType": "mag_standard",
+            "pros": [
+              "-16% Reload Time"
+            ],
+            "cons": [],
+            "modifiers": {
+              "reloadTimePct": -16
             }
           }
         ],
@@ -11449,7 +11888,8 @@
             ],
             "modifiers": {
               "adsTimePct": 2
-            }
+            },
+            "sightType": "reddot"
           },
           {
             "id": "mw2_opt_sz",
@@ -11465,6 +11905,22 @@
             "modifiers": {
               "adsSpreadPct": -5,
               "adsTimePct": 5
+            },
+            "sightType": "holo"
+          },
+          {
+            "id": "mw2_opt_sigma",
+            "name": "SZ Sigma-IV Optic",
+            "visualType": "optic_reddot",
+            "sightType": "reddot",
+            "pros": [
+              "Clean 1x Sight"
+            ],
+            "cons": [
+              "+2% ADS Time"
+            ],
+            "modifiers": {
+              "adsTimePct": 2
             }
           }
         ],
@@ -11621,6 +12077,18 @@
               "adsTimePct": 5,
               "reloadTimePct": 7
             }
+          },
+          {
+            "id": "mw2_mag_fast",
+            "name": "Fast Mag",
+            "visualType": "mag_standard",
+            "pros": [
+              "-16% Reload Time"
+            ],
+            "cons": [],
+            "modifiers": {
+              "reloadTimePct": -16
+            }
           }
         ],
         "rear_grip": [
@@ -11754,7 +12222,8 @@
             ],
             "modifiers": {
               "adsTimePct": 2
-            }
+            },
+            "sightType": "reddot"
           },
           {
             "id": "mw2_opt_sz",
@@ -11770,6 +12239,22 @@
             "modifiers": {
               "adsSpreadPct": -5,
               "adsTimePct": 5
+            },
+            "sightType": "holo"
+          },
+          {
+            "id": "mw2_opt_sigma",
+            "name": "SZ Sigma-IV Optic",
+            "visualType": "optic_reddot",
+            "sightType": "reddot",
+            "pros": [
+              "Clean 1x Sight"
+            ],
+            "cons": [
+              "+2% ADS Time"
+            ],
+            "modifiers": {
+              "adsTimePct": 2
             }
           }
         ],
@@ -11850,6 +12335,18 @@
               "magSizeDelta": 15,
               "adsTimePct": 5,
               "reloadTimePct": 7
+            }
+          },
+          {
+            "id": "mw2_mag_fast",
+            "name": "Fast Mag",
+            "visualType": "mag_standard",
+            "pros": [
+              "-16% Reload Time"
+            ],
+            "cons": [],
+            "modifiers": {
+              "reloadTimePct": -16
             }
           }
         ],

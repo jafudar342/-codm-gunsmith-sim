@@ -82,6 +82,74 @@
           "verticalRecoilPct": -16,
           "horizontalRecoilPct": 6
         }
+      },
+      {
+        "id": "vmp_muz_black_ops_suppressor",
+        "name": "Black Ops Suppressor",
+        "visualType": "suppressor_long",
+        "pros": [
+          "Silenced",
+          "+10% Damage Range"
+        ],
+        "cons": [
+          "+4% ADS Time"
+        ],
+        "modifiers": {
+          "silenced": true,
+          "rangePct": 10,
+          "adsTimePct": 4
+        }
+      },
+      {
+        "id": "vmp_muz_light_flash_guard",
+        "name": "Light Flash Guard",
+        "visualType": "flash_hider",
+        "pros": [
+          "-12% ADS Spread",
+          "-12% Hipfire Spread"
+        ],
+        "cons": [
+          "+4% ADS Time"
+        ],
+        "modifiers": {
+          "adsSpreadPct": -12,
+          "hipfireSpreadPct": -12,
+          "adsTimePct": 4
+        }
+      },
+      {
+        "id": "vmp_muz_cage_flash_guard",
+        "name": "Cage Flash Guard",
+        "visualType": "flash_hider",
+        "pros": [
+          "-12% ADS Spread",
+          "-12% Hipfire Spread"
+        ],
+        "cons": [
+          "+4% ADS Time"
+        ],
+        "modifiers": {
+          "adsSpreadPct": -12,
+          "hipfireSpreadPct": -12,
+          "adsTimePct": 4
+        }
+      },
+      {
+        "id": "vmp_muz_light_brake",
+        "name": "Light Brake",
+        "visualType": "muzzle_brake",
+        "pros": [
+          "-13% Vertical Recoil",
+          "-9% Horizontal Recoil"
+        ],
+        "cons": [
+          "+5% ADS Time"
+        ],
+        "modifiers": {
+          "verticalRecoilPct": -13,
+          "horizontalRecoilPct": -9,
+          "adsTimePct": 5
+        }
       }
     ],
     "barrel": [
@@ -122,6 +190,69 @@
           "movementSpeedPct": 4,
           "rangePct": -10
         }
+      },
+      {
+        "id": "vmp_bar_light_extended_barrel",
+        "name": "Light Extended Barrel",
+        "visualType": "barrel_short",
+        "pros": [
+          "-12% ADS Time",
+          "+3% Movement Speed"
+        ],
+        "cons": [
+          "-12% Damage Range",
+          "+8% Vertical Recoil"
+        ],
+        "modifiers": {
+          "adsTimePct": -12,
+          "movementSpeedPct": 3,
+          "rangePct": -12,
+          "verticalRecoilPct": 8
+        }
+      },
+      {
+        "id": "vmp_bar_phoenix_barrel",
+        "name": "Phoenix Barrel",
+        "visualType": "barrel_long",
+        "pros": [
+          "+26% Damage Range",
+          "+22% Bullet Speed",
+          "-10% Vertical Recoil"
+        ],
+        "cons": [
+          "+11% ADS Time",
+          "-3% Movement Speed"
+        ],
+        "modifiers": {
+          "rangePct": 26,
+          "bulletSpeedPct": 22,
+          "verticalRecoilPct": -10,
+          "adsSpreadPct": -8,
+          "adsTimePct": 11,
+          "movementSpeedPct": -3
+        }
+      },
+      {
+        "id": "vmp_bar_cast_barrel",
+        "name": "Cast Barrel",
+        "visualType": "barrel_long",
+        "pros": [
+          "+26% Damage Range",
+          "+22% Bullet Speed",
+          "-10% Vertical Recoil"
+        ],
+        "cons": [
+          "+11% ADS Time",
+          "-3% Movement Speed"
+        ],
+        "modifiers": {
+          "rangePct": 26,
+          "bulletSpeedPct": 22,
+          "verticalRecoilPct": -10,
+          "adsSpreadPct": -8,
+          "adsTimePct": 11,
+          "movementSpeedPct": -3
+        }
       }
     ],
     "optic": [
@@ -137,7 +268,138 @@
         ],
         "modifiers": {
           "adsTimePct": 2
-        }
+        },
+        "sightType": "reddot"
+      },
+      {
+        "id": "vmp_opt_classic_holographic_sight",
+        "name": "Classic Holographic Sight",
+        "visualType": "optic_holo",
+        "pros": [
+          "1.5x Holographic Sight",
+          "-4% ADS Spread"
+        ],
+        "cons": [
+          "+4% ADS Time"
+        ],
+        "modifiers": {
+          "adsTimePct": 4,
+          "adsSpreadPct": -4
+        },
+        "sightType": "holo"
+      },
+      {
+        "id": "vmp_opt_red_dot_sight_1",
+        "name": "Red Dot Sight 1",
+        "visualType": "optic_reddot",
+        "pros": [
+          "Clean 1x Precision Sight"
+        ],
+        "cons": [
+          "+2% ADS Time"
+        ],
+        "modifiers": {
+          "adsTimePct": 2
+        },
+        "sightType": "reddot"
+      },
+      {
+        "id": "vmp_opt_tactical_scope",
+        "name": "Tactical Scope",
+        "visualType": "optic_scope_mid",
+        "pros": [
+          "Long-Range Optical Zoom",
+          "-8% Hit Flinch"
+        ],
+        "cons": [
+          "+6% ADS Time"
+        ],
+        "modifiers": {
+          "adsTimePct": 6,
+          "hitFlinchPct": -8
+        },
+        "sightType": "sniper"
+      },
+      {
+        "id": "vmp_opt_3x_tactical_scope_3",
+        "name": "3X Tactical Scope 3",
+        "visualType": "optic_scope_mid",
+        "pros": [
+          "Long-Range Optical Zoom",
+          "-8% Hit Flinch"
+        ],
+        "cons": [
+          "+6% ADS Time"
+        ],
+        "modifiers": {
+          "adsTimePct": 6,
+          "hitFlinchPct": -8
+        },
+        "sightType": "sniper"
+      },
+      {
+        "id": "vmp_opt_red_dot_sight_4",
+        "name": "Red Dot Sight 4",
+        "visualType": "optic_reddot",
+        "pros": [
+          "Clean 1x Precision Sight"
+        ],
+        "cons": [
+          "+2% ADS Time"
+        ],
+        "modifiers": {
+          "adsTimePct": 2
+        },
+        "sightType": "reddot"
+      },
+      {
+        "id": "vmp_opt_holographic_sight_2",
+        "name": "Holographic Sight 2",
+        "visualType": "optic_holo",
+        "pros": [
+          "1.5x Holographic Sight",
+          "-4% ADS Spread"
+        ],
+        "cons": [
+          "+4% ADS Time"
+        ],
+        "modifiers": {
+          "adsTimePct": 4,
+          "adsSpreadPct": -4
+        },
+        "sightType": "holo"
+      },
+      {
+        "id": "vmp_opt_red_dot_sight_2",
+        "name": "Red Dot Sight 2",
+        "visualType": "optic_reddot",
+        "pros": [
+          "Clean 1x Precision Sight"
+        ],
+        "cons": [
+          "+2% ADS Time"
+        ],
+        "modifiers": {
+          "adsTimePct": 2
+        },
+        "sightType": "reddot"
+      },
+      {
+        "id": "vmp_opt_3x_tactical_scope_2",
+        "name": "3X Tactical Scope 2",
+        "visualType": "optic_scope_mid",
+        "pros": [
+          "Long-Range Optical Zoom",
+          "-8% Hit Flinch"
+        ],
+        "cons": [
+          "+6% ADS Time"
+        ],
+        "modifiers": {
+          "adsTimePct": 6,
+          "hitFlinchPct": -8
+        },
+        "sightType": "sniper"
       }
     ],
     "stock": [
@@ -159,6 +421,81 @@
           "sprintToFirePct": -10,
           "hitFlinchPct": 8
         }
+      },
+      {
+        "id": "vmp_sto_black_ops_tactical_pad",
+        "name": "Black Ops Tactical Pad",
+        "visualType": "stock_skeleton",
+        "pros": [
+          "-9% ADS Time",
+          "+12% ADS Strafe"
+        ],
+        "cons": [
+          "+8% Hit Flinch"
+        ],
+        "modifiers": {
+          "adsTimePct": -9,
+          "adsMovementSpeedPct": 12,
+          "sprintToFirePct": -8,
+          "hitFlinchPct": 8
+        }
+      },
+      {
+        "id": "vmp_sto_phoenix_pad",
+        "name": "Phoenix Pad",
+        "visualType": "stock_skeleton",
+        "pros": [
+          "-9% ADS Time",
+          "+12% ADS Strafe"
+        ],
+        "cons": [
+          "+8% Hit Flinch"
+        ],
+        "modifiers": {
+          "adsTimePct": -9,
+          "adsMovementSpeedPct": 12,
+          "sprintToFirePct": -8,
+          "hitFlinchPct": 8
+        }
+      },
+      {
+        "id": "vmp_sto_rubber_plate",
+        "name": "Rubber Plate",
+        "visualType": "stock_skeleton",
+        "pros": [
+          "-9% ADS Time",
+          "+12% ADS Strafe"
+        ],
+        "cons": [
+          "+8% Hit Flinch"
+        ],
+        "modifiers": {
+          "adsTimePct": -9,
+          "adsMovementSpeedPct": 12,
+          "sprintToFirePct": -8,
+          "hitFlinchPct": 8
+        }
+      },
+      {
+        "id": "vmp_sto_removed_pad",
+        "name": "Removed Pad",
+        "visualType": "stock_none",
+        "pros": [
+          "-14% ADS Time",
+          "+5% Movement Speed",
+          "+12% ADS Strafe"
+        ],
+        "cons": [
+          "+14% Vertical Recoil",
+          "+12% Hit Flinch"
+        ],
+        "modifiers": {
+          "adsTimePct": -14,
+          "movementSpeedPct": 5,
+          "adsMovementSpeedPct": 12,
+          "verticalRecoilPct": 14,
+          "hitFlinchPct": 12
+        }
       }
     ],
     "perk": [
@@ -176,6 +513,100 @@
           "rpmPct": 10,
           "verticalRecoilPct": 10
         }
+      },
+      {
+        "id": "vmp_per_sleight_of_hand",
+        "name": "Sleight of Hand",
+        "visualType": "none",
+        "pros": [
+          "-18% Reload Time"
+        ],
+        "cons": [],
+        "modifiers": {
+          "reloadTimePct": -18
+        }
+      },
+      {
+        "id": "vmp_per_wild_hip_fire",
+        "name": "Wild Hip Fire",
+        "visualType": "none",
+        "pros": [
+          "-8% Sprint-to-Fire"
+        ],
+        "cons": [],
+        "modifiers": {
+          "sprintToFirePct": -8,
+          "perkEffect": "tactical"
+        }
+      },
+      {
+        "id": "vmp_per_full_ammo",
+        "name": "Full Ammo",
+        "visualType": "none",
+        "pros": [
+          "Tactical Combat Perk",
+          "-14% Hit Flinch"
+        ],
+        "cons": [],
+        "modifiers": {
+          "hitFlinchPct": -14,
+          "perkEffect": "full_ammo"
+        }
+      },
+      {
+        "id": "vmp_per_wounding",
+        "name": "Wounding",
+        "visualType": "none",
+        "pros": [
+          "Tactical Combat Perk",
+          "-14% Hit Flinch"
+        ],
+        "cons": [],
+        "modifiers": {
+          "hitFlinchPct": -14,
+          "perkEffect": "wounding"
+        }
+      },
+      {
+        "id": "vmp_per_fast_reload_kill",
+        "name": "Fast Reload Kill",
+        "visualType": "none",
+        "pros": [
+          "-8% Sprint-to-Fire"
+        ],
+        "cons": [],
+        "modifiers": {
+          "sprintToFirePct": -8,
+          "perkEffect": "tactical"
+        }
+      },
+      {
+        "id": "vmp_per_fmj",
+        "name": "FMJ",
+        "visualType": "none",
+        "pros": [
+          "Wallbang Penetration",
+          "+8% Bullet Speed"
+        ],
+        "cons": [],
+        "modifiers": {
+          "bulletSpeedPct": 8,
+          "perkEffect": "fmj"
+        }
+      },
+      {
+        "id": "vmp_per_disable",
+        "name": "Disable",
+        "visualType": "none",
+        "pros": [
+          "Slows Hit Targets",
+          "-8% Hit Flinch"
+        ],
+        "cons": [],
+        "modifiers": {
+          "hitFlinchPct": -8,
+          "perkEffect": "disable"
+        }
       }
     ],
     "laser": [
@@ -190,6 +621,38 @@
           "Visible ADS Laser"
         ],
         "modifiers": {
+          "adsSpreadPct": -12
+        }
+      },
+      {
+        "id": "vmp_las_standard_laser",
+        "name": "Standard Laser",
+        "visualType": "laser_green",
+        "pros": [
+          "-8% ADS Time",
+          "-12% ADS Spread"
+        ],
+        "cons": [
+          "Visible ADS Laser"
+        ],
+        "modifiers": {
+          "adsTimePct": -8,
+          "adsSpreadPct": -12
+        }
+      },
+      {
+        "id": "vmp_las_phoenix_laser",
+        "name": "Phoenix Laser",
+        "visualType": "laser_green",
+        "pros": [
+          "-8% ADS Time",
+          "-12% ADS Spread"
+        ],
+        "cons": [
+          "Visible ADS Laser"
+        ],
+        "modifiers": {
+          "adsTimePct": -8,
           "adsSpreadPct": -12
         }
       }
@@ -212,6 +675,120 @@
           "hipfireSpreadPct": -18,
           "horizontalRecoilPct": -10,
           "adsTimePct": 5
+        }
+      },
+      {
+        "id": "vmp_und_black_ops_grip",
+        "name": "Black Ops Grip",
+        "visualType": "grip_vertical",
+        "pros": [
+          "-14% Vertical Recoil",
+          "-8% ADS Spread"
+        ],
+        "cons": [
+          "+7% ADS Time"
+        ],
+        "modifiers": {
+          "verticalRecoilPct": -14,
+          "adsSpreadPct": -8,
+          "adsTimePct": 7
+        }
+      },
+      {
+        "id": "vmp_und_phoenix_grip",
+        "name": "Phoenix Grip",
+        "visualType": "grip_vertical",
+        "pros": [
+          "-14% Vertical Recoil",
+          "-8% ADS Spread"
+        ],
+        "cons": [
+          "+7% ADS Time"
+        ],
+        "modifiers": {
+          "verticalRecoilPct": -14,
+          "adsSpreadPct": -8,
+          "adsTimePct": 7
+        }
+      },
+      {
+        "id": "vmp_und_strike_grip",
+        "name": "Strike Grip",
+        "visualType": "grip_vertical",
+        "pros": [
+          "-14% Vertical Recoil",
+          "-8% ADS Spread"
+        ],
+        "cons": [
+          "+7% ADS Time"
+        ],
+        "modifiers": {
+          "verticalRecoilPct": -14,
+          "adsSpreadPct": -8,
+          "adsTimePct": 7
+        }
+      },
+      {
+        "id": "vmp_und_vx_pineapple_grip_lightweigh",
+        "name": "VX Pineapple Grip (Lightweight)",
+        "visualType": "grip_vertical",
+        "pros": [
+          "-18% Hipfire Spread",
+          "-12% Vertical Recoil"
+        ],
+        "cons": [
+          "+6% ADS Time"
+        ],
+        "modifiers": {
+          "hipfireSpreadPct": -18,
+          "verticalRecoilPct": -12,
+          "adsTimePct": 6
+        }
+      },
+      {
+        "id": "vmp_und_heavy_handle",
+        "name": "Heavy Handle",
+        "visualType": "grip_vertical",
+        "pros": [
+          "Chopper",
+          "8.2% Vertical Recoil",
+          "5.0% Hipfire Bullet Spread",
+          "5.0% ADS Bullet Spread"
+        ],
+        "cons": [
+          "Chopper",
+          "ADS Not Available",
+          "VMP",
+          "16.0% ADS Movement Speed"
+        ],
+        "modifiers": {
+          "verticalRecoilPct": 30.0,
+          "hipfireSpreadPct": 5.0,
+          "adsSpreadPct": 5.0,
+          "movementSpeedPct": 2.0,
+          "horizontalRecoilPct": 20.0,
+          "adsMovementSpeedPct": 16.0
+        },
+        "conflictsWith": [
+          "stock",
+          "rear_grip"
+        ]
+      },
+      {
+        "id": "vmp_und_tactical_triangle_grip",
+        "name": "Tactical Triangle Grip",
+        "visualType": "grip_vertical",
+        "pros": [
+          "-14% Vertical Recoil",
+          "-8% ADS Spread"
+        ],
+        "cons": [
+          "+7% ADS Time"
+        ],
+        "modifiers": {
+          "verticalRecoilPct": -14,
+          "adsSpreadPct": -8,
+          "adsTimePct": 7
         }
       }
     ],
@@ -261,6 +838,36 @@
           "magSizeSet": 48,
           "adsTimePct": 3
         }
+      },
+      {
+        "id": "vmp_amm_quick_pull_loop",
+        "name": "Quick Pull Loop",
+        "visualType": "mag_extended",
+        "pros": [
+          "+8 Magazine Capacity"
+        ],
+        "cons": [
+          "+3% ADS Time"
+        ],
+        "modifiers": {
+          "magSizeDelta": 8,
+          "adsTimePct": 3
+        }
+      },
+      {
+        "id": "vmp_amm_mag_drum",
+        "name": "Mag Drum",
+        "visualType": "mag_drum",
+        "pros": [
+          "+20 Magazine Capacity"
+        ],
+        "cons": [
+          "+6% ADS Time"
+        ],
+        "modifiers": {
+          "magSizeDelta": 20,
+          "adsTimePct": 6
+        }
       }
     ],
     "rear_grip": [
@@ -296,6 +903,38 @@
           "verticalRecoilPct": -14,
           "hitFlinchPct": -14,
           "sprintToFirePct": 4
+        }
+      },
+      {
+        "id": "vmp_rea_rubber_grip",
+        "name": "Rubber Grip",
+        "visualType": "grip_tape",
+        "pros": [
+          "-13% Vertical Recoil"
+        ],
+        "cons": [
+          "+6% ADS Spread"
+        ],
+        "modifiers": {
+          "verticalRecoilPct": -13,
+          "adsSpreadPct": 6
+        }
+      },
+      {
+        "id": "vmp_rea_lightweight_grip_set",
+        "name": "Lightweight Grip Set",
+        "visualType": "grip_tape",
+        "pros": [
+          "-13% ADS Spread",
+          "-12% Hit Flinch"
+        ],
+        "cons": [
+          "-3% ADS Strafe"
+        ],
+        "modifiers": {
+          "adsSpreadPct": -13,
+          "hitFlinchPct": -12,
+          "adsMovementSpeedPct": -3
         }
       }
     ]

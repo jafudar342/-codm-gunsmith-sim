@@ -69,6 +69,42 @@
           "adsTimePct": 9,
           "silenced": true
         }
+      },
+      {
+        "id": "lachmann556_muz_silentfire_xg6",
+        "name": "Silentfire XG6",
+        "visualType": "suppressor_long",
+        "pros": [
+          "Silenced",
+          "+20% Damage Range",
+          "+15% Bullet Speed"
+        ],
+        "cons": [
+          "+8% ADS Time"
+        ],
+        "modifiers": {
+          "rangePct": 20,
+          "bulletSpeedPct": 15,
+          "adsTimePct": 8,
+          "silenced": true
+        }
+      },
+      {
+        "id": "lachmann556_muz_xten_ported_290",
+        "name": "XTEN Ported 290",
+        "visualType": "muzzle_brake",
+        "pros": [
+          "-16% Vertical Recoil",
+          "-8% Horizontal Recoil"
+        ],
+        "cons": [
+          "+6% ADS Time"
+        ],
+        "modifiers": {
+          "verticalRecoilPct": -16,
+          "horizontalRecoilPct": -8,
+          "adsTimePct": 6
+        }
       }
     ],
     "barrel": [
@@ -151,7 +187,8 @@
         ],
         "modifiers": {
           "adsTimePct": 2
-        }
+        },
+        "sightType": "reddot"
       },
       {
         "id": "l556_opt_holo",
@@ -167,7 +204,23 @@
         "modifiers": {
           "adsSpreadPct": -4,
           "adsTimePct": 4
-        }
+        },
+        "sightType": "holo"
+      },
+      {
+        "id": "lachmann556_opt_cronen_mini_pro",
+        "name": "Cronen Mini Pro",
+        "visualType": "optic_reddot",
+        "pros": [
+          "Clean 1x Reflex Sight"
+        ],
+        "cons": [
+          "+2% ADS Time"
+        ],
+        "modifiers": {
+          "adsTimePct": 2
+        },
+        "sightType": "reddot"
       }
     ],
     "stock": [
@@ -205,6 +258,27 @@
           "verticalRecoilPct": -14,
           "hitFlinchPct": -16,
           "adsTimePct": 7
+        }
+      },
+      {
+        "id": "lachmann556_sto_demo_quicksilver_collapsed",
+        "name": "Demo Quicksilver Collapsed",
+        "visualType": "stock_none",
+        "pros": [
+          "-14% ADS Time",
+          "+5% Movement Speed",
+          "+12% ADS Strafe"
+        ],
+        "cons": [
+          "+14% Vertical Recoil",
+          "+12% Hit Flinch"
+        ],
+        "modifiers": {
+          "adsTimePct": -14,
+          "movementSpeedPct": 5,
+          "adsMovementSpeedPct": 12,
+          "verticalRecoilPct": 14,
+          "hitFlinchPct": 12
         }
       }
     ],
@@ -380,6 +454,40 @@
           "adsSpreadPct": -10,
           "hitFlinchPct": -30,
           "adsMovementSpeedPct": -3
+        }
+      },
+      {
+        "id": "lachmann556_rea_xten_grip",
+        "name": "XTEN Grip",
+        "visualType": "grip_tape",
+        "pros": [
+          "-8% ADS Time",
+          "-12% Sprint-to-Fire"
+        ],
+        "cons": [
+          "+6% Vertical Recoil"
+        ],
+        "modifiers": {
+          "adsTimePct": -8,
+          "sprintToFirePct": -12,
+          "verticalRecoilPct": 6
+        }
+      },
+      {
+        "id": "lachmann556_rea_phantom_grip",
+        "name": "Phantom Grip",
+        "visualType": "grip_tape",
+        "pros": [
+          "-12% ADS Spread",
+          "-10% Horizontal Recoil"
+        ],
+        "cons": [
+          "-4% ADS Strafe"
+        ],
+        "modifiers": {
+          "adsSpreadPct": -12,
+          "horizontalRecoilPct": -10,
+          "adsMovementSpeedPct": -4
         }
       }
     ]
