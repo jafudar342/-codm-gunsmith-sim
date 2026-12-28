@@ -489,7 +489,7 @@
       "mpTier": "A",
       "brTier": "S",
       "verified": false,
-      "verifiedBuild": false,
+      "verifiedBuild": true,
       "attachmentsSource": "cod_wiki",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
@@ -529,7 +529,21 @@
         "legs": 0.9
       },
       "attachmentPool": "AR",
-      "perfectBuilds": {},
+      "perfectBuilds": {
+        "MP": {
+          "verified": true,
+          "equipped": {
+            "barrel": "ak47_bar_owc_ranger",
+            "laser": "ak47_las_owc_laser_tactical",
+            "ammunition": "ak47_amm_5_45_caliber_ammo",
+            "rear_grip": "ak47_rea_granulated_grip_tape",
+            "stock": "ak47_sto_no_stock"
+          },
+          "why": "Verified MP 5-attachment loadout sourced from BestLoadout.",
+          "buildSourceLabel": "BestLoadout",
+          "buildSourceUrl": "https://bestloadout.com/mobile/loadouts/ar/ak-47-top-10-loadout-cod-mobile-post-patch-season-11-by-bobbyplays"
+        }
+      },
       "attachments": {
         "muzzle": [
           {
@@ -1335,7 +1349,7 @@
       "mpTier": "A",
       "brTier": "A",
       "verified": false,
-      "verifiedBuild": false,
+      "verifiedBuild": true,
       "attachmentsSource": "ecosystem_fallback",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
@@ -1375,7 +1389,50 @@
         "legs": 0.9
       },
       "attachmentPool": "AR",
-      "perfectBuilds": {},
+      "perfectBuilds": {
+        "MP": {
+          "verified": true,
+          "equipped": {
+            "barrel": "kilo141_bar_owc_marksman",
+            "laser": "kilo141_las_owc_laser_tactical",
+            "muzzle": "kilo141_muz_monolithic_suppressor",
+            "stock": "kilo141_sto_rtc_steady_stock",
+            "underbarrel": "kilo141_und_ranger_foregrip"
+          },
+          "why": "Verified MP 5-attachment loadout sourced from BestLoadout.",
+          "buildSourceLabel": "BestLoadout",
+          "buildSourceUrl": "https://bestloadout.com/mobile/loadouts/ar/kilo-141-kilo-141-cod-mobile",
+          "shareCode": "Kilo 141-1C2B4D6C7D"
+        },
+        "BR_250": {
+          "verified": true,
+          "equipped": {
+            "barrel": "kilo141_bar_owc_marksman",
+            "laser": "kilo141_las_owc_laser_tactical",
+            "ammunition": "kilo141_amm_large_extended_mag_b",
+            "muzzle": "kilo141_muz_monolithic_suppressor",
+            "underbarrel": "kilo141_und_ranger_foregrip"
+          },
+          "why": "Verified BR 250 5-attachment loadout sourced from BestLoadout.",
+          "buildSourceLabel": "BestLoadout",
+          "buildSourceUrl": "https://bestloadout.com/mobile/loadouts/ar/kilo-141-new-best-loadout-for-cod-mobile-br",
+          "shareCode": "Kilo 141-1C2B6C7D8B"
+        },
+        "BR_300": {
+          "verified": true,
+          "equipped": {
+            "barrel": "kilo141_bar_owc_marksman",
+            "laser": "kilo141_las_owc_laser_tactical",
+            "ammunition": "kilo141_amm_large_extended_mag_b",
+            "muzzle": "kilo141_muz_monolithic_suppressor",
+            "underbarrel": "kilo141_und_ranger_foregrip"
+          },
+          "why": "Verified BR 300 5-attachment loadout sourced from BestLoadout.",
+          "buildSourceLabel": "BestLoadout",
+          "buildSourceUrl": "https://bestloadout.com/mobile/loadouts/ar/kilo-141-new-best-loadout-for-cod-mobile-br",
+          "shareCode": "Kilo 141-1C2B6C7D8B"
+        }
+      },
       "attachments": {
         "muzzle": [
           {
@@ -2666,7 +2723,7 @@
       "mpTier": "S",
       "brTier": "A",
       "verified": false,
-      "verifiedBuild": false,
+      "verifiedBuild": true,
       "attachmentsSource": "ecosystem_fallback",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
@@ -2706,7 +2763,22 @@
         "legs": 0.9
       },
       "attachmentPool": "AR",
-      "perfectBuilds": {},
+      "perfectBuilds": {
+        "MP": {
+          "verified": true,
+          "equipped": {
+            "barrel": "xm4_bar_13_5_task_force",
+            "ammunition": "xm4_amm_salvo_45_rnd_fast_mag",
+            "muzzle": "xm4_muz_agency_suppressor",
+            "rear_grip": "xm4_rea_serpent_wrap",
+            "stock": "xm4_sto_sas_combat_stock"
+          },
+          "why": "Verified MP 5-attachment loadout sourced from BestLoadout.",
+          "buildSourceLabel": "BestLoadout",
+          "buildSourceUrl": "https://bestloadout.com/mobile/loadouts/ar/xm4-loadout-midrange-for-cod-mobile-season-11",
+          "shareCode": "XM4-1A2G4E8F9E"
+        }
+      },
       "attachments": {
         "muzzle": [
           {
@@ -2816,6 +2888,28 @@
               "adsTimePct": -8,
               "verticalRecoilPct": 8
             }
+          },
+          {
+            "id": "xm4_bar_13_5_task_force",
+            "name": "13.5\" Task Force",
+            "visualType": "barrel_long",
+            "pros": [
+              "+26% Damage Range",
+              "+22% Bullet Speed",
+              "-10% Vertical Recoil"
+            ],
+            "cons": [
+              "+11% ADS Time",
+              "-3% Movement Speed"
+            ],
+            "modifiers": {
+              "rangePct": 26,
+              "bulletSpeedPct": 22,
+              "verticalRecoilPct": -10,
+              "adsSpreadPct": -8,
+              "adsTimePct": 11,
+              "movementSpeedPct": -3
+            }
           }
         ],
         "optic": [
@@ -2902,6 +2996,24 @@
               "hitFlinchPct": -14,
               "horizontalRecoilPct": -10,
               "adsMovementSpeedPct": -6
+            }
+          },
+          {
+            "id": "xm4_sto_sas_combat_stock",
+            "name": "SAS Combat Stock",
+            "visualType": "stock_skeleton",
+            "pros": [
+              "-9% ADS Time",
+              "+12% ADS Strafe"
+            ],
+            "cons": [
+              "+8% Hit Flinch"
+            ],
+            "modifiers": {
+              "adsTimePct": -9,
+              "adsMovementSpeedPct": 12,
+              "sprintToFirePct": -8,
+              "hitFlinchPct": 8
             }
           }
         ],
@@ -3036,6 +3148,24 @@
               "reloadTimePct": -14,
               "adsTimePct": 8
             }
+          },
+          {
+            "id": "xm4_amm_salvo_45_rnd_fast_mag",
+            "name": "SALVO 45 Rnd Fast Mag",
+            "visualType": "mag_standard",
+            "pros": [
+              "45 Round Capacity",
+              "-18% Reload Time"
+            ],
+            "cons": [
+              "+7% ADS Time",
+              "+10% Reload Time"
+            ],
+            "modifiers": {
+              "magSizeSet": 45,
+              "adsTimePct": 7,
+              "reloadTimePct": -18
+            }
           }
         ],
         "rear_grip": [
@@ -3085,7 +3215,7 @@
       "mpTier": "S",
       "brTier": "S",
       "verified": false,
-      "verifiedBuild": false,
+      "verifiedBuild": true,
       "attachmentsSource": "cod_wiki",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
@@ -3125,7 +3255,36 @@
         "legs": 0.9
       },
       "attachmentPool": "AR",
-      "perfectBuilds": {},
+      "perfectBuilds": {
+        "BR_250": {
+          "verified": true,
+          "equipped": {
+            "barrel": "oden_bar_owc_marksman",
+            "laser": "oden_las_owc_laser_tactical",
+            "ammunition": "oden_amm_large_extended_mag_b",
+            "muzzle": "oden_muz_monolithic_suppressor",
+            "underbarrel": "oden_und_ranger_foregrip"
+          },
+          "why": "Verified BR 250 5-attachment loadout sourced from BestLoadout.",
+          "buildSourceLabel": "BestLoadout",
+          "buildSourceUrl": "https://bestloadout.com/mobile/loadouts/ar/oden-best-loadout-midrange-for-cod-mobile-br",
+          "shareCode": "Oden-1D2C6C7D8D"
+        },
+        "BR_300": {
+          "verified": true,
+          "equipped": {
+            "barrel": "oden_bar_owc_marksman",
+            "laser": "oden_las_owc_laser_tactical",
+            "ammunition": "oden_amm_large_extended_mag_b",
+            "muzzle": "oden_muz_monolithic_suppressor",
+            "underbarrel": "oden_und_ranger_foregrip"
+          },
+          "why": "Verified BR 300 5-attachment loadout sourced from BestLoadout.",
+          "buildSourceLabel": "BestLoadout",
+          "buildSourceUrl": "https://bestloadout.com/mobile/loadouts/ar/oden-best-loadout-midrange-for-cod-mobile-br",
+          "shareCode": "Oden-1D2C6C7D8D"
+        }
+      },
       "attachments": {
         "muzzle": [
           {
@@ -5164,7 +5323,7 @@
       "mpTier": "B",
       "brTier": "A",
       "verified": false,
-      "verifiedBuild": false,
+      "verifiedBuild": true,
       "attachmentsSource": "ecosystem_fallback",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
@@ -5204,7 +5363,50 @@
         "legs": 0.9
       },
       "attachmentPool": "AR",
-      "perfectBuilds": {},
+      "perfectBuilds": {
+        "MP": {
+          "verified": true,
+          "equipped": {
+            "barrel": "m4_bar_owc_ranger",
+            "laser": "m4_las_owc_laser_tactical",
+            "ammunition": "m4_amm_40_round_extended_mag",
+            "muzzle": "m4_muz_monolithic_suppressor",
+            "stock": "m4_sto_no_stock"
+          },
+          "why": "Verified MP 5-attachment loadout sourced from BestLoadout.",
+          "buildSourceLabel": "BestLoadout",
+          "buildSourceUrl": "https://bestloadout.com/mobile/loadouts/ar/m4-loadout-for-cod-mobile-balanced-build",
+          "shareCode": "M4-1C2C4A6C8A"
+        },
+        "BR_250": {
+          "verified": true,
+          "equipped": {
+            "barrel": "m4_bar_owc_marksman",
+            "laser": "m4_las_owc_laser_tactical",
+            "ammunition": "m4_amm_40_round_extended_mag",
+            "rear_grip": "m4_rea_granulated_grip_tape",
+            "underbarrel": "m4_und_ranger_foregrip"
+          },
+          "why": "Verified BR 250 5-attachment loadout sourced from BestLoadout.",
+          "buildSourceLabel": "BestLoadout",
+          "buildSourceUrl": "https://bestloadout.com/mobile/loadouts/ar/m4-loadout-midrange-cod-mobile-br",
+          "shareCode": "M4-2D6C7D8A9A"
+        },
+        "BR_300": {
+          "verified": true,
+          "equipped": {
+            "barrel": "m4_bar_owc_marksman",
+            "laser": "m4_las_owc_laser_tactical",
+            "ammunition": "m4_amm_40_round_extended_mag",
+            "rear_grip": "m4_rea_granulated_grip_tape",
+            "underbarrel": "m4_und_ranger_foregrip"
+          },
+          "why": "Verified BR 300 5-attachment loadout sourced from BestLoadout.",
+          "buildSourceLabel": "BestLoadout",
+          "buildSourceUrl": "https://bestloadout.com/mobile/loadouts/ar/m4-loadout-midrange-cod-mobile-br",
+          "shareCode": "M4-2D6C7D8A9A"
+        }
+      },
       "attachments": {
         "muzzle": [
           {
@@ -5570,6 +5772,21 @@
               "magSizeDelta": 20,
               "adsTimePct": 8,
               "reloadTimePct": 14
+            }
+          },
+          {
+            "id": "m4_amm_40_round_extended_mag",
+            "name": "40 Round Extended Mag",
+            "visualType": "mag_extended",
+            "pros": [
+              "40 Round Capacity"
+            ],
+            "cons": [
+              "+4% ADS Time"
+            ],
+            "modifiers": {
+              "magSizeSet": 40,
+              "adsTimePct": 4
             }
           }
         ],
@@ -7628,7 +7845,7 @@
       "mpTier": "A",
       "brTier": "B",
       "verified": false,
-      "verifiedBuild": false,
+      "verifiedBuild": true,
       "attachmentsSource": "cod_wiki",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
@@ -7668,7 +7885,21 @@
         "legs": 0.9
       },
       "attachmentPool": "AR",
-      "perfectBuilds": {},
+      "perfectBuilds": {
+        "MP": {
+          "verified": true,
+          "equipped": {
+            "barrel": "peacekeeper_bar_taskforce_barrel",
+            "ammunition": "peacekeeper_amm_double_stack_mag",
+            "muzzle": "peacekeeper_muz_agency_suppressor",
+            "rear_grip": "peacekeeper_rea_firm_grip_tape",
+            "stock": "peacekeeper_sto_agile_stock"
+          },
+          "why": "Verified MP 5-attachment loadout sourced from BestLoadout.",
+          "buildSourceLabel": "BestLoadout",
+          "buildSourceUrl": "https://bestloadout.com/mobile/loadouts/ar/peacekeeper-mk1-peacekeeper-loadout-season-10-cod-mobile-multiplayer"
+        }
+      },
       "attachments": {
         "muzzle": [
           {
@@ -8850,7 +9081,7 @@
       "mpTier": "B",
       "brTier": "B",
       "verified": false,
-      "verifiedBuild": false,
+      "verifiedBuild": true,
       "attachmentsSource": "cod_wiki",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
@@ -8890,7 +9121,22 @@
         "legs": 0.9
       },
       "attachmentPool": "AR",
-      "perfectBuilds": {},
+      "perfectBuilds": {
+        "MP": {
+          "verified": true,
+          "equipped": {
+            "barrel": "maddox_bar_reinforced_heavy_barrel",
+            "laser": "maddox_las_aim_assist_laser",
+            "ammunition": "maddox_amm_fast_extended_mag_a",
+            "rear_grip": "maddox_rea_task_force_grip",
+            "stock": "maddox_sto_ykm_combat_stock"
+          },
+          "why": "Verified MP 5-attachment loadout sourced from BestLoadout.",
+          "buildSourceLabel": "BestLoadout",
+          "buildSourceUrl": "https://bestloadout.com/mobile/loadouts/ar/maddox-rfb-maddox-loadout-with-aim-assist-laser-cod-mobile-season-9",
+          "shareCode": "Maddox-2B4A6C8E9C"
+        }
+      },
       "attachments": {
         "muzzle": [
           {
@@ -11279,7 +11525,7 @@
       "mpTier": "B",
       "brTier": "B",
       "verified": false,
-      "verifiedBuild": false,
+      "verifiedBuild": true,
       "attachmentsSource": "ecosystem_fallback",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
@@ -11319,7 +11565,50 @@
         "legs": 0.9
       },
       "attachmentPool": "AR",
-      "perfectBuilds": {},
+      "perfectBuilds": {
+        "MP": {
+          "verified": true,
+          "equipped": {
+            "barrel": "grav_bar_22_1_reinforced_heavy",
+            "muzzle": "grav_muz_agency_suppressor",
+            "optic": "grav_opt_red_dot_sight_4",
+            "stock": "grav_sto_bandit_steady_stock",
+            "underbarrel": "grav_und_field_agent_foregrip"
+          },
+          "why": "Verified MP 5-attachment loadout sourced from BestLoadout.",
+          "buildSourceLabel": "BestLoadout",
+          "buildSourceUrl": "https://bestloadout.com/mobile/loadouts/ar/grav-new-grav-loadout-for-cod-mobile",
+          "shareCode": "Grav-1E2B3E4F7C"
+        },
+        "BR_250": {
+          "verified": true,
+          "equipped": {
+            "barrel": "grav_bar_23_2_extended",
+            "perk": "grav_per_sleight_of_hand",
+            "ammunition": "grav_amm_50_rnd",
+            "rear_grip": "grav_rea_dropshot_handle",
+            "stock": "grav_sto_tactical_stock"
+          },
+          "why": "Verified BR 250 5-attachment loadout sourced from BestLoadout.",
+          "buildSourceLabel": "BestLoadout",
+          "buildSourceUrl": "https://bestloadout.com/mobile/loadouts/ar/grav-loadout-with-extended-barrel-for-br-cod-mobile-season-9",
+          "shareCode": "Grav-2A4A5B8A9B"
+        },
+        "BR_300": {
+          "verified": true,
+          "equipped": {
+            "barrel": "grav_bar_23_2_extended",
+            "perk": "grav_per_sleight_of_hand",
+            "ammunition": "grav_amm_50_rnd",
+            "rear_grip": "grav_rea_dropshot_handle",
+            "stock": "grav_sto_tactical_stock"
+          },
+          "why": "Verified BR 300 5-attachment loadout sourced from BestLoadout.",
+          "buildSourceLabel": "BestLoadout",
+          "buildSourceUrl": "https://bestloadout.com/mobile/loadouts/ar/grav-loadout-with-extended-barrel-for-br-cod-mobile-season-9",
+          "shareCode": "Grav-2A4A5B8A9B"
+        }
+      },
       "attachments": {
         "muzzle": [
           {
@@ -11429,6 +11718,50 @@
               "adsTimePct": -8,
               "verticalRecoilPct": 8
             }
+          },
+          {
+            "id": "grav_bar_22_1_reinforced_heavy",
+            "name": "22.1\" Reinforced Heavy",
+            "visualType": "barrel_long",
+            "pros": [
+              "+26% Damage Range",
+              "+22% Bullet Speed",
+              "-10% Vertical Recoil"
+            ],
+            "cons": [
+              "+11% ADS Time",
+              "-3% Movement Speed"
+            ],
+            "modifiers": {
+              "rangePct": 26,
+              "bulletSpeedPct": 22,
+              "verticalRecoilPct": -10,
+              "adsSpreadPct": -8,
+              "adsTimePct": 11,
+              "movementSpeedPct": -3
+            }
+          },
+          {
+            "id": "grav_bar_23_2_extended",
+            "name": "23.2\" Extended",
+            "visualType": "barrel_long",
+            "pros": [
+              "+26% Damage Range",
+              "+22% Bullet Speed",
+              "-10% Vertical Recoil"
+            ],
+            "cons": [
+              "+11% ADS Time",
+              "-3% Movement Speed"
+            ],
+            "modifiers": {
+              "rangePct": 26,
+              "bulletSpeedPct": 22,
+              "verticalRecoilPct": -10,
+              "adsSpreadPct": -8,
+              "adsTimePct": 11,
+              "movementSpeedPct": -3
+            }
           }
         ],
         "optic": [
@@ -11461,6 +11794,21 @@
             "modifiers": {
               "adsSpreadPct": -4,
               "adsTimePct": 4
+            },
+            "sightType": "reddot"
+          },
+          {
+            "id": "grav_opt_red_dot_sight_4",
+            "name": "Red Dot Sight 4",
+            "visualType": "optic_reddot",
+            "pros": [
+              "Clean 1x Precision Sight"
+            ],
+            "cons": [
+              "+2% ADS Time"
+            ],
+            "modifiers": {
+              "adsTimePct": 2
             },
             "sightType": "reddot"
           }
@@ -11515,6 +11863,42 @@
               "hitFlinchPct": -14,
               "horizontalRecoilPct": -10,
               "adsMovementSpeedPct": -6
+            }
+          },
+          {
+            "id": "grav_sto_bandit_steady_stock",
+            "name": "Bandit Steady Stock",
+            "visualType": "stock_heavy",
+            "pros": [
+              "-13% Vertical Recoil",
+              "-18% Hit Flinch"
+            ],
+            "cons": [
+              "+7% ADS Time"
+            ],
+            "modifiers": {
+              "verticalRecoilPct": -13,
+              "horizontalRecoilPct": -10,
+              "hitFlinchPct": -18,
+              "adsTimePct": 7
+            }
+          },
+          {
+            "id": "grav_sto_tactical_stock",
+            "name": "Tactical Stock",
+            "visualType": "stock_skeleton",
+            "pros": [
+              "-9% ADS Time",
+              "+12% ADS Strafe"
+            ],
+            "cons": [
+              "+8% Hit Flinch"
+            ],
+            "modifiers": {
+              "adsTimePct": -9,
+              "adsMovementSpeedPct": 12,
+              "sprintToFirePct": -8,
+              "hitFlinchPct": 8
             }
           }
         ],
@@ -11649,6 +12033,23 @@
               "reloadTimePct": -14,
               "adsTimePct": 8
             }
+          },
+          {
+            "id": "grav_amm_50_rnd",
+            "name": "50 RND",
+            "visualType": "mag_extended",
+            "pros": [
+              "50 Round Capacity"
+            ],
+            "cons": [
+              "+7% ADS Time",
+              "+10% Reload Time"
+            ],
+            "modifiers": {
+              "magSizeSet": 50,
+              "adsTimePct": 7,
+              "reloadTimePct": 10
+            }
           }
         ],
         "rear_grip": [
@@ -11682,6 +12083,23 @@
               "adsTimePct": -10,
               "hitFlinchPct": -20,
               "sprintToFirePct": 6
+            }
+          },
+          {
+            "id": "grav_rea_dropshot_handle",
+            "name": "Dropshot Handle",
+            "visualType": "grip_tape",
+            "pros": [
+              "-13% ADS Spread",
+              "-12% Hit Flinch"
+            ],
+            "cons": [
+              "-3% ADS Strafe"
+            ],
+            "modifiers": {
+              "adsSpreadPct": -13,
+              "hitFlinchPct": -12,
+              "adsMovementSpeedPct": -3
             }
           }
         ]
@@ -11910,7 +12328,7 @@
       "mpTier": "S",
       "brTier": "S",
       "verified": false,
-      "verifiedBuild": false,
+      "verifiedBuild": true,
       "attachmentsSource": "cod_wiki",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
@@ -11950,7 +12368,22 @@
         "legs": 0.85
       },
       "attachmentPool": "SMG",
-      "perfectBuilds": {},
+      "perfectBuilds": {
+        "MP": {
+          "verified": true,
+          "equipped": {
+            "laser": "fennec_las_owc_laser_tactical",
+            "ammunition": "fennec_amm_extended_mag_a",
+            "muzzle": "fennec_muz_monolithic_suppressor",
+            "rear_grip": "fennec_rea_granulated_grip_tape",
+            "underbarrel": "fennec_und_operator_foregrip"
+          },
+          "why": "Verified MP 5-attachment loadout sourced from BestLoadout.",
+          "buildSourceLabel": "BestLoadout",
+          "buildSourceUrl": "https://bestloadout.com/mobile/loadouts/smg/fennec-loadout-for-cod-mobile-max-movement-and-accuracy",
+          "shareCode": "Fennec-1C6C7C8A9A"
+        }
+      },
       "attachments": {
         "muzzle": [
           {
@@ -35489,7 +35922,7 @@
       "mpTier": "A",
       "brTier": "A",
       "verified": false,
-      "verifiedBuild": false,
+      "verifiedBuild": true,
       "attachmentsSource": "cod_wiki",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
@@ -35529,7 +35962,21 @@
         "legs": 0.9
       },
       "attachmentPool": "LMG",
-      "perfectBuilds": {},
+      "perfectBuilds": {
+        "MP": {
+          "verified": true,
+          "equipped": {
+            "barrel": "dp27_bar_kovalevskaya_604mm",
+            "ammunition": "dp27_amm_30_06_63_round_pans",
+            "muzzle": "dp27_muz_recoil_booster",
+            "rear_grip": "dp27_rea_granular_grip",
+            "stock": "dp27_sto_zac_s2m"
+          },
+          "why": "Verified MP 5-attachment loadout sourced from BestLoadout.",
+          "buildSourceLabel": "BestLoadout",
+          "buildSourceUrl": "https://bestloadout.com/mobile/loadouts/lmg/dp27-best-loadout-meta-for-cod-mobile"
+        }
+      },
       "attachments": {
         "muzzle": [
           {
@@ -37095,7 +37542,7 @@
       "mpTier": "A",
       "brTier": "A",
       "verified": false,
-      "verifiedBuild": false,
+      "verifiedBuild": true,
       "attachmentsSource": "ecosystem_fallback",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
@@ -37135,7 +37582,50 @@
         "legs": 0.9
       },
       "attachmentPool": "LMG",
-      "perfectBuilds": {},
+      "perfectBuilds": {
+        "MP": {
+          "verified": true,
+          "equipped": {
+            "barrel": "hades_bar_long_range_barrel",
+            "perk": "hades_per_perk_disable",
+            "laser": "hades_las_aim_assist_laser",
+            "rear_grip": "hades_rea_non_slip_foregrip",
+            "underbarrel": "hades_und_crossbar"
+          },
+          "why": "Verified MP 5-attachment loadout sourced from BestLoadout.",
+          "buildSourceLabel": "BestLoadout",
+          "buildSourceUrl": "https://bestloadout.com/mobile/loadouts/lmg/hades-new-loadout-midrange-for-call-of-duty-mobile",
+          "shareCode": "Hades-2C5E6C7A9D"
+        },
+        "BR_250": {
+          "verified": true,
+          "equipped": {
+            "barrel": "hades_bar_rapid_fire_barrel",
+            "perk": "hades_per_perk_disable",
+            "laser": "hades_las_aim_assist_laser",
+            "muzzle": "hades_muz_rtc_muzzle_brake",
+            "underbarrel": "hades_und_crossbar"
+          },
+          "why": "Verified BR 250 5-attachment loadout sourced from BestLoadout.",
+          "buildSourceLabel": "BestLoadout",
+          "buildSourceUrl": "https://bestloadout.com/mobile/loadouts/lmg/hades-top-1-best-loadout-midrange-for-cod-mobile-br",
+          "shareCode": "Hades-1F2B5E6C7A"
+        },
+        "BR_300": {
+          "verified": true,
+          "equipped": {
+            "barrel": "hades_bar_rapid_fire_barrel",
+            "perk": "hades_per_perk_disable",
+            "laser": "hades_las_aim_assist_laser",
+            "muzzle": "hades_muz_rtc_muzzle_brake",
+            "underbarrel": "hades_und_crossbar"
+          },
+          "why": "Verified BR 300 5-attachment loadout sourced from BestLoadout.",
+          "buildSourceLabel": "BestLoadout",
+          "buildSourceUrl": "https://bestloadout.com/mobile/loadouts/lmg/hades-top-1-best-loadout-midrange-for-cod-mobile-br",
+          "shareCode": "Hades-1F2B5E6C7A"
+        }
+      },
       "attachments": {
         "muzzle": [
           {
@@ -37187,6 +37677,23 @@
               "verticalRecoilPct": -12,
               "horizontalRecoilPct": -8,
               "adsTimePct": 6
+            }
+          },
+          {
+            "id": "hades_muz_rtc_muzzle_brake",
+            "name": "RTC Muzzle Brake",
+            "visualType": "muzzle_brake",
+            "pros": [
+              "-13% Vertical Recoil",
+              "-9% Horizontal Recoil"
+            ],
+            "cons": [
+              "+5% ADS Time"
+            ],
+            "modifiers": {
+              "verticalRecoilPct": -13,
+              "horizontalRecoilPct": -9,
+              "adsTimePct": 5
             }
           }
         ],
@@ -37254,6 +37761,45 @@
               "movementSpeedPct": 3,
               "rangePct": -12,
               "adsSpreadPct": 10
+            }
+          },
+          {
+            "id": "hades_bar_long_range_barrel",
+            "name": "Long-Range Barrel",
+            "visualType": "barrel_long",
+            "pros": [
+              "+26% Damage Range",
+              "+22% Bullet Speed",
+              "-10% Vertical Recoil"
+            ],
+            "cons": [
+              "+11% ADS Time",
+              "-3% Movement Speed"
+            ],
+            "modifiers": {
+              "rangePct": 26,
+              "bulletSpeedPct": 22,
+              "verticalRecoilPct": -10,
+              "adsSpreadPct": -8,
+              "adsTimePct": 11,
+              "movementSpeedPct": -3
+            }
+          },
+          {
+            "id": "hades_bar_rapid_fire_barrel",
+            "name": "Rapid Fire Barrel",
+            "visualType": "barrel_long",
+            "pros": [
+              "+10% Fire Rate",
+              "+16% Bullet Speed"
+            ],
+            "cons": [
+              "+8% Vertical Recoil"
+            ],
+            "modifiers": {
+              "rpmPct": 10,
+              "bulletSpeedPct": 16,
+              "verticalRecoilPct": 8
             }
           }
         ],
@@ -37396,6 +37942,20 @@
             "modifiers": {
               "bulletSpeedPct": 6
             }
+          },
+          {
+            "id": "hades_per_perk_disable",
+            "name": "PERK - Disable",
+            "visualType": "none",
+            "pros": [
+              "Slows Hit Targets",
+              "-8% Hit Flinch"
+            ],
+            "cons": [],
+            "modifiers": {
+              "hitFlinchPct": -8,
+              "perkEffect": "disable"
+            }
           }
         ],
         "laser": [
@@ -37429,6 +37989,22 @@
             "modifiers": {
               "hipfireSpreadPct": -22,
               "sprintToFirePct": -18
+            }
+          },
+          {
+            "id": "hades_las_aim_assist_laser",
+            "name": "AIM Assist Laser",
+            "visualType": "laser_green",
+            "pros": [
+              "-8% ADS Time",
+              "-12% ADS Spread"
+            ],
+            "cons": [
+              "Visible ADS Laser"
+            ],
+            "modifiers": {
+              "adsTimePct": -8,
+              "adsSpreadPct": -12
             }
           }
         ],
@@ -37465,6 +38041,23 @@
             "modifiers": {
               "verticalRecoilPct": -14,
               "adsTimePct": 6
+            }
+          },
+          {
+            "id": "hades_und_crossbar",
+            "name": "Crossbar",
+            "visualType": "grip_vertical",
+            "pros": [
+              "-14% Vertical Recoil",
+              "-8% ADS Spread"
+            ],
+            "cons": [
+              "+7% ADS Time"
+            ],
+            "modifiers": {
+              "verticalRecoilPct": -14,
+              "adsSpreadPct": -8,
+              "adsTimePct": 7
             }
           }
         ],
@@ -37535,6 +38128,23 @@
               "adsTimePct": -6,
               "sprintToFirePct": -16,
               "adsSpreadPct": 10
+            }
+          },
+          {
+            "id": "hades_rea_non_slip_foregrip",
+            "name": "Non-slip Foregrip",
+            "visualType": "grip_tape",
+            "pros": [
+              "-13% ADS Spread",
+              "-12% Hit Flinch"
+            ],
+            "cons": [
+              "-3% ADS Strafe"
+            ],
+            "modifiers": {
+              "adsSpreadPct": -13,
+              "hitFlinchPct": -12,
+              "adsMovementSpeedPct": -3
             }
           }
         ]
@@ -42923,7 +43533,7 @@
       "mpTier": "S",
       "brTier": "S",
       "verified": false,
-      "verifiedBuild": false,
+      "verifiedBuild": true,
       "attachmentsSource": "cod_wiki",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
@@ -42963,7 +43573,49 @@
         "legs": 0.85
       },
       "attachmentPool": "SHOTGUN",
-      "perfectBuilds": {},
+      "perfectBuilds": {
+        "BR_250": {
+          "verified": true,
+          "equipped": {
+            "barrel": "by15_bar_rtc_extended_light_barrel",
+            "laser": "by15_las_mip_laser_5mw",
+            "muzzle": "by15_muz_marauder_suppressor",
+            "rear_grip": "by15_rea_granulated_grip_tape",
+            "stock": "by15_sto_no_stock"
+          },
+          "why": "Verified BR 250 5-attachment loadout sourced from BestLoadout.",
+          "buildSourceLabel": "BestLoadout",
+          "buildSourceUrl": "https://bestloadout.com/mobile/loadouts/shotgun/by-15-shotgun-loadout-for-br-cod-mobile",
+          "shareCode": "BY15-1C2A4A6B9A"
+        },
+        "BR_300": {
+          "verified": true,
+          "equipped": {
+            "barrel": "by15_bar_rtc_extended_light_barrel",
+            "laser": "by15_las_mip_laser_5mw",
+            "muzzle": "by15_muz_marauder_suppressor",
+            "rear_grip": "by15_rea_granulated_grip_tape",
+            "stock": "by15_sto_no_stock"
+          },
+          "why": "Verified BR 300 5-attachment loadout sourced from BestLoadout.",
+          "buildSourceLabel": "BestLoadout",
+          "buildSourceUrl": "https://bestloadout.com/mobile/loadouts/shotgun/by-15-shotgun-loadout-for-br-cod-mobile",
+          "shareCode": "BY15-1C2A4A6B9A"
+        },
+        "MP": {
+          "verified": true,
+          "equipped": {
+            "barrel": "by15_bar_rtc_extended_light_barrel",
+            "laser": "by15_las_owc_laser_tactical",
+            "ammunition": "by15_amm_500gr_slug",
+            "muzzle": "by15_muz_marauder_suppressor",
+            "rear_grip": "by15_rea_granulated_grip_tape"
+          },
+          "why": "Verified MP 5-attachment loadout sourced from BestLoadout.",
+          "buildSourceLabel": "BestLoadout",
+          "buildSourceUrl": "https://bestloadout.com/mobile/loadouts/shotgun/by-15-shotgun-loadout-top-meta-for-cod-mobile"
+        }
+      },
       "attachments": {
         "muzzle": [
           {
@@ -43712,7 +44364,7 @@
       "mpTier": "S",
       "brTier": "S",
       "verified": false,
-      "verifiedBuild": false,
+      "verifiedBuild": true,
       "attachmentsSource": "cod_wiki",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
@@ -43752,7 +44404,21 @@
         "legs": 0.85
       },
       "attachmentPool": "SHOTGUN",
-      "perfectBuilds": {},
+      "perfectBuilds": {
+        "MP": {
+          "verified": true,
+          "equipped": {
+            "barrel": "krm262_bar_rtc_light_extended_barrel",
+            "perk": "krm262_per_speed_up_kill",
+            "laser": "krm262_las_mip_laser_5mw",
+            "muzzle": "krm262_muz_marauder_suppressor",
+            "stock": "krm262_sto_no_stock"
+          },
+          "why": "Verified MP 5-attachment loadout sourced from BestLoadout.",
+          "buildSourceLabel": "BestLoadout",
+          "buildSourceUrl": "https://bestloadout.com/mobile/loadouts/shotgun/krm-262-top-loadout-midrange-with-no-stock-for-cod-mobile"
+        }
+      },
       "attachments": {
         "muzzle": [
           {
@@ -44467,7 +45133,7 @@
       "mpTier": "A",
       "brTier": "S",
       "verified": false,
-      "verifiedBuild": false,
+      "verifiedBuild": true,
       "attachmentsSource": "cod_wiki",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
@@ -44507,7 +45173,21 @@
         "legs": 0.85
       },
       "attachmentPool": "SHOTGUN",
-      "perfectBuilds": {},
+      "perfectBuilds": {
+        "MP": {
+          "verified": true,
+          "equipped": {
+            "barrel": "hs0405_bar_rtc_extended_light_barrel",
+            "perk": "hs0405_per_speed_up_kill",
+            "muzzle": "hs0405_muz_choke",
+            "rear_grip": "hs0405_rea_granulated_grip_tape",
+            "stock": "hs0405_sto_no_stock"
+          },
+          "why": "Verified MP 5-attachment loadout sourced from BestLoadout.",
+          "buildSourceLabel": "BestLoadout",
+          "buildSourceUrl": "https://bestloadout.com/mobile/loadouts/shotgun/hs0405-top-loadout-world-championship-cod-mobile-2026-hs0405"
+        }
+      },
       "attachments": {
         "muzzle": [
           {
@@ -46687,7 +47367,7 @@
       "mpTier": "B",
       "brTier": "A",
       "verified": false,
-      "verifiedBuild": false,
+      "verifiedBuild": true,
       "attachmentsSource": "cod_wiki",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
@@ -46727,7 +47407,36 @@
         "legs": 0.85
       },
       "attachmentPool": "SHOTGUN",
-      "perfectBuilds": {},
+      "perfectBuilds": {
+        "BR_250": {
+          "verified": true,
+          "equipped": {
+            "barrel": "striker_bar_owc_marksman",
+            "perk": "striker_per_disable",
+            "laser": "striker_las_mip_laser_5mw",
+            "ammunition": "striker_amm_16_round_extended_reload_cas",
+            "muzzle": "striker_muz_choke"
+          },
+          "why": "Verified BR 250 5-attachment loadout sourced from BestLoadout.",
+          "buildSourceLabel": "BestLoadout",
+          "buildSourceUrl": "https://bestloadout.com/mobile/loadouts/shotgun/striker-best-shotgun-close-range-for-cod-mobile-br",
+          "shareCode": "Striker-1F2D5D6B8A"
+        },
+        "BR_300": {
+          "verified": true,
+          "equipped": {
+            "barrel": "striker_bar_owc_marksman",
+            "perk": "striker_per_disable",
+            "laser": "striker_las_mip_laser_5mw",
+            "ammunition": "striker_amm_16_round_extended_reload_cas",
+            "muzzle": "striker_muz_choke"
+          },
+          "why": "Verified BR 300 5-attachment loadout sourced from BestLoadout.",
+          "buildSourceLabel": "BestLoadout",
+          "buildSourceUrl": "https://bestloadout.com/mobile/loadouts/shotgun/striker-best-shotgun-close-range-for-cod-mobile-br",
+          "shareCode": "Striker-1F2D5D6B8A"
+        }
+      },
       "attachments": {
         "muzzle": [
           {
@@ -49522,7 +50231,7 @@
       "mpTier": "S",
       "brTier": "S",
       "verified": false,
-      "verifiedBuild": false,
+      "verifiedBuild": true,
       "attachmentsSource": "cod_wiki",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
@@ -49562,7 +50271,21 @@
         "legs": 0.9
       },
       "attachmentPool": "MARKSMAN",
-      "perfectBuilds": {},
+      "perfectBuilds": {
+        "MP": {
+          "verified": true,
+          "equipped": {
+            "barrel": "sks_bar_mip_extended_light_barrel",
+            "perk": "sks_per_disable",
+            "ammunition": "sks_amm_extended_mag_a",
+            "rear_grip": "sks_rea_granulated_grip_tape",
+            "stock": "sks_sto_mip_stalker_stock"
+          },
+          "why": "Verified MP 5-attachment loadout sourced from BestLoadout.",
+          "buildSourceLabel": "BestLoadout",
+          "buildSourceUrl": "https://bestloadout.com/mobile/loadouts/ar/sks-top-midrange-loadout-meta-for-cod-mobile"
+        }
+      },
       "attachments": {
         "muzzle": [
           {
@@ -49891,6 +50614,24 @@
               "horizontalRecoilPct": -10,
               "hitFlinchPct": -18,
               "adsTimePct": 7
+            }
+          },
+          {
+            "id": "sks_sto_mip_stalker_stock",
+            "name": "MIP Stalker Stock",
+            "visualType": "stock_skeleton",
+            "pros": [
+              "-9% ADS Time",
+              "+12% ADS Strafe"
+            ],
+            "cons": [
+              "+8% Hit Flinch"
+            ],
+            "modifiers": {
+              "adsTimePct": -9,
+              "adsMovementSpeedPct": 12,
+              "sprintToFirePct": -8,
+              "hitFlinchPct": 8
             }
           }
         ],
@@ -56175,7 +56916,7 @@
       "mpTier": "B",
       "brTier": "C",
       "verified": false,
-      "verifiedBuild": false,
+      "verifiedBuild": true,
       "attachmentsSource": "cod_wiki",
       "patchVersion": "Season 11 (2026) \u2014 Placeholder / Estimated Stats",
       "baseStats": {
@@ -56215,7 +56956,22 @@
         "legs": 0.9
       },
       "attachmentPool": "PISTOL",
-      "perfectBuilds": {},
+      "perfectBuilds": {
+        "MP": {
+          "verified": true,
+          "equipped": {
+            "barrel": "j358_bar_j358_long",
+            "laser": "j358_las_rtc_laser_1mw",
+            "ammunition": "j358_amm_stopping_power_reload",
+            "muzzle": "j358_muz_mip_light_flash_guard",
+            "rear_grip": "j358_rea_hammer_grip"
+          },
+          "why": "Verified MP 5-attachment loadout sourced from BestLoadout.",
+          "buildSourceLabel": "BestLoadout",
+          "buildSourceUrl": "https://bestloadout.com/mobile/loadouts/pistol/j358-j358-cod-mobile-loadout",
+          "shareCode": "J358-1B2C6A8B9F"
+        }
+      },
       "attachments": {
         "muzzle": [
           {

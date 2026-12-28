@@ -4,5 +4,6 @@ scripts/__pycache__/
 __pycache__/
 *.pyc
 data/wiki_cache.json
+data/bestloadout_cache.json
 .DS_Store
 Thumbs.db

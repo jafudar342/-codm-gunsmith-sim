@@ -500,7 +500,10 @@
         "underbarrel": "shv_ub_ripper56",
         "rear_grip": "shv_grp_warcat"
       },
-      "why": "S-Tier 50-round Static HV: Polarfire-S + Garrote-8 range + Kimura RYL33 & Warcat 90 snap."
+      "why": "S-Tier 50-round Static HV: Polarfire-S + Garrote-8 range + Kimura RYL33 & Warcat 90 snap.",
+      "shareCode": "Static-HV-1C2B6C7E8B",
+      "buildSourceLabel": "BestLoadout",
+      "buildSourceUrl": "https://bestloadout.com/mobile/loadouts/smg/static-hv-top-loadout-cod-mobile-season-10"
     },
     "BR_250": {
       "verified": true,

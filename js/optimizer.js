@@ -315,6 +315,7 @@ export function getReferencePerfectBuild(weapon, mode) {
         why: curated.why || `Reference ${mode.label} build.`,
         isCurated: true,
         isVerified,
+        shareCode: curated.shareCode || '',
         buildSourceLabel: curated.buildSourceLabel || (isVerified ? 'Season 11 Meta' : 'Community Estimate'),
         buildSourceUrl: curated.buildSourceUrl || (isVerified ? 'https://www.reddit.com/r/CODMobile_Loadouts/' : '')
       };
@@ -328,6 +329,7 @@ export function getReferencePerfectBuild(weapon, mode) {
     why: `Algorithmic ${mode.label} estimate (unverified weapon build).`,
     isCurated: false,
     isVerified: false,
+    shareCode: '',
     buildSourceLabel: 'Algorithmic Optimizer',
     buildSourceUrl: ''
   };

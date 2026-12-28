@@ -124,6 +124,7 @@ const els = {
   mobPopDetails: document.getElementById('mobPopDetails'),
   btnCloseMobVerdict: document.getElementById('btnCloseMobVerdict'),
   btnMobApplyPerfect: document.getElementById('btnMobApplyPerfect'),
+  btnMobCopyCodmCode: document.getElementById('btnMobCopyCodmCode'),
   btnMobClear: document.getElementById('btnMobClear'),
   btnMobShare: document.getElementById('btnMobShare'),
 
@@ -139,6 +140,7 @@ const els = {
   verdictScore: document.getElementById('verdictScore'),
   verdictTitle: document.getElementById('verdictTitle'),
   verdictDetails: document.getElementById('verdictDetails'),
+  btnCopyCodmCode: document.getElementById('btnCopyCodmCode'),
   btnApplyPerfect: document.getElementById('btnApplyPerfect'),
 
   viewer3dContainer: document.getElementById('viewer3dContainer'),
@@ -673,6 +675,18 @@ function renderTelemetryAndVerdict() {
   els.verdictGradeBadge.textContent = verdict.grade;
   els.verdictScore.textContent = `${verdict.score}%`;
 
+  const shareCode = verdict.refBuild?.shareCode || '';
+  if (els.btnCopyCodmCode) {
+    els.btnCopyCodmCode.classList.toggle('hidden', !shareCode);
+    els.btnCopyCodmCode.dataset.code = shareCode;
+    els.btnCopyCodmCode.textContent = shareCode ? `📋 ${shareCode}` : '📋 COPY CODE';
+  }
+  if (els.btnMobCopyCodmCode) {
+    els.btnMobCopyCodmCode.classList.toggle('hidden', !shareCode);
+    els.btnMobCopyCodmCode.dataset.code = shareCode;
+    els.btnMobCopyCodmCode.textContent = shareCode ? `📋 ${shareCode}` : '📋 CODE';
+  }
+
   const srcLinkHtml = verdict.refBuild?.buildSourceUrl
     ? ` <a href="${verdict.refBuild.buildSourceUrl}" target="_blank" rel="noopener noreferrer" style="color:var(--cyan);text-decoration:underline;margin-left:4px;font-size:10px">[${verdict.refBuild.buildSourceLabel || 'Source'} ↗]</a>`
     : '';
@@ -921,9 +935,12 @@ function renderArmoryModal() {
   const q = state.armorySearch.trim().toLowerCase();
   const tierKey = state.currentModeId === 'MP' ? 'mpTier' : 'brTier';
 
+  const isVerifiedWeapon = (w) =>
+    Boolean(state.weaponOverridesIndex[w.id]?.verifiedBuild || w.verifiedBuild);
+
   const filtered = state.catalog
     .filter((w) => {
-      const isVerified = Boolean(state.weaponOverridesIndex[w.id]?.verifiedBuild);
+      const isVerified = isVerifiedWeapon(w);
       const isWiki = !isVerified && w.attachmentsSource === 'cod_wiki';
       if (state.armoryScope === 'verified' && !isVerified) return false;
       if (state.armoryScope === 'wiki' && !isWiki) return false;
@@ -933,8 +950,8 @@ function renderArmoryModal() {
       return true;
     })
     .sort((a, b) => {
-      const va = state.weaponOverridesIndex[a.id]?.verifiedBuild ? 2 : a.attachmentsSource === 'cod_wiki' ? 1 : 0;
-      const vb = state.weaponOverridesIndex[b.id]?.verifiedBuild ? 2 : b.attachmentsSource === 'cod_wiki' ? 1 : 0;
+      const va = isVerifiedWeapon(a) ? 2 : a.attachmentsSource === 'cod_wiki' ? 1 : 0;
+      const vb = isVerifiedWeapon(b) ? 2 : b.attachmentsSource === 'cod_wiki' ? 1 : 0;
       if (va !== vb) return vb - va;
       return a.name.localeCompare(b.name);
     });
@@ -943,7 +960,7 @@ function renderArmoryModal() {
 
   els.armoryWeaponGrid.innerHTML = '';
   for (const w of filtered) {
-    const isVerified = Boolean(state.weaponOverridesIndex[w.id]?.verifiedBuild);
+    const isVerified = isVerifiedWeapon(w);
     const isWiki = !isVerified && w.attachmentsSource === 'cod_wiki';
     const card = document.createElement('button');
     card.className = `armory-gun-card ${w.id === state.currentWeaponId ? 'selected' : ''}`;
@@ -1363,6 +1380,19 @@ function bindEvents() {
     els.btnApplyPerfect.click();
     els.mobileVerdictPopover.classList.add('hidden');
   });
+  const copyCodmCode = async (btn) => {
+    const code = btn?.dataset?.code || '';
+    if (!code) return;
+    try {
+      await navigator.clipboard.writeText(code);
+      showToast(`COPIED! ${code}`);
+    } catch {
+      showToast(`CODM Code: ${code}`);
+    }
+  };
+  els.btnCopyCodmCode?.addEventListener('click', () => copyCodmCode(els.btnCopyCodmCode));
+  els.btnMobCopyCodmCode?.addEventListener('click', () => copyCodmCode(els.btnMobCopyCodmCode));
+
   els.btnMobClear.addEventListener('click', () => {
     els.btnClearBuild.click();
     els.mobileVerdictPopover.classList.add('hidden');
@@ -1802,9 +1832,11 @@ async function init() {
     for (const ov of indexData.weapons || []) {
       state.weaponOverridesIndex[ov.id] = ov;
     }
-    const verifiedCount = Object.values(state.weaponOverridesIndex).filter((v) => v.verifiedBuild).length;
+    const verifiedCount = state.catalog.filter(
+      (w) => Boolean(state.weaponOverridesIndex[w.id]?.verifiedBuild || w.verifiedBuild)
+    ).length;
     const wikiCount = state.catalog.filter(
-      (w) => !state.weaponOverridesIndex[w.id]?.verifiedBuild && w.attachmentsSource === 'cod_wiki'
+      (w) => !(state.weaponOverridesIndex[w.id]?.verifiedBuild || w.verifiedBuild) && w.attachmentsSource === 'cod_wiki'
     ).length;
     if (els.btnArmoryVerifiedOnly) els.btnArmoryVerifiedOnly.textContent = `VERIFIED (${verifiedCount})`;
     if (els.btnArmoryWikiSynced) els.btnArmoryWikiSynced.textContent = `WIKI-SYNCED (${wikiCount})`;
